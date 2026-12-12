@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "reviewed_at": "2026-11-05T18:36:40.028338+00:00",
+  "reviewed_at": "2026-11-29T20:57:39.987Z",
   "note": "Exact reviewed consumer bytes; configuration and policy-owner limits remain distinct from source-confirmed behavior. Private findings stay outside this public ledger.",
   "claims": [
     {
@@ -25,7 +25,7 @@
         },
         {
           "path": "help/downloads-and-licensing/index.mdx",
-          "sha256": "0aa5f666c9acc870784671e246bb30a9d144c58dac6365ba6382bbeff40f06c9"
+          "sha256": "36145650ca5df4d1a0e821c617227ec8b837cac1d04e5380ee0abc45c65796cb"
         },
         {
           "path": "help/downloads-and-licensing/how-downloads-work.mdx",
@@ -33,11 +33,11 @@
         },
         {
           "path": "help/downloads-and-licensing/faq.mdx",
-          "sha256": "b5d6d9a8aa5f0ca2684c50d5d216e10b71026931b614265b0d3b2320255dc24a"
+          "sha256": "bfcfb0a7e273b9f5edaf64de4fdc8b6fe01fe09e71f4bb3cbc95fd818af5cf59"
         },
         {
           "path": "help/legal/subscription-plan-terms.mdx",
-          "sha256": "f0ad0dd8822cb5d231706f6415f0ddf7b3e45fb687bcdcfae9f910fc4a6f700e"
+          "sha256": "95b0f4c7c2f3a078a84760692202f3e3108c819e30c1f4db562aea666773d571"
         },
         {
           "path": "help/legal/terms-of-service.mdx",
@@ -45,15 +45,15 @@
         },
         {
           "path": "help/licensing-for-producers/index.mdx",
-          "sha256": "2c4d14dc3d99cbf2a87fd30a8b172c1f62298ac5019f366719eaa79ab9a37d84"
+          "sha256": "ef6a52821d0a33601c3de33ef32b4349ba77c028acfde2cb79c03ce9437c708e"
         },
         {
           "path": "help/licensing-for-producers/non-exclusive-licenses.mdx",
-          "sha256": "cb301c9a7b76afe52857268b8542c22044dd87c262f8e40d523407676de7bd49"
+          "sha256": "352cca0d166f5934e97404846d12219acc24882884f192ec563a9bd7b2b05014"
         },
         {
           "path": "snippets/data/plan-comparison-table.mdx",
-          "sha256": "16e3ab7d7b156b658c57c3809cd6628a2d5f0e7a44d55940796b577eb9542b43"
+          "sha256": "82d48d676aa369defb5a99e6fb1e43795effec8fd04de3ac16b962a87e1965d7"
         },
         {
           "path": "help/index.mdx",
@@ -73,7 +73,7 @@
         },
         {
           "path": "release-notes/v4.0/4.2.1.mdx",
-          "sha256": "2fa575d9c1cba3e7cd2a0a66b001bd601a0636db22faf41b1ec99a54735877ea"
+          "sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230"
         }
       ]
     },
@@ -83,15 +83,15 @@
       "consumers": [
         {
           "path": "help/plans-and-pricing/index.mdx",
-          "sha256": "aae33e394de519844067562591c642e45e67a9fd89f10abf09e5b0f5cdcff765"
+          "sha256": "db307516241ace28857d66b8c1d3df5689e5498d80eea5cbc3e6edbf5f9c8cd3"
         },
         {
           "path": "help/plans-and-pricing/choosing-a-plan.mdx",
-          "sha256": "c8cece369243761a01dfa0896b651f16625a397eb274cf122fe9b18b2c91e288"
+          "sha256": "14c3b9a67bfb3179a8b412ab635c6b28625a2dd300ba84cc32bc493f44ec5bf6"
         },
         {
           "path": "help/plans-and-pricing/plan-comparison.mdx",
-          "sha256": "68abb352da3105b4a8896a894db95ee3be9ea822e4dc5a8fe7b18a41d962437c"
+          "sha256": "6361cf8ab2a459fb7795b9bf56c44ea801f16950b75166517343b48d8966835c"
         },
         {
           "path": "help/billing/index.mdx",
@@ -103,7 +103,7 @@
         },
         {
           "path": "help/billing/faq.mdx",
-          "sha256": "6a759859f8da5a810c5542f5308bcbee2bb155793ca36aedf53c60c08e1f20a1"
+          "sha256": "3b1c003cb3929814239a72063da1d3fb5a48471f5388d0b2a9aa077f836de132"
         },
         {
           "path": "help/billing/platform-fee.mdx",
@@ -111,15 +111,15 @@
         },
         {
           "path": "help/billing/managing-subscription/upgrading-plan.mdx",
-          "sha256": "048fa8f737fbea00e93c49c613a9a1166b4871b4905f3d01c6685bd6b629a2f0"
+          "sha256": "da4313027be7107997012bd9b82aa9c570e5a50f924da49ee86293130efaf4dd"
         },
         {
           "path": "help/billing/managing-subscription/downgrading-plan.mdx",
-          "sha256": "4311be0a820b8053efbdcbc53842f6b3dde2691f4c143467436fb3079fede11a"
+          "sha256": "58562bfa02d8f4a31532982dad7f0d32f5cdc47ae2bbfa75244cfb9bc7f26b0f"
         },
         {
           "path": "help/beat-requests/understanding-tokens.mdx",
-          "sha256": "3d66eb3001ac3086ad141d5834e0e633a2921fb7aaf1e19488f776f45bb81779"
+          "sha256": "e3e9ee31db7906782c991dadde1d5390ae1ac9d3c93c7ae0298156d4cdee9940"
         },
         {
           "path": "help/getting-started/quick-start-guides/listener-guide.mdx",
@@ -139,11 +139,11 @@
         },
         {
           "path": "snippets/data/plan-comparison-table.mdx",
-          "sha256": "16e3ab7d7b156b658c57c3809cd6628a2d5f0e7a44d55940796b577eb9542b43"
+          "sha256": "82d48d676aa369defb5a99e6fb1e43795effec8fd04de3ac16b962a87e1965d7"
         },
         {
           "path": "snippets/data/platform-constants.mdx",
-          "sha256": "040ad897681b74ef4ae930db9b0428829b40ead3fd982ad057bd29cfdb65ba89"
+          "sha256": "6081cd11f92628ed6212f5a13da52a1e433cf50f4f2188b30f20930c1f2f9cda"
         },
         {
           "path": "snippets/callouts/platform-fee.mdx",
@@ -191,11 +191,11 @@
         },
         {
           "path": "help/downloads-and-licensing/license-certificates.mdx",
-          "sha256": "ab99a2c7198195d70414d149b8e6f09dc9144fe0f37ba4bfb7c02cdf880ee89f"
+          "sha256": "1f14fb9fb9d5bc5ca2307a67029ae39487e95aa2931f729d000acb8e56d2f34c"
         },
         {
           "path": "help/downloads-and-licensing/verifying-licenses.mdx",
-          "sha256": "40adaebafeb68cd337110bb43386467794caa3437c23d68ab37483ba60b8a46e"
+          "sha256": "3fd898fe7a5fcaf719845fec5c0c4862d943b8b17288a2d22ecf9ad1f86cbaf1"
         },
         {
           "path": "help/downloads-and-licensing/exclusive-licenses/purchasing-exclusive.mdx",
@@ -203,7 +203,7 @@
         },
         {
           "path": "help/downloads-and-licensing/faq.mdx",
-          "sha256": "b5d6d9a8aa5f0ca2684c50d5d216e10b71026931b614265b0d3b2320255dc24a"
+          "sha256": "bfcfb0a7e273b9f5edaf64de4fdc8b6fe01fe09e71f4bb3cbc95fd818af5cf59"
         },
         {
           "path": "help/getting-started/quick-start-guides/subscriber-guide.mdx",
@@ -211,7 +211,7 @@
         },
         {
           "path": "help/licensing-for-producers/license-certificates.mdx",
-          "sha256": "a408ba574b882d074ef7f907c6c93c67b3cc6359bbee71a69dcb2478ac4abf66"
+          "sha256": "7ef3eed9941ed64e1bbdc64966f0c3858730ffe79e9973e9ac23b263b72a14dd"
         },
         {
           "path": "help/legal/exclusive-license-agreement.mdx",
@@ -227,7 +227,7 @@
         },
         {
           "path": "release-notes/v4.0/4.2.1.mdx",
-          "sha256": "2fa575d9c1cba3e7cd2a0a66b001bd601a0636db22faf41b1ec99a54735877ea"
+          "sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230"
         }
       ]
     },
@@ -249,7 +249,7 @@
         },
         {
           "path": "help/producer-dashboard/finances.mdx",
-          "sha256": "587e82693ca131909468cd99d517fa38bcd6382609212117dce8c561e25790c0"
+          "sha256": "2c218e5c8ca5a37e4f636bcba754baa27539d83948cfc2873da6d303cea6ab7f"
         },
         {
           "path": "help/producer-dashboard/home.mdx",
@@ -281,7 +281,7 @@
         },
         {
           "path": "release-notes/v4.0/4.2.1.mdx",
-          "sha256": "2fa575d9c1cba3e7cd2a0a66b001bd601a0636db22faf41b1ec99a54735877ea"
+          "sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230"
         }
       ]
     },
@@ -291,7 +291,7 @@
       "consumers": [
         {
           "path": "help/earnings/beatpay/index.mdx",
-          "sha256": "96b7efad65249ba5cd5f4b1413779cbaa0c62574d863da8f9ef31f88a700e0a6"
+          "sha256": "86237448631b9a8ffbe269a2dcae079072beb3eefd665d266e54a6ccd9802dab"
         },
         {
           "path": "help/earnings/payout-eligibility.mdx",
@@ -311,7 +311,7 @@
         },
         {
           "path": "help/producer-dashboard/finances.mdx",
-          "sha256": "587e82693ca131909468cd99d517fa38bcd6382609212117dce8c561e25790c0"
+          "sha256": "2c218e5c8ca5a37e4f636bcba754baa27539d83948cfc2873da6d303cea6ab7f"
         },
         {
           "path": "help/producer-dashboard/pro-page.mdx",
@@ -327,7 +327,7 @@
         },
         {
           "path": "release-notes/v4.0/4.2.1.mdx",
-          "sha256": "2fa575d9c1cba3e7cd2a0a66b001bd601a0636db22faf41b1ec99a54735877ea"
+          "sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230"
         }
       ]
     },
@@ -345,11 +345,11 @@
         },
         {
           "path": "help/legal/license-terms/non-exclusive.mdx",
-          "sha256": "ca844514790831a6222e89454c773ae818f2cafcdd1bc57e38e4aade315e047a"
+          "sha256": "692e7a1d9e96a2ec253ca3539c9b50ebdc7db94a4f5103198cb63dbbef1d3c22"
         },
         {
           "path": "help/legal/subscription-plan-terms.mdx",
-          "sha256": "f0ad0dd8822cb5d231706f6415f0ddf7b3e45fb687bcdcfae9f910fc4a6f700e"
+          "sha256": "95b0f4c7c2f3a078a84760692202f3e3108c819e30c1f4db562aea666773d571"
         }
       ]
     },
@@ -387,7 +387,7 @@
         },
         {
           "path": "release-notes/v4.0/4.2.1.mdx",
-          "sha256": "2fa575d9c1cba3e7cd2a0a66b001bd601a0636db22faf41b1ec99a54735877ea"
+          "sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230"
         }
       ]
     },
@@ -401,11 +401,11 @@
         },
         {
           "path": "help/downloads-and-licensing/index.mdx",
-          "sha256": "0aa5f666c9acc870784671e246bb30a9d144c58dac6365ba6382bbeff40f06c9"
+          "sha256": "36145650ca5df4d1a0e821c617227ec8b837cac1d04e5380ee0abc45c65796cb"
         },
         {
           "path": "help/downloads-and-licensing/faq.mdx",
-          "sha256": "b5d6d9a8aa5f0ca2684c50d5d216e10b71026931b614265b0d3b2320255dc24a"
+          "sha256": "bfcfb0a7e273b9f5edaf64de4fdc8b6fe01fe09e71f4bb3cbc95fd818af5cf59"
         },
         {
           "path": "help/downloads-and-licensing/exclusive-licenses/index.mdx",
@@ -421,7 +421,7 @@
         },
         {
           "path": "help/legal/subscription-plan-terms.mdx",
-          "sha256": "f0ad0dd8822cb5d231706f6415f0ddf7b3e45fb687bcdcfae9f910fc4a6f700e"
+          "sha256": "95b0f4c7c2f3a078a84760692202f3e3108c819e30c1f4db562aea666773d571"
         },
         {
           "path": "help/producer-program/benefits.mdx",
@@ -429,23 +429,23 @@
         },
         {
           "path": "help/licensing-for-producers/index.mdx",
-          "sha256": "2c4d14dc3d99cbf2a87fd30a8b172c1f62298ac5019f366719eaa79ab9a37d84"
+          "sha256": "ef6a52821d0a33601c3de33ef32b4349ba77c028acfde2cb79c03ce9437c708e"
         },
         {
           "path": "help/licensing-for-producers/non-exclusive-licenses.mdx",
-          "sha256": "cb301c9a7b76afe52857268b8542c22044dd87c262f8e40d523407676de7bd49"
+          "sha256": "352cca0d166f5934e97404846d12219acc24882884f192ec563a9bd7b2b05014"
         },
         {
           "path": "snippets/data/plan-comparison-table.mdx",
-          "sha256": "16e3ab7d7b156b658c57c3809cd6628a2d5f0e7a44d55940796b577eb9542b43"
+          "sha256": "82d48d676aa369defb5a99e6fb1e43795effec8fd04de3ac16b962a87e1965d7"
         },
         {
           "path": "help/plans-and-pricing/index.mdx",
-          "sha256": "aae33e394de519844067562591c642e45e67a9fd89f10abf09e5b0f5cdcff765"
+          "sha256": "db307516241ace28857d66b8c1d3df5689e5498d80eea5cbc3e6edbf5f9c8cd3"
         },
         {
           "path": "help/plans-and-pricing/plan-comparison.mdx",
-          "sha256": "68abb352da3105b4a8896a894db95ee3be9ea822e4dc5a8fe7b18a41d962437c"
+          "sha256": "6361cf8ab2a459fb7795b9bf56c44ea801f16950b75166517343b48d8966835c"
         },
         {
           "path": "help/earnings/index.mdx",
@@ -471,7 +471,7 @@
         },
         {
           "path": "help/downloads-and-licensing/index.mdx",
-          "sha256": "0aa5f666c9acc870784671e246bb30a9d144c58dac6365ba6382bbeff40f06c9"
+          "sha256": "36145650ca5df4d1a0e821c617227ec8b837cac1d04e5380ee0abc45c65796cb"
         },
         {
           "path": "help/downloads-and-licensing/how-downloads-work.mdx",
@@ -479,7 +479,7 @@
         },
         {
           "path": "help/downloads-and-licensing/faq.mdx",
-          "sha256": "b5d6d9a8aa5f0ca2684c50d5d216e10b71026931b614265b0d3b2320255dc24a"
+          "sha256": "bfcfb0a7e273b9f5edaf64de4fdc8b6fe01fe09e71f4bb3cbc95fd818af5cf59"
         },
         {
           "path": "help/downloads-and-licensing/exclusive-licenses/index.mdx",
@@ -491,57 +491,97 @@
         },
         {
           "path": "release-notes/v4.0/4.2.1.mdx",
-          "sha256": "2fa575d9c1cba3e7cd2a0a66b001bd601a0636db22faf41b1ec99a54735877ea"
+          "sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230"
         }
       ]
     },
     {
-      "id": "current-standard-attendance-limit",
-      "review_state": "source-confirmed",
+      "id": "plan-based-non-exclusive-usage-limits",
+      "review_state": "upcoming",
       "consumers": [
         {
-          "path": "help/downloads-and-licensing/index.mdx",
-          "sha256": "0aa5f666c9acc870784671e246bb30a9d144c58dac6365ba6382bbeff40f06c9"
+          "path": "help/billing/faq.mdx",
+          "sha256": "3b1c003cb3929814239a72063da1d3fb5a48471f5388d0b2a9aa077f836de132"
         },
         {
-          "path": "help/downloads-and-licensing/releasing-music.mdx",
-          "sha256": "2c1a589bd7b7324d8a1690608a03114fcc8f27d0c60df74f89078da952f696ba"
+          "path": "help/billing/managing-subscription/downgrading-plan.mdx",
+          "sha256": "58562bfa02d8f4a31532982dad7f0d32f5cdc47ae2bbfa75244cfb9bc7f26b0f"
+        },
+        {
+          "path": "help/billing/managing-subscription/upgrading-plan.mdx",
+          "sha256": "da4313027be7107997012bd9b82aa9c570e5a50f924da49ee86293130efaf4dd"
         },
         {
           "path": "help/downloads-and-licensing/faq.mdx",
-          "sha256": "b5d6d9a8aa5f0ca2684c50d5d216e10b71026931b614265b0d3b2320255dc24a"
+          "sha256": "bfcfb0a7e273b9f5edaf64de4fdc8b6fe01fe09e71f4bb3cbc95fd818af5cf59"
+        },
+        {
+          "path": "help/downloads-and-licensing/index.mdx",
+          "sha256": "36145650ca5df4d1a0e821c617227ec8b837cac1d04e5380ee0abc45c65796cb"
         },
         {
           "path": "help/downloads-and-licensing/license-certificates.mdx",
-          "sha256": "ab99a2c7198195d70414d149b8e6f09dc9144fe0f37ba4bfb7c02cdf880ee89f"
+          "sha256": "1f14fb9fb9d5bc5ca2307a67029ae39487e95aa2931f729d000acb8e56d2f34c"
         },
         {
-          "path": "help/licensing-for-producers/index.mdx",
-          "sha256": "2c4d14dc3d99cbf2a87fd30a8b172c1f62298ac5019f366719eaa79ab9a37d84"
-        },
-        {
-          "path": "help/licensing-for-producers/non-exclusive-licenses.mdx",
-          "sha256": "cb301c9a7b76afe52857268b8542c22044dd87c262f8e40d523407676de7bd49"
-        },
-        {
-          "path": "help/licensing-for-producers/license-certificates.mdx",
-          "sha256": "a408ba574b882d074ef7f907c6c93c67b3cc6359bbee71a69dcb2478ac4abf66"
+          "path": "help/downloads-and-licensing/releasing-music.mdx",
+          "sha256": "4e47c8282dcf880b976576d14d4db31442f944fecca34aeed0e7b2ca83da6fe7"
         },
         {
           "path": "help/legal/license-terms/index.mdx",
-          "sha256": "3f247e3849bbcf6b759f534d47a7e71bb57feb7854d7f764ed459c99179419f8"
-        },
-        {
-          "path": "snippets/data/platform-constants.mdx",
-          "sha256": "040ad897681b74ef4ae930db9b0428829b40ead3fd982ad057bd29cfdb65ba89"
-        },
-        {
-          "path": "help/legal/license-terms/usage-rights.mdx",
-          "sha256": "735a3ca177039f772ba3b2f4a577a5ebcf959c51447a1721893522b0e1dfbacd"
+          "sha256": "5c109ac8efa6b59e481db5cfa8581fbd734d666f0eb23e77596ed108e69e5793"
         },
         {
           "path": "help/legal/license-terms/non-exclusive.mdx",
-          "sha256": "ca844514790831a6222e89454c773ae818f2cafcdd1bc57e38e4aade315e047a"
+          "sha256": "692e7a1d9e96a2ec253ca3539c9b50ebdc7db94a4f5103198cb63dbbef1d3c22"
+        },
+        {
+          "path": "help/legal/license-terms/usage-rights.mdx",
+          "sha256": "49b2cfcf9681c24b192ab0ff552cdb10e113e74140c2bae782e78d99fe756f41"
+        },
+        {
+          "path": "help/legal/subscription-plan-terms.mdx",
+          "sha256": "95b0f4c7c2f3a078a84760692202f3e3108c819e30c1f4db562aea666773d571"
+        },
+        {
+          "path": "help/library/licenses.mdx",
+          "sha256": "3a7ed6b08d3e026431d7ac47b061d2cf470fd0dbe394b19dda6a58d6ea0bc924"
+        },
+        {
+          "path": "help/licensing-for-producers/index.mdx",
+          "sha256": "ef6a52821d0a33601c3de33ef32b4349ba77c028acfde2cb79c03ce9437c708e"
+        },
+        {
+          "path": "help/licensing-for-producers/license-certificates.mdx",
+          "sha256": "7ef3eed9941ed64e1bbdc64966f0c3858730ffe79e9973e9ac23b263b72a14dd"
+        },
+        {
+          "path": "help/licensing-for-producers/non-exclusive-licenses.mdx",
+          "sha256": "352cca0d166f5934e97404846d12219acc24882884f192ec563a9bd7b2b05014"
+        },
+        {
+          "path": "help/plans-and-pricing/choosing-a-plan.mdx",
+          "sha256": "14c3b9a67bfb3179a8b412ab635c6b28625a2dd300ba84cc32bc493f44ec5bf6"
+        },
+        {
+          "path": "help/plans-and-pricing/plan-comparison.mdx",
+          "sha256": "6361cf8ab2a459fb7795b9bf56c44ea801f16950b75166517343b48d8966835c"
+        },
+        {
+          "path": "help/troubleshooting/payment-issues.mdx",
+          "sha256": "4837c615a65cb268c624b4f026e4461c93da049905e151ab07706f63bf7063f0"
+        },
+        {
+          "path": "release-notes/changelog.mdx",
+          "sha256": "7d1d0123359f1542efe7478eb8e0bc36c4231687f9d32b105639b9125fa7dea1"
+        },
+        {
+          "path": "release-notes/v4.0/4.2.1.mdx",
+          "sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230"
+        },
+        {
+          "path": "snippets/data/plan-comparison-table.mdx",
+          "sha256": "82d48d676aa369defb5a99e6fb1e43795effec8fd04de3ac16b962a87e1965d7"
         }
       ]
     },
@@ -551,7 +591,7 @@
       "consumers": [
         {
           "path": "help/beat-requests/understanding-tokens.mdx",
-          "sha256": "3d66eb3001ac3086ad141d5834e0e633a2921fb7aaf1e19488f776f45bb81779"
+          "sha256": "e3e9ee31db7906782c991dadde1d5390ae1ac9d3c93c7ae0298156d4cdee9940"
         },
         {
           "path": "help/billing/refund-policy.mdx",

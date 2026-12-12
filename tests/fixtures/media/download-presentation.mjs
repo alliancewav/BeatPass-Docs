@@ -1,8 +1,6 @@
 // Original: scripts/ci/browser-smoke/listening-dialog-assertions.mjs
-// Original full module SHA256: 9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812
-// Keeps ALL original download facts, row-count, overflow and one-handoff receipt assertions.
-// Only the intermediate screenshot uses the fixed native page viewport, so Puppeteer's
-// element-capture viewport restoration cannot disable mobile touch emulation.
+// Keep the synthetic attachment GET, single handoff and receipt checks.
+// Capture the intermediate screenshot at the native viewport to preserve touch emulation.
 import { writeFile } from "node:fs/promises";
 
 export async function assertDownloadPresentation(page, { output, id, lines }) {
@@ -31,18 +29,28 @@ export async function assertDownloadPresentation(page, { output, id, lines }) {
   }));
   if (facts.rows !== 3 || facts.overflow)
     throw new Error("Download facts are incomplete or clipped");
-  // Observe browser handoff without saving a fixture file or generating rights.
-  await page.evaluate(() => {
-    const original = HTMLAnchorElement.prototype.click;
-    window.__downloadHandoffs = [];
-    window.__restoreDownloadHandoff = () =>
-      (HTMLAnchorElement.prototype.click = original);
-    HTMLAnchorElement.prototype.click = function () {
-      if (this.href.includes("/tracks/11/download"))
-        window.__downloadHandoffs.push(this.href);
-      else original.call(this);
-    };
+  // Exercise the real attachment GET against local synthetic audio. The frame
+  // must retain the player page; no production license or provider is involved.
+  const downloadSession = await page.createCDPSession();
+  await downloadSession.send("Browser.setDownloadBehavior", {
+    behavior: "allow",
+    downloadPath: output,
   });
+  const handoffs = [];
+  const recordHandoff = (request) => {
+    if (
+      request.method() === "GET" &&
+      request.url().includes("/tracks/11/download")
+    )
+      handoffs.push(request.url());
+  };
+  page.on("request", recordHandoff);
+  const originalPageUrl = page.url();
+  const attachmentRequest = page.waitForRequest(
+    (request) =>
+      request.method() === "GET" &&
+      request.url().includes("/tracks/11/download"),
+  );
   const label = lines["Download audio"] || "Download audio";
   await page.waitForFunction(
     (label) =>
@@ -52,12 +60,16 @@ export async function assertDownloadPresentation(page, { output, id, lines }) {
     {},
     label,
   );
-  await page.$$eval(
-    "[data-download-dialog] button",
-    (buttons, label) =>
-      buttons.find((button) => button.textContent.trim() === label).click(),
+  const action = await page.evaluateHandle(
+    (label) =>
+      [...document.querySelectorAll("[data-download-dialog] button")].find(
+        (button) => button.textContent.trim() === label,
+      ),
     label,
   );
+  await action.asElement().click();
+  await action.dispose();
+  await attachmentRequest;
   await page.waitForFunction(
     (label) =>
       document
@@ -67,12 +79,19 @@ export async function assertDownloadPresentation(page, { output, id, lines }) {
     lines["Download requested"] || "Download requested",
   );
   const receipt = await page.$eval("[data-download-dialog]", (el) => ({
-    handoffs: window.__downloadHandoffs,
     licenseLink: !!el.querySelector('a[href="/library/licenses"]'),
     status: !!el.querySelector('[role="status"]'),
   }));
-  await page.evaluate(() => window.__restoreDownloadHandoff());
-  if (receipt.handoffs.length !== 1 || !receipt.licenseLink || !receipt.status)
+  receipt.handoffs = handoffs;
+  receipt.pagePreserved = page.url() === originalPageUrl;
+  page.off("request", recordHandoff);
+  await downloadSession.detach();
+  if (
+    receipt.handoffs.length !== 1 ||
+    !receipt.licenseLink ||
+    !receipt.status ||
+    !receipt.pagePreserved
+  )
     throw new Error(
       "Download handoff lacks certificate guidance or issued twice",
     );
@@ -84,5 +103,5 @@ export async function assertDownloadPresentation(page, { output, id, lines }) {
 
 export const originalDownloadHelper = {
   path: "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-  sha256: "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812",
+  sha256: "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe",
 };

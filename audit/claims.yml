@@ -151,15 +151,17 @@ claims:
   - id: plans.beat-request-limits
     page: help/plans-and-pricing/plan-comparison
     owner: growth
-    claim: Request allowances, prices and benefits are database-backed product configuration.
+    claim: Explorer, Classic, Plus and Pro have monthly Beat Request allowances of 1, 1, 6 and 20 tokens. Explorer is free and the recurring monthly plan prices for Classic, Plus and Pro are CAD 29, CAD 49 and CAD 89 before subscription platform fees. Pro waives the platform fee on eligible exclusive purchases.
     evidence:
+      - production:https://open.beatpass.ca/pricing
+      - common/Billing/PricingPageController.php
       - app/Services/BeatRequestTokenService.php:397-426
       - common/Billing/Models/Product.php:19-31
-      - database/seeders/BillingPlanSeeder.php:12-102
-    status: review-warning
-    warning: Current named-plan catalog, prices, allowances and benefits have not been verified. Numeric plan references have been removed from the shared comparison and constants. Current guides link to Pricing and checkout; fallback and seed values cannot establish the live catalog.
-    source_sha: d545521b5d5380e0c158ab407fedc04fddf6544e
-    verified_at: 2026-10-06
+      - app/Services/TrackPurchaseService.php
+    status: verified
+    review_state: live-observed
+    verified_at: 2026-12-11
+    verification_scope: Observed the public Pricing response for plan names, prices, feature lists, token limits, and the exclusive-purchase fee setting. Actual payments and issuance of licenses were outside this review. Current Pricing and checkout remain the reference as offers change.
   - id: roles.producer-standard-downloads
     page: help/getting-started/understanding-roles
     owner: product

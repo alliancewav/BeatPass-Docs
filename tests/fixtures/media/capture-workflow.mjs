@@ -847,15 +847,15 @@ export async function captureWorkflow({
     }
   }
   if (device === "mobile" && flow.id === "license-wallet") {
-    // Keep the page heading/search visible while the complete first result
-    // clears the real fixed player. The floating chapter nav settles in-frame.
+    // Keep the search and the entire matching license above the mini player.
+    // The audio retention notice above the search can wrap to several lines.
     for (let attempt = 0; attempt < 3; attempt++) {
       await wait(350);
       const aligned = await page.evaluate(() => {
-        const heading = [...document.querySelectorAll("h1,h2")].find(
-          (node) => node.textContent.trim() === "Your licenses",
+        const search = [...document.querySelectorAll("label")].find(
+          (node) => node.textContent.trim() === "Search licenses",
         );
-        if (!heading) throw new Error("Wallet heading is missing");
+        if (!search) throw new Error("License search is missing");
         const navs = [
           ...document.querySelectorAll(
             '[data-app-navbar],[data-app-navbar-navigation],[data-floating-navigation="true"]',
@@ -865,7 +865,7 @@ export async function captureWorkflow({
           0,
           ...navs.map((nav) => nav.getBoundingClientRect().bottom),
         );
-        const delta = heading.getBoundingClientRect().top - clear - 16;
+        const delta = search.getBoundingClientRect().top - clear - 6;
         if (Math.abs(delta) < 1) return true;
         window.scrollBy({ top: delta, behavior: "instant" });
         return false;
@@ -892,6 +892,12 @@ export async function captureWorkflow({
       const width = innerWidth,
         height = innerHeight,
         visible = (el) => {
+          // Closed native disclosures can still expose descendant geometry.
+          // These controls are neither painted nor covered by the page chrome.
+          for (let details = el.closest("details:not([open])"); details;
+            details = details.parentElement?.closest("details:not([open])")) {
+            if (!details.querySelector(":scope > summary")?.contains(el)) return false;
+          }
           const r = el.getBoundingClientRect();
           return (
             r.width > 0 &&

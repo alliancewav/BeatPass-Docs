@@ -116,7 +116,7 @@
             "xp_reward": 1000,
             "xpAwarded": 1000,
             "points": 1000,
-            "icon": "\u2b50"
+            "icon": "⭐"
           },
           {
             "key": "track_producer",
@@ -137,7 +137,7 @@
             "xp_reward": 500,
             "xpAwarded": 500,
             "points": 500,
-            "icon": "\ud83c\udfb6"
+            "icon": "🎶"
           },
           {
             "key": "collaboration_enthusiast",
@@ -158,7 +158,7 @@
             "xp_reward": 500,
             "xpAwarded": 500,
             "points": 500,
-            "icon": "\ud83e\udd1d"
+            "icon": "🤝"
           },
           {
             "key": "oracle",
@@ -179,7 +179,7 @@
             "xp_reward": 300,
             "xpAwarded": 300,
             "points": 300,
-            "icon": "\ud83d\udcdd"
+            "icon": "📝"
           },
           {
             "key": "photogenic",
@@ -200,7 +200,7 @@
             "xp_reward": 200,
             "xpAwarded": 200,
             "points": 200,
-            "icon": "\ud83c\udfad"
+            "icon": "🎭"
           },
           {
             "key": "prolific_creator",
@@ -221,7 +221,7 @@
             "xp_reward": 1500,
             "xpAwarded": 0,
             "points": 1500,
-            "icon": "\ud83c\udfbc"
+            "icon": "🎼"
           },
           {
             "key": "production_master",
@@ -242,7 +242,7 @@
             "xp_reward": 3000,
             "xpAwarded": 0,
             "points": 3000,
-            "icon": "\ud83c\udf9b\ufe0f"
+            "icon": "🎛️"
           },
           {
             "key": "studio_legend",
@@ -263,7 +263,7 @@
             "xp_reward": 5000,
             "xpAwarded": 0,
             "points": 5000,
-            "icon": "\ud83c\udfc6"
+            "icon": "🏆"
           },
           {
             "key": "chart_topper",
@@ -284,7 +284,7 @@
             "xp_reward": 2000,
             "xpAwarded": 0,
             "points": 2000,
-            "icon": "\ud83d\udcc8"
+            "icon": "📈"
           },
           {
             "key": "viral_hit",
@@ -305,7 +305,7 @@
             "xp_reward": 3500,
             "xpAwarded": 0,
             "points": 3500,
-            "icon": "\ud83d\udd25"
+            "icon": "🔥"
           },
           {
             "key": "metadata_whiz",
@@ -326,7 +326,7 @@
             "xp_reward": 800,
             "xpAwarded": 0,
             "points": 800,
-            "icon": "\ud83d\udcca"
+            "icon": "📊"
           },
           {
             "key": "metadata_maven",
@@ -347,7 +347,7 @@
             "xp_reward": 1500,
             "xpAwarded": 0,
             "points": 1500,
-            "icon": "\ud83d\udc8e"
+            "icon": "💎"
           },
           {
             "key": "metadata_architect",
@@ -368,7 +368,7 @@
             "xp_reward": 2500,
             "xpAwarded": 0,
             "points": 2500,
-            "icon": "\ud83c\udfd7\ufe0f"
+            "icon": "🏗️"
           },
           {
             "key": "model",
@@ -389,7 +389,7 @@
             "xp_reward": 500,
             "xpAwarded": 0,
             "points": 500,
-            "icon": "\ud83d\udcf8"
+            "icon": "📸"
           },
           {
             "key": "linked",
@@ -410,7 +410,7 @@
             "xp_reward": 400,
             "xpAwarded": 0,
             "points": 400,
-            "icon": "\ud83d\udd17"
+            "icon": "🔗"
           },
           {
             "key": "genre_specialist",
@@ -431,7 +431,7 @@
             "xp_reward": 1500,
             "xpAwarded": 0,
             "points": 1500,
-            "icon": "\ud83c\udfaf"
+            "icon": "🎯"
           },
           {
             "key": "genre_virtuoso",
@@ -452,7 +452,7 @@
             "xp_reward": 4000,
             "xpAwarded": 0,
             "points": 4000,
-            "icon": "\ud83c\udfa8"
+            "icon": "🎨"
           },
           {
             "key": "genre_master",
@@ -473,7 +473,7 @@
             "xp_reward": 2500,
             "xpAwarded": 0,
             "points": 2500,
-            "icon": "\ud83c\udf08"
+            "icon": "🌈"
           },
           {
             "key": "team_player",
@@ -494,7 +494,7 @@
             "xp_reward": 1500,
             "xpAwarded": 0,
             "points": 1500,
-            "icon": "\ud83d\udc65"
+            "icon": "👥"
           },
           {
             "key": "bridge_builder",
@@ -515,7 +515,7 @@
             "xp_reward": 3000,
             "xpAwarded": 0,
             "points": 3000,
-            "icon": "\ud83c\udf09"
+            "icon": "🌉"
           },
           {
             "key": "network_spider",
@@ -536,7 +536,7 @@
             "xp_reward": 5000,
             "xpAwarded": 0,
             "points": 5000,
-            "icon": "\ud83d\udd77\ufe0f"
+            "icon": "🕷️"
           },
           {
             "key": "rising_talent",
@@ -557,7 +557,7 @@
             "xp_reward": 2000,
             "xpAwarded": 0,
             "points": 2000,
-            "icon": "\ud83c\udf1f"
+            "icon": "🌟"
           },
           {
             "key": "elite_producer",
@@ -578,7 +578,7 @@
             "xp_reward": 3500,
             "xpAwarded": 0,
             "points": 3500,
-            "icon": "\ud83d\udcab"
+            "icon": "💫"
           },
           {
             "key": "legendary_producer",
@@ -599,7 +599,7 @@
             "xp_reward": 6000,
             "xpAwarded": 0,
             "points": 6000,
-            "icon": "\ud83d\udc51"
+            "icon": "👑"
           },
           {
             "key": "track_excellence",
@@ -620,7 +620,7 @@
             "xp_reward": 1800,
             "xpAwarded": 0,
             "points": 1800,
-            "icon": "\u2728"
+            "icon": "✨"
           },
           {
             "key": "early_adopter",
@@ -641,7 +641,7 @@
             "xp_reward": 1000,
             "xpAwarded": 0,
             "points": 1000,
-            "icon": "\ud83d\ude80"
+            "icon": "🚀"
           },
           {
             "key": "rising",
@@ -662,7 +662,7 @@
             "xp_reward": 150,
             "xpAwarded": 0,
             "points": 150,
-            "icon": "\ud83d\udcc5"
+            "icon": "📅"
           },
           {
             "key": "seasoned",
@@ -683,7 +683,7 @@
             "xp_reward": 300,
             "xpAwarded": 0,
             "points": 300,
-            "icon": "\ud83d\udd50"
+            "icon": "🕐"
           },
           {
             "key": "og",
@@ -704,7 +704,7 @@
             "xp_reward": 600,
             "xpAwarded": 0,
             "points": 600,
-            "icon": "\ud83c\udf96\ufe0f"
+            "icon": "🎖️"
           },
           {
             "key": "veteran",
@@ -725,7 +725,7 @@
             "xp_reward": 1000,
             "xpAwarded": 0,
             "points": 1000,
-            "icon": "\ud83c\udfc5"
+            "icon": "🏅"
           },
           {
             "key": "legacy",
@@ -746,7 +746,7 @@
             "xp_reward": 1500,
             "xpAwarded": 0,
             "points": 1500,
-            "icon": "\ud83c\udfdb\ufe0f"
+            "icon": "🏛️"
           },
           {
             "key": "top_biller",
@@ -767,7 +767,7 @@
             "xp_reward": 800,
             "xpAwarded": 0,
             "points": 800,
-            "icon": "\ud83d\udcb0"
+            "icon": "💰"
           },
           {
             "key": "shadow_regent",
@@ -788,7 +788,7 @@
             "xp_reward": 200,
             "xpAwarded": 0,
             "points": 200,
-            "icon": "\ud83c\udf83"
+            "icon": "🎃"
           },
           {
             "key": "santas_helper",
@@ -809,7 +809,7 @@
             "xp_reward": 200,
             "xpAwarded": 0,
             "points": 200,
-            "icon": "\ud83c\udf85"
+            "icon": "🎅"
           },
           {
             "key": "opening_act",
@@ -830,7 +830,7 @@
             "xp_reward": 200,
             "xpAwarded": 0,
             "points": 200,
-            "icon": "\ud83c\udf8a"
+            "icon": "🎊"
           },
           {
             "key": "lover_boy",
@@ -851,7 +851,7 @@
             "xp_reward": 200,
             "xpAwarded": 0,
             "points": 200,
-            "icon": "\ud83d\udc95"
+            "icon": "💕"
           },
           {
             "key": "request_responder",
@@ -872,7 +872,7 @@
             "xp_reward": 300,
             "xpAwarded": 0,
             "points": 300,
-            "icon": "\ud83c\udfaf"
+            "icon": "🎯"
           },
           {
             "key": "beat_hunter",
@@ -893,7 +893,7 @@
             "xp_reward": 800,
             "xpAwarded": 0,
             "points": 800,
-            "icon": "\ud83c\udfaa"
+            "icon": "🎪"
           },
           {
             "key": "request_champion",
@@ -914,7 +914,7 @@
             "xp_reward": 1500,
             "xpAwarded": 0,
             "points": 1500,
-            "icon": "\ud83c\udfc6"
+            "icon": "🏆"
           },
           {
             "key": "custom_king",
@@ -935,7 +935,7 @@
             "xp_reward": 3500,
             "xpAwarded": 0,
             "points": 3500,
-            "icon": "\ud83d\udc51"
+            "icon": "👑"
           },
           {
             "key": "quick_draw",
@@ -956,7 +956,7 @@
             "xp_reward": 500,
             "xpAwarded": 0,
             "points": 500,
-            "icon": "\u26a1"
+            "icon": "⚡"
           }
         ],
         "stats": {
@@ -1320,9 +1320,9 @@
           {
             "currency": "CAD",
             "minorUnitFactor": 100,
-            "totalEarnedMinor": 38450,
-            "waitingMinor": 1850,
-            "sendingMinor": 2600,
+            "totalEarnedMinor": 34445,
+            "waitingMinor": 445,
+            "sendingMinor": 0,
             "sentMinor": 34000,
             "delayedMinor": 0
           }
@@ -1398,7 +1398,7 @@
           "id": "demo-earning-4",
           "type": "subscription",
           "occurredAt": "2026-10-28T12:00:00Z",
-          "amountMinor": 1850,
+          "amountMinor": 185,
           "minorUnitFactor": 100,
           "currency": "CAD",
           "status": "waiting",
@@ -1409,16 +1409,26 @@
             "start": "2026-09-01",
             "end": "2026-10-01"
           },
-          "statusReason": null
+          "statusReason": "accumulating_high_fee",
+          "payoutBundle": {
+            "kind": "accumulating",
+            "key": "accumulation-42",
+            "amountMinor": 445,
+            "earningCount": 2,
+            "feeMinor": 615,
+            "minimumMinor": 615,
+            "configuredMinimumMinor": 100,
+            "suggestBankReview": true
+          }
         },
         {
           "id": "demo-earning-5",
           "type": "subscription",
           "occurredAt": "2026-10-28T12:00:00Z",
-          "amountMinor": 2600,
+          "amountMinor": 260,
           "minorUnitFactor": 100,
           "currency": "CAD",
-          "status": "sending",
+          "status": "waiting",
           "statusGroup": "waiting",
           "provider": "wise",
           "track": null,
@@ -1426,14 +1436,24 @@
             "start": "2026-09-01",
             "end": "2026-10-01"
           },
-          "statusReason": null
+          "statusReason": "accumulating_high_fee",
+          "payoutBundle": {
+            "kind": "accumulating",
+            "key": "accumulation-42",
+            "amountMinor": 445,
+            "earningCount": 2,
+            "feeMinor": 615,
+            "minimumMinor": 615,
+            "configuredMinimumMinor": 100,
+            "suggestBankReview": true
+          }
         }
       ],
       "counts": {
         "all": 5,
         "completed": 3,
-        "waiting": 1,
-        "sending": 1,
+        "waiting": 2,
+        "sending": 0,
         "needs_attention": 0,
         "refunded": 0,
         "sales": 3,

@@ -44,12 +44,12 @@
     "caption": "Share a focused home for your music. Example with demo data."
   },
   "license-wallet": {
-    "alt": "Your licenses filtered to Golden Hour, with its Active license card, Details and Download actions",
-    "caption": "Find your license, then open its details or request the audio download. Example with demo data."
+    "alt": "Active Golden Hour license with separate Download audio and Download certificate buttons",
+    "caption": "Search for a beat, then choose the audio file or its certificate. Example with demo data."
   },
   "download": {
-    "alt": "The Download requested confirmation and My licenses action",
-    "caption": "Check the browser download, then keep your certificate close. Example with demo data."
+    "alt": "Download requested confirmation with an audio backup reminder and a My licenses button",
+    "caption": "Keep a copy of the audio and open My licenses to find your certificate. Example with demo data."
   },
   "license-verification": {
     "alt": "A public license record confirmation with its certificate details",
@@ -60,8 +60,8 @@
     "caption": "Keep your account and certificate details accurate. Example with demo data."
   },
   "billing": {
-    "alt": "Billing with a Demo plan, renewal details and payment-method controls",
-    "caption": "Review your plan and payment method. Demo example; check your account for current amounts and options."
+    "alt": "Billing with Check plan-change status, the current plan and renewal details",
+    "caption": "Check the status of a plan change before trying again. The example uses a demo plan and sample renewal date."
   },
   "privacy": {
     "alt": "Privacy choices with Refuse, Accept and Privacy preferences",

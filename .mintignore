@@ -16,6 +16,12 @@ package-lock.json
 # Unused starter snippet; retained locally to preserve existing work.
 assets/snippets/
 
+# The guides use reviewed figures in assets/media/screenshots/.
+# Keep older captures and unused starter illustrations out of the site.
+assets/screenshots/
+assets/images/
+assets/credit-card.png
+
 .docs-runtime/
 
 # The read-only application checkout used by CI is never documentation content.

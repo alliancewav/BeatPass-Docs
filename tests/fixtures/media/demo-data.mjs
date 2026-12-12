@@ -193,6 +193,17 @@ const page = (data) => ({
   to: data.length,
 });
 export function specialResponse(endpoint, fixture, params = new URLSearchParams()) {
+  if (endpoint === "artist/wise/exchange-rates" && params.get("source") === "CAD" && params.get("target") === "USD") {
+    return {
+      source: "CAD",
+      target: "USD",
+      points: [
+        { date: "2026-10-26", rate: 0.72 },
+        { date: "2026-10-27", rate: 0.73 },
+        { date: "2026-10-28", rate: 0.725 },
+      ],
+    };
+  }
   const insights = insightsResponse(endpoint, fixture, params);
   if (insights !== undefined) return insights;
   const now = "2026-11-03T05:00:00Z",

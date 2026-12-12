@@ -25,7 +25,7 @@ import NeedHelp from "/snippets/sections/need-help.mdx";
   <Card title="One current route" icon="route">
     Once BEATPAY is active, new eligible earnings use the saved bank destination.
   </Card>
-  <Card title="Currency context" icon="chart-line">
+  <Card title="Exchange rates" icon="chart-line">
     Compare recent exchange-rate history before a payout is created.
   </Card>
   <Card title="Masked account display" icon="shield-halved">
@@ -45,7 +45,7 @@ You may see:
 | **Upgrade to BEATPAY** | An active legacy Stripe account remains the current route and BEATPAY is available |
 | **BEATPAY setup is under review** | Submitted details are being reviewed |
 | **BEATPAY is ready** | Eligible earnings use the saved destination |
-| **Use a different bank account** | Replace the current BEATPAY destination |
+| **Use a different bank account** | Start verifying a replacement while your current bank remains active |
 
 New and resumed Stripe setup are not offered from **Finances**.
 
@@ -113,13 +113,9 @@ Your bank account currency can differ from your local currency, but the receivin
 
 ## Currency Context
 
-Expand **Currency context** below Finance activity to compare the available payout source and bank currencies. Before a destination is saved, a comparison currency may be available to change.
+Select **Currency** to jump to the exchange-rate chart and converter. The chart compares CAD with your verified bank currency, or with USD if your account receives CAD or your bank setup is incomplete. Select **Swap currencies** to reverse the pair.
 
-Select **7D**, **30D**, or **90D** to review the recent rate, low, and high. Point to the graph or use the Left and Right Arrow keys to inspect a date.
-
-<Warning>
-  Historical exchange-rate context is not a payout quote. The rate used for a payout can differ from the graph.
-</Warning>
+The converter estimates amounts using past exchange rates. See [Finances](/help/producer-dashboard/finances#currency-context) for how to inspect a date and compare amounts.
 
 ## How Bank Details Are Handled
 

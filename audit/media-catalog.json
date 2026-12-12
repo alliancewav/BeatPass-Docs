@@ -7571,8 +7571,8 @@
     },
     {
       "id": "billing",
-      "alt": "Billing with a Demo plan, renewal details and payment-method controls",
-      "caption": "Review your plan and payment method. Demo example; check your account for current amounts and options.",
+      "alt": "Billing with Check plan-change status, the current plan and renewal details",
+      "caption": "Check the status of a plan change before trying again. The example uses a demo plan and sample renewal date.",
       "variants": {
         "desktop-light": {
           "id": "billing",
@@ -7581,21 +7581,21 @@
           "state": "populated",
           "requested_route": "/billing",
           "route": "/billing?visual-smoke=1",
-          "captured_at": "2026-11-03T16:41:11.744Z",
+          "captured_at": "2026-12-12T07:09:14.881Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "fd4dbaab25b401c489fa59fd003fc290c8f2a69f89b30d138df5da7231c467e3",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -7622,20 +7622,18 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            }
           },
           "theme": "light",
           "synthetic": true,
@@ -7699,7 +7697,7 @@
           "image": {
             "width": 1440,
             "height": 1000,
-            "sha256": "f28611eab1e0a53b59c42debeb9b2df5ffc5b7dcbdf05ecead92098899bf7ab3"
+            "sha256": "e1a62d989aace1dcfb7a9a51458d634ada39698b561ba213836b05f58fb52bd7"
           },
           "crop": {
             "reviewed": true,
@@ -7760,7 +7758,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999999, 0.00110442, -0.00110442, 0.999999, 0, 0)",
+                  "transform": "matrix(0.999964, 0.00843159, -0.00843159, 0.999964, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -7771,214 +7769,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:16.967Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
-          },
-          "placement": "After the introductory explanation, before the task steps.",
-          "caption": "Example with demo data. An example billing overview. Plan names and amounts are demo data.",
-          "limitations": [
-            "Synthetic example; no live customer, payment, payout or database behavior is certified."
-          ]
-        },
-        "desktop-dark": {
-          "id": "billing",
-          "workflow": "billing",
-          "path": "/assets/media/screenshots/billing/populated/desktop-dark.png",
-          "state": "populated",
-          "requested_route": "/billing",
-          "route": "/billing?visual-smoke=1",
-          "captured_at": "2026-11-03T16:41:15.632Z",
-          "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
-            "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
-            "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "fd4dbaab25b401c489fa59fd003fc290c8f2a69f89b30d138df5da7231c467e3",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
-            "download_helper": {
-              "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
-            },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
-            "font_assets": [
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf",
-                "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b",
-                "bytes": 123720
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf",
-                "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f",
-                "bytes": 123904
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf",
-                "sha256": "f478ba88b0292e685e487901dfbb1401457d32d6ebee4030cdfd5698235bffa8",
-                "bytes": 124288
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf",
-                "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190",
-                "bytes": 124292
-              }
-            ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_source": "https://open.beatpass.ca/",
-            "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-            "navigation": {
-              "source": "https://open.beatpass.ca/",
-              "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
-              "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
-          },
-          "theme": "dark",
-          "synthetic": true,
-          "viewport": {
-            "width": 1440,
-            "height": 1000
-          },
-          "artwork": {
-            "ready": true,
-            "visible_images": 2,
-            "bad_images": [],
-            "visible_discs": 1,
-            "unpainted_discs": []
-          },
-          "actor": {
-            "role": "customer",
-            "raw_role_names": [],
-            "authenticated": true,
-            "user_id": 99,
-            "permissions": [
-              "backstageRequests.create",
-              "comments.create",
-              "comments.view",
-              "custom_pages.view",
-              "files.create",
-              "localizations.view",
-              "lyrics.view",
-              "music.download",
-              "music.embed",
-              "music.play",
-              "music.view",
-              "plans.view",
-              "playlists.create",
-              "playlists.view",
-              "tags.view",
-              "uploads.create",
-              "users.view"
-            ],
-            "owned_artist_ids": [],
-            "primary_artist_id": null,
-            "has_admin": false,
-            "can_create_music": false,
-            "is_producer": false,
-            "valid_subscription": true,
-            "paid_download_subscription": true,
-            "track": {
-              "id": 11,
-              "owner_id": 1099,
-              "viewer_owns_track": false,
-              "licensing_type": "non_exclusive_only",
-              "non_exclusive_available": true,
-              "exclusive_status": "not_available"
-            },
-            "paid_product_download_permission": true
-          },
-          "capture": {
-            "mode": "viewport",
-            "full_page": false,
-            "capture_beyond_viewport": false
-          },
-          "image": {
-            "width": 1440,
-            "height": 1000,
-            "sha256": "2c7a89f00468e179163bc6ef47710d2a1fd4c0be2edea3cf24275f537441e79a"
-          },
-          "crop": {
-            "reviewed": true,
-            "method": "unmodified full viewport; no ElementHandle.screenshot or pixel edits",
-            "full_controls": true,
-            "vertical_complete": null,
-            "target": null,
-            "checks": {
-              "target": null,
-              "font": {
-                "family": "Roboto, \"Noto Sans SC\", \"Noto Sans KR\", \"Microsoft YaHei\", \"Malgun Gothic\", sans-serif",
-                "loaded": true
-              },
-              "viewport": {
-                "width": 1440,
-                "height": 1000
-              },
-              "horizontal_overflow": false,
-              "clipped_controls": [],
-              "intentional_navigation_scroll": [],
-              "visible_control_count": 22,
-              "headings": [
-                "Billing & Subscription",
-                "Current plan",
-                "Demo plan",
-                "Benefits",
-                "Payment method",
-                "Payment history"
-              ],
-              "desktop_insights": null,
-              "framework_overlay": false,
-              "placeholder_labels": [],
-              "accidental_text_selection": 0,
-              "images": [
-                {
-                  "loaded": true,
-                  "object_fit": "contain",
-                  "object_position": "0% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [],
-                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "AL"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "matrix(1, 0.000851321, -0.000851321, 1, 0, 0)",
-                  "filter": "none",
-                  "opacity": "0",
-                  "svg_text": [
-                    "PINE AVENUE",
-                    "GOLDEN HOUR"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                }
-              ]
-            },
-            "reviewed_at": "2026-11-04T02:21:16.967Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-12T07:12:45.456Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. An example billing overview. Plan names and amounts are demo data.",
@@ -7993,21 +7785,21 @@
           "state": "current-plan",
           "requested_route": "/billing",
           "route": "/billing?visual-smoke=1",
-          "captured_at": "2026-11-03T16:41:28.608Z",
+          "captured_at": "2026-12-12T07:10:14.257Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "fd4dbaab25b401c489fa59fd003fc290c8f2a69f89b30d138df5da7231c467e3",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -8034,20 +7826,18 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            }
           },
           "theme": "light",
           "synthetic": true,
@@ -8134,7 +7924,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "d3adbe33ed6da7a81f79372948c24b7510231adc2e1e0c766a94381a67e53bef"
+            "sha256": "09f9875ed8a9eb3439015d9e2e89fbaf1dafa68d6f307a846525aecb91093b2e"
           },
           "crop": {
             "reviewed": true,
@@ -8143,8 +7933,8 @@
             "vertical_complete": true,
             "target": {
               "selector": "[data-docs-phone-task]",
-              "top": 199,
-              "bottom": 726.5,
+              "top": 293,
+              "bottom": 820.5,
               "left": 16,
               "right": 374,
               "height": 527.5,
@@ -8154,8 +7944,8 @@
             "checks": {
               "target": {
                 "selector": "[data-docs-phone-task]",
-                "top": 199,
-                "bottom": 726.5,
+                "top": 293,
+                "bottom": 820.5,
                 "left": 16,
                 "right": 374,
                 "height": 527.5,
@@ -8173,13 +7963,12 @@
               "horizontal_overflow": false,
               "clipped_controls": [],
               "intentional_navigation_scroll": [],
-              "visible_control_count": 10,
+              "visible_control_count": 12,
               "headings": [
                 "Billing & Subscription",
                 "Current plan",
                 "Demo plan",
-                "Benefits",
-                "Payment method"
+                "Benefits"
               ],
               "desktop_insights": null,
               "framework_overlay": false,
@@ -8212,7 +8001,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(1, 0.00088446, -0.00088446, 1, 0, 0)",
+                  "transform": "matrix(0.999989, 0.00475635, -0.00475635, 0.999989, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -8223,8 +8012,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:16.967Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-12T07:12:45.456Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. The current illustrative Demo plan and its Change and Cancel actions.",
@@ -8232,28 +8021,28 @@
             "Synthetic example; no live customer, payment, payout or database behavior is certified."
           ]
         },
-        "mobile-dark": {
+        "desktop-dark": {
           "id": "billing",
           "workflow": "billing",
-          "path": "/assets/media/screenshots/billing/current-plan/mobile-dark.png",
-          "state": "current-plan",
+          "path": "/assets/media/screenshots/billing/populated/desktop-dark.png",
+          "state": "populated",
           "requested_route": "/billing",
           "route": "/billing?visual-smoke=1",
-          "captured_at": "2026-11-03T16:41:32.391Z",
+          "captured_at": "2026-12-12T07:11:10.138Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "fd4dbaab25b401c489fa59fd003fc290c8f2a69f89b30d138df5da7231c467e3",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -8280,20 +8069,222 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
+            }
+          },
+          "theme": "dark",
+          "synthetic": true,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "artwork": {
+            "ready": true,
+            "visible_images": 2,
+            "bad_images": [],
+            "visible_discs": 1,
+            "unpainted_discs": []
+          },
+          "actor": {
+            "role": "customer",
+            "raw_role_names": [],
+            "authenticated": true,
+            "user_id": 99,
+            "permissions": [
+              "backstageRequests.create",
+              "comments.create",
+              "comments.view",
+              "custom_pages.view",
+              "files.create",
+              "localizations.view",
+              "lyrics.view",
+              "music.download",
+              "music.embed",
+              "music.play",
+              "music.view",
+              "plans.view",
+              "playlists.create",
+              "playlists.view",
+              "tags.view",
+              "uploads.create",
+              "users.view"
+            ],
+            "owned_artist_ids": [],
+            "primary_artist_id": null,
+            "has_admin": false,
+            "can_create_music": false,
+            "is_producer": false,
+            "valid_subscription": true,
+            "paid_download_subscription": true,
+            "track": {
+              "id": 11,
+              "owner_id": 1099,
+              "viewer_owns_track": false,
+              "licensing_type": "non_exclusive_only",
+              "non_exclusive_available": true,
+              "exclusive_status": "not_available"
             },
+            "paid_product_download_permission": true
+          },
+          "capture": {
+            "mode": "viewport",
+            "full_page": false,
+            "capture_beyond_viewport": false
+          },
+          "image": {
+            "width": 1440,
+            "height": 1000,
+            "sha256": "d5cb9f18892eadb403c750b6d42096a2411b4f72e8578e557d0b5a77fb4eb467"
+          },
+          "crop": {
+            "reviewed": true,
+            "method": "unmodified full viewport; no ElementHandle.screenshot or pixel edits",
+            "full_controls": true,
+            "vertical_complete": null,
+            "target": null,
+            "checks": {
+              "target": null,
+              "font": {
+                "family": "Roboto, \"Noto Sans SC\", \"Noto Sans KR\", \"Microsoft YaHei\", \"Malgun Gothic\", sans-serif",
+                "loaded": true
+              },
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              },
+              "horizontal_overflow": false,
+              "clipped_controls": [],
+              "intentional_navigation_scroll": [],
+              "visible_control_count": 22,
+              "headings": [
+                "Billing & Subscription",
+                "Current plan",
+                "Demo plan",
+                "Benefits",
+                "Payment method",
+                "Payment history"
+              ],
+              "desktop_insights": null,
+              "framework_overlay": false,
+              "placeholder_labels": [],
+              "accidental_text_selection": 0,
+              "images": [
+                {
+                  "loaded": true,
+                  "object_fit": "contain",
+                  "object_position": "0% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [],
+                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "AL"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "matrix(0.999984, 0.00558774, -0.00558774, 0.999984, 0, 0)",
+                  "filter": "none",
+                  "opacity": "0",
+                  "svg_text": [
+                    "PINE AVENUE",
+                    "GOLDEN HOUR"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                }
+              ]
+            },
+            "reviewed_at": "2026-12-12T07:12:45.456Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
+          },
+          "placement": "After the introductory explanation, before the task steps.",
+          "caption": "Example with demo data. An example billing overview. Plan names and amounts are demo data.",
+          "limitations": [
+            "Synthetic example; no live customer, payment, payout or database behavior is certified."
+          ]
+        },
+        "mobile-dark": {
+          "id": "billing",
+          "workflow": "billing",
+          "path": "/assets/media/screenshots/billing/current-plan/mobile-dark.png",
+          "state": "current-plan",
+          "requested_route": "/billing",
+          "route": "/billing?visual-smoke=1",
+          "captured_at": "2026-12-12T07:12:08.845Z",
+          "source": {
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.15.1",
+            "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
+            "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
+            "download_helper": {
+              "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
+            },
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
+            "font_assets": [
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf",
+                "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b",
+                "bytes": 123720
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf",
+                "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f",
+                "bytes": 123904
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf",
+                "sha256": "f478ba88b0292e685e487901dfbb1401457d32d6ebee4030cdfd5698235bffa8",
+                "bytes": 124288
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf",
+                "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190",
+                "bytes": 124292
+              }
+            ],
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
             "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            "navigation_source": "https://open.beatpass.ca/",
+            "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
+            "navigation": {
+              "source": "https://open.beatpass.ca/",
+              "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+              "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+              "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
+            }
           },
           "theme": "dark",
           "synthetic": true,
@@ -8380,7 +8371,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "73189f12153c70b33426b73d305d3b13b14f2e03265b3ae3855ac163c3cf7557"
+            "sha256": "87462bde3e0c0a99a575e2ea01b2c42ff85e2ec6bbcdd22c75ae2addbb88820c"
           },
           "crop": {
             "reviewed": true,
@@ -8389,8 +8380,8 @@
             "vertical_complete": true,
             "target": {
               "selector": "[data-docs-phone-task]",
-              "top": 199,
-              "bottom": 726.5,
+              "top": 293,
+              "bottom": 820.5,
               "left": 16,
               "right": 374,
               "height": 527.5,
@@ -8400,8 +8391,8 @@
             "checks": {
               "target": {
                 "selector": "[data-docs-phone-task]",
-                "top": 199,
-                "bottom": 726.5,
+                "top": 293,
+                "bottom": 820.5,
                 "left": 16,
                 "right": 374,
                 "height": 527.5,
@@ -8419,13 +8410,12 @@
               "horizontal_overflow": false,
               "clipped_controls": [],
               "intentional_navigation_scroll": [],
-              "visible_control_count": 10,
+              "visible_control_count": 12,
               "headings": [
                 "Billing & Subscription",
                 "Current plan",
                 "Demo plan",
-                "Benefits",
-                "Payment method"
+                "Benefits"
               ],
               "desktop_insights": null,
               "framework_overlay": false,
@@ -8458,7 +8448,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(1, 0.000244771, -0.000244771, 1, 0, 0)",
+                  "transform": "matrix(0.999977, 0.00671216, -0.00671216, 0.999977, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -8469,8 +8459,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:16.967Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-12T07:12:45.457Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. The current illustrative Demo plan and its Change and Cancel actions.",
@@ -11895,8 +11885,8 @@
     },
     {
       "id": "download",
-      "alt": "The Download requested confirmation and My licenses action",
-      "caption": "Check the browser download, then keep your certificate close. Example with demo data.",
+      "alt": "Download requested confirmation with an audio backup reminder and a My licenses button",
+      "caption": "Keep a copy of the audio and open My licenses to find your certificate. Example with demo data.",
       "variants": {
         "desktop-light": {
           "id": "download",
@@ -11905,21 +11895,21 @@
           "state": "requested",
           "requested_route": "/track/11/golden-hour",
           "route": "/track/11/golden-hour?visual-smoke=1",
-          "captured_at": "2026-11-13T19:43:42.658Z",
+          "captured_at": "2026-12-12T07:09:01.961Z",
           "source": {
-            "head": "1b0eebeb34b62fc9b9480e830f897b1c7ff558d5",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b2a86c6a9c84b2085f39560d42509090aeb6aa003319c2b7edc29caaacde27f1",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "d2e0875a0485043d2c5e33827f0c709b39f51227331e7a373bb0e7b8541687bc",
-            "harness_sha256": "79c7bc532d040ef8567a6b1123df55be852446cfe469eef323a19ddd70a6116c",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-13T19:41:54.116Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -12021,7 +12011,7 @@
           "image": {
             "width": 1440,
             "height": 1000,
-            "sha256": "1c5cae4a3bbc802e11d4592715f23851d5046e970dd94878759c2e58a7cd1fa7"
+            "sha256": "71645d4081796d28a06b9af27876c3eb0f5d2bf6e2f764c39201ea6f9311007b"
           },
           "crop": {
             "reviewed": true,
@@ -12030,22 +12020,22 @@
             "vertical_complete": true,
             "target": {
               "selector": "[data-download-dialog]",
-              "top": 302,
-              "bottom": 698,
+              "top": 278.625,
+              "bottom": 721.375,
               "left": 410,
               "right": 1030,
-              "height": 396,
+              "height": 442.75,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "[data-download-dialog]",
-                "top": 302,
-                "bottom": 698,
+                "top": 278.625,
+                "bottom": 721.375,
                 "left": 410,
                 "right": 1030,
-                "height": 396,
+                "height": 442.75,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -12101,7 +12091,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999998, 0.00184975, -0.00184975, 0.999998, 0, 0)",
+                  "transform": "none",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -12149,8 +12139,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-13T20:14:25.912Z",
-            "visual_review": "Inspected all 28 originals: complete current license and download tasks, loaded artwork, native iPhone framing and real light/dark themes. Independent reviews cover playback, queue, wallet, requests and Discover; Discover native controls additionally verified against exact PNG pixels. Each workflow has one immutable source, fixture and harness quad."
+            "reviewed_at": "2026-12-12T07:12:45.394Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. The browser has received the file handoff. File saving depends on your browser.",
@@ -12165,21 +12155,21 @@
           "state": "requested",
           "requested_route": "/track/11/golden-hour",
           "route": "/track/11/golden-hour?visual-smoke=1",
-          "captured_at": "2026-11-13T19:47:08.511Z",
+          "captured_at": "2026-12-12T07:10:00.678Z",
           "source": {
-            "head": "1b0eebeb34b62fc9b9480e830f897b1c7ff558d5",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b2a86c6a9c84b2085f39560d42509090aeb6aa003319c2b7edc29caaacde27f1",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "d2e0875a0485043d2c5e33827f0c709b39f51227331e7a373bb0e7b8541687bc",
-            "harness_sha256": "79c7bc532d040ef8567a6b1123df55be852446cfe469eef323a19ddd70a6116c",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-13T19:41:54.116Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -12304,7 +12294,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "75c18b50139b9ad1fadd75edefca930afb941f0c5f18294db77608d7f7285e0a"
+            "sha256": "dc5941d710aae44d543beb71c24a020bde542558866dbe5a2aca6071ac266e21"
           },
           "crop": {
             "reviewed": true,
@@ -12313,22 +12303,22 @@
             "vertical_complete": true,
             "target": {
               "selector": "[data-download-dialog]",
-              "top": 209.25,
-              "bottom": 634.75,
+              "top": 174.5,
+              "bottom": 669.5,
               "left": 19.5,
               "right": 370.5,
-              "height": 425.5,
+              "height": 495,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "[data-download-dialog]",
-                "top": 209.25,
-                "bottom": 634.75,
+                "top": 174.5,
+                "bottom": 669.5,
                 "left": 19.5,
                 "right": 370.5,
-                "height": 425.5,
+                "height": 495,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -12382,7 +12372,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999998, 0.0018286, -0.0018286, 0.999998, 0, 0)",
+                  "transform": "matrix(0.999999, 0.00154348, -0.00154348, 0.999999, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -12430,8 +12420,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-13T20:14:25.912Z",
-            "visual_review": "Inspected all 28 originals: complete current license and download tasks, loaded artwork, native iPhone framing and real light/dark themes. Independent reviews cover playback, queue, wallet, requests and Discover; Discover native controls additionally verified against exact PNG pixels. Each workflow has one immutable source, fixture and harness quad."
+            "reviewed_at": "2026-12-12T07:12:45.395Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. The browser has received the file handoff. File saving depends on your browser.",
@@ -12446,21 +12436,21 @@
           "state": "requested",
           "requested_route": "/track/11/golden-hour",
           "route": "/track/11/golden-hour?visual-smoke=1",
-          "captured_at": "2026-11-13T19:49:52.439Z",
+          "captured_at": "2026-12-12T07:10:57.503Z",
           "source": {
-            "head": "1b0eebeb34b62fc9b9480e830f897b1c7ff558d5",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b2a86c6a9c84b2085f39560d42509090aeb6aa003319c2b7edc29caaacde27f1",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "d2e0875a0485043d2c5e33827f0c709b39f51227331e7a373bb0e7b8541687bc",
-            "harness_sha256": "79c7bc532d040ef8567a6b1123df55be852446cfe469eef323a19ddd70a6116c",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-13T19:41:54.116Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -12562,7 +12552,7 @@
           "image": {
             "width": 1440,
             "height": 1000,
-            "sha256": "3b8c3df49f804cb4783cfc8979d6f1d3a744b050fbcfeb2c158f644d409227f7"
+            "sha256": "ad657405d7df259fc999bd2cef0034c5f5e0bd4527270858825071a7ad507974"
           },
           "crop": {
             "reviewed": true,
@@ -12571,22 +12561,22 @@
             "vertical_complete": true,
             "target": {
               "selector": "[data-download-dialog]",
-              "top": 302,
-              "bottom": 698,
+              "top": 278.625,
+              "bottom": 721.375,
               "left": 410,
               "right": 1030,
-              "height": 396,
+              "height": 442.75,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "[data-download-dialog]",
-                "top": 302,
-                "bottom": 698,
+                "top": 278.625,
+                "bottom": 721.375,
                 "left": 410,
                 "right": 1030,
-                "height": 396,
+                "height": 442.75,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -12690,8 +12680,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-13T20:14:25.912Z",
-            "visual_review": "Inspected all 28 originals: complete current license and download tasks, loaded artwork, native iPhone framing and real light/dark themes. Independent reviews cover playback, queue, wallet, requests and Discover; Discover native controls additionally verified against exact PNG pixels. Each workflow has one immutable source, fixture and harness quad."
+            "reviewed_at": "2026-12-12T07:12:45.395Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. The browser has received the file handoff. File saving depends on your browser.",
@@ -12706,21 +12696,21 @@
           "state": "requested",
           "requested_route": "/track/11/golden-hour",
           "route": "/track/11/golden-hour?visual-smoke=1",
-          "captured_at": "2026-11-13T19:51:54.386Z",
+          "captured_at": "2026-12-12T07:11:55.880Z",
           "source": {
-            "head": "1b0eebeb34b62fc9b9480e830f897b1c7ff558d5",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b2a86c6a9c84b2085f39560d42509090aeb6aa003319c2b7edc29caaacde27f1",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "d2e0875a0485043d2c5e33827f0c709b39f51227331e7a373bb0e7b8541687bc",
-            "harness_sha256": "79c7bc532d040ef8567a6b1123df55be852446cfe469eef323a19ddd70a6116c",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-13T19:41:54.116Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -12845,7 +12835,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "2d71642b01979c993eaae3db48b37c5a9339b68742d0f269fddc75051f465689"
+            "sha256": "9e97a317e9a3fb8a525739528588d185d23ac94ebc6d42e500d11fecdb477f0d"
           },
           "crop": {
             "reviewed": true,
@@ -12854,22 +12844,22 @@
             "vertical_complete": true,
             "target": {
               "selector": "[data-download-dialog]",
-              "top": 209.25,
-              "bottom": 634.75,
+              "top": 174.5,
+              "bottom": 669.5,
               "left": 19.5,
               "right": 370.5,
-              "height": 425.5,
+              "height": 495,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "[data-download-dialog]",
-                "top": 209.25,
-                "bottom": 634.75,
+                "top": 174.5,
+                "bottom": 669.5,
                 "left": 19.5,
                 "right": 370.5,
-                "height": 425.5,
+                "height": 495,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -12923,7 +12913,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999999, 0.00119073, -0.00119073, 0.999999, 0, 0)",
+                  "transform": "matrix(1, 0.000439548, -0.000439548, 1, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -12971,8 +12961,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-13T20:14:25.912Z",
-            "visual_review": "Inspected all 28 originals: complete current license and download tasks, loaded artwork, native iPhone framing and real light/dark themes. Independent reviews cover playback, queue, wallet, requests and Discover; Discover native controls additionally verified against exact PNG pixels. Each workflow has one immutable source, fixture and harness quad."
+            "reviewed_at": "2026-12-12T07:12:45.395Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. The browser has received the file handoff. File saving depends on your browser.",
@@ -12994,21 +12984,21 @@
           "state": "populated",
           "requested_route": "/producer-dashboard/finances",
           "route": "/producer-dashboard/finances?visual-smoke=1",
-          "captured_at": "2026-11-03T16:44:48.415Z",
+          "captured_at": "2026-12-11T01:21:33.228Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "856e10ba191447fabe280cd63b3b36334b383fb82f99fe538c42acbb41f66547",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "4cd7b9031d4d3b5c44b463775e8cca37273c9804345359ca5d6a4febc52c2e62",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "2f736658eb9995b5adbc5e8ae0ed1292c484e2cd535115395f1b52ecd4a4ff88",
+            "harness_sha256": "50744258510a3f5c3ac19fc015ee6ee3665815964d3142c0f77f4db0e6561c8a",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-11T01:20:56.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -13035,26 +13025,24 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            }
           },
           "theme": "light",
           "synthetic": true,
           "viewport": {
             "width": 1440,
-            "height": 1219
+            "height": 1000
           },
           "artwork": {
             "ready": true,
@@ -13113,38 +13101,38 @@
           },
           "image": {
             "width": 786,
-            "height": 859,
-            "sha256": "53d6b28a12a025b708765bad78d2a8a2602f11943e351d8f51022b573616261c"
+            "height": 556,
+            "sha256": "a13450dd0cd0b4697659efe00fc55134041141fd33658c08c8c89e9577028567"
           },
           "crop": {
             "reviewed": true,
             "method": "native browser clip of complete focused panel; no pixel edits",
             "document_clip": {
               "x": 483,
-              "y": 1012.25,
+              "y": 951,
               "width": 786,
-              "height": 859
+              "height": 556
             },
             "full_controls": true,
             "vertical_complete": true,
             "target": {
               "selector": "#finances-activity",
-              "top": 132.25,
-              "bottom": 991.25,
+              "top": 132,
+              "bottom": 688,
               "left": 483,
               "right": 1269,
-              "height": 859,
+              "height": 556,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "#finances-activity",
-                "top": 132.25,
-                "bottom": 991.25,
+                "top": 132,
+                "bottom": 688,
                 "left": 483,
                 "right": 1269,
-                "height": 859,
+                "height": 556,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -13154,20 +13142,15 @@
               },
               "viewport": {
                 "width": 1440,
-                "height": 1219
+                "height": 1000
               },
               "horizontal_overflow": false,
               "clipped_controls": [],
               "intentional_navigation_scroll": [],
-              "visible_control_count": 54,
+              "visible_control_count": 41,
               "headings": [
                 "Finance activity",
-                "Golden Hour",
-                "Pocket Theory",
-                "Night Garden",
-                "Subscription earnings",
-                "Subscription earnings",
-                "Currency contextCompare recent exchange-rate history before a BEATPAY payout is created."
+                "CAD to USD exchange rate"
               ],
               "desktop_insights": null,
               "framework_overlay": false,
@@ -13200,7 +13183,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999999, 0.00108603, -0.00108603, 0.999999, 0, 0)",
+                  "transform": "matrix(0.99923, 0.0392236, -0.0392236, 0.99923, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -13211,251 +13194,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.401Z",
-            "visual_review": "Inspected all four original PNGs. Desktop complete Finance activity panel has five coherent example entries; phone focuses on the complete expanded Golden Hour earning and status explanation. Adjacent later rows and pagination are context below the task; no live payout is claimed."
-          },
-          "placement": "Beside Finance activity and earning-status steps; this is the complete activity list, not the full earnings overview.",
-          "caption": "Example with demo data. Finance activity with illustrative amounts and statuses.",
-          "limitations": [
-            "Synthetic example; no live customer, payment, payout or database behavior is certified."
-          ]
-        },
-        "desktop-dark": {
-          "id": "finances",
-          "workflow": "finances",
-          "path": "/assets/media/screenshots/finances/populated/desktop-dark.png",
-          "state": "populated",
-          "requested_route": "/producer-dashboard/finances",
-          "route": "/producer-dashboard/finances?visual-smoke=1",
-          "captured_at": "2026-11-03T16:44:52.541Z",
-          "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
-            "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
-            "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "4cd7b9031d4d3b5c44b463775e8cca37273c9804345359ca5d6a4febc52c2e62",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
-            "download_helper": {
-              "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
-            },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
-            "font_assets": [
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf",
-                "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b",
-                "bytes": 123720
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf",
-                "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f",
-                "bytes": 123904
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf",
-                "sha256": "f478ba88b0292e685e487901dfbb1401457d32d6ebee4030cdfd5698235bffa8",
-                "bytes": 124288
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf",
-                "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190",
-                "bytes": 124292
-              }
-            ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_source": "https://open.beatpass.ca/",
-            "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-            "navigation": {
-              "source": "https://open.beatpass.ca/",
-              "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
-              "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
-          },
-          "theme": "dark",
-          "synthetic": true,
-          "viewport": {
-            "width": 1440,
-            "height": 1219
-          },
-          "artwork": {
-            "ready": true,
-            "visible_images": 3,
-            "bad_images": [],
-            "visible_discs": 1,
-            "unpainted_discs": []
-          },
-          "actor": {
-            "role": "producer",
-            "raw_role_names": [],
-            "authenticated": true,
-            "user_id": 101,
-            "permissions": [
-              "backstageRequests.create",
-              "comments.create",
-              "comments.view",
-              "custom_pages.view",
-              "files.create",
-              "localizations.view",
-              "lyrics.view",
-              "music.create",
-              "music.embed",
-              "music.play",
-              "music.view",
-              "plans.view",
-              "playlists.create",
-              "playlists.view",
-              "tags.view",
-              "uploads.create",
-              "users.view"
-            ],
-            "owned_artist_ids": [
-              5
-            ],
-            "primary_artist_id": 5,
-            "has_admin": false,
-            "can_create_music": true,
-            "is_producer": true,
-            "valid_subscription": false,
-            "paid_download_subscription": false,
-            "track": {
-              "id": 11,
-              "owner_id": 101,
-              "viewer_owns_track": true,
-              "licensing_type": "non_exclusive_only",
-              "non_exclusive_available": true,
-              "exclusive_status": "not_available"
-            },
-            "paid_product_download_permission": false
-          },
-          "capture": {
-            "mode": "native-clip",
-            "full_page": false,
-            "capture_beyond_viewport": false
-          },
-          "image": {
-            "width": 786,
-            "height": 859,
-            "sha256": "aa710b5182becb3f6b2d4a24d9b1d30e3e18555cfbf0a74bb270581911c3b562"
-          },
-          "crop": {
-            "reviewed": true,
-            "method": "native browser clip of complete focused panel; no pixel edits",
-            "document_clip": {
-              "x": 483,
-              "y": 1012.25,
-              "width": 786,
-              "height": 859
-            },
-            "full_controls": true,
-            "vertical_complete": true,
-            "target": {
-              "selector": "#finances-activity",
-              "top": 126.25,
-              "bottom": 985.25,
-              "left": 483,
-              "right": 1269,
-              "height": 859,
-              "complete": true,
-              "occluded_controls": []
-            },
-            "checks": {
-              "target": {
-                "selector": "#finances-activity",
-                "top": 126.25,
-                "bottom": 985.25,
-                "left": 483,
-                "right": 1269,
-                "height": 859,
-                "complete": true,
-                "occluded_controls": []
-              },
-              "font": {
-                "family": "Roboto, \"Noto Sans SC\", \"Noto Sans KR\", \"Microsoft YaHei\", \"Malgun Gothic\", sans-serif",
-                "loaded": true
-              },
-              "viewport": {
-                "width": 1440,
-                "height": 1219
-              },
-              "horizontal_overflow": false,
-              "clipped_controls": [],
-              "intentional_navigation_scroll": [],
-              "visible_control_count": 55,
-              "headings": [
-                "Finance activity",
-                "Golden Hour",
-                "Pocket Theory",
-                "Night Garden",
-                "Subscription earnings",
-                "Subscription earnings",
-                "Currency contextCompare recent exchange-rate history before a BEATPAY payout is created."
-              ],
-              "desktop_insights": null,
-              "framework_overlay": false,
-              "placeholder_labels": [],
-              "accidental_text_selection": 0,
-              "images": [
-                {
-                  "loaded": true,
-                  "object_fit": "contain",
-                  "object_position": "0% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [],
-                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "AL"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "contain",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [],
-                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "matrix(1, 0.000665214, -0.000665214, 1, 0, 0)",
-                  "filter": "none",
-                  "opacity": "0",
-                  "svg_text": [
-                    "PINE AVENUE",
-                    "GOLDEN HOUR"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                }
-              ]
-            },
-            "reviewed_at": "2026-11-04T02:21:17.401Z",
-            "visual_review": "Inspected all four original PNGs. Desktop complete Finance activity panel has five coherent example entries; phone focuses on the complete expanded Golden Hour earning and status explanation. Adjacent later rows and pagination are context below the task; no live payout is claimed."
+            "reviewed_at": "2026-12-11T01:24:44.991Z",
+            "visual_review": "Inspected all eight original images. Desktop Finances shows the new filters, payout statuses, grouped pending earnings and its minimum. The iPhone 13 task contains the full opened earning and payout summary. The bank currency step contains the selector, guidance, Back and Continue controls at every viewport. Both configured themes render readable text, and the examples contain synthetic records."
           },
           "placement": "Beside Finance activity and earning-status steps; this is the complete activity list, not the full earnings overview.",
           "caption": "Example with demo data. Finance activity with illustrative amounts and statuses.",
@@ -13470,21 +13210,21 @@
           "state": "earning-detail",
           "requested_route": "/producer-dashboard/finances",
           "route": "/producer-dashboard/finances?visual-smoke=1",
-          "captured_at": "2026-11-03T16:45:09.295Z",
+          "captured_at": "2026-12-11T01:22:03.111Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "856e10ba191447fabe280cd63b3b36334b383fb82f99fe538c42acbb41f66547",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "4cd7b9031d4d3b5c44b463775e8cca37273c9804345359ca5d6a4febc52c2e62",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "2f736658eb9995b5adbc5e8ae0ed1292c484e2cd535115395f1b52ecd4a4ff88",
+            "harness_sha256": "50744258510a3f5c3ac19fc015ee6ee3665815964d3142c0f77f4db0e6561c8a",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-11T01:20:56.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -13511,20 +13251,18 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            }
           },
           "theme": "light",
           "synthetic": true,
@@ -13613,7 +13351,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "be0709726351927c3f254741f106ce3e78ccdbe92b461fc242f452978e73a8cd"
+            "sha256": "fe4151f7a9cc52caef0fa0f8c81f81e328869b20af817b11cf2f9d33beee2899"
           },
           "crop": {
             "reviewed": true,
@@ -13622,22 +13360,22 @@
             "vertical_complete": true,
             "target": {
               "selector": "article[data-finance-activity]:has(details[open])",
-              "top": 189,
-              "bottom": 466,
+              "top": 189.25,
+              "bottom": 485.75,
               "left": 29,
               "right": 361,
-              "height": 277,
+              "height": 296.5,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "article[data-finance-activity]:has(details[open])",
-                "top": 189,
-                "bottom": 466,
+                "top": 189.25,
+                "bottom": 485.75,
                 "left": 29,
                 "right": 361,
-                "height": 277,
+                "height": 296.5,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -13677,13 +13415,9 @@
                   "bottom": 167
                 }
               ],
-              "visible_control_count": 23,
+              "visible_control_count": 22,
               "headings": [
-                "Golden Hour",
-                "Pocket Theory",
-                "Night Garden",
-                "Subscription earnings",
-                "Subscription earnings"
+                "Finance activity"
               ],
               "desktop_insights": null,
               "framework_overlay": false,
@@ -13716,7 +13450,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999996, 0.00272268, -0.00272268, 0.999996, 0, 0)",
+                  "transform": "matrix(0.999842, 0.0177778, -0.0177778, 0.999842, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -13727,8 +13461,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.401Z",
-            "visual_review": "Inspected all four original PNGs. Desktop complete Finance activity panel has five coherent example entries; phone focuses on the complete expanded Golden Hour earning and status explanation. Adjacent later rows and pagination are context below the task; no live payout is claimed."
+            "reviewed_at": "2026-12-11T01:24:44.992Z",
+            "visual_review": "Inspected all eight original images. Desktop Finances shows the new filters, payout statuses, grouped pending earnings and its minimum. The iPhone 13 task contains the full opened earning and payout summary. The bank currency step contains the selector, guidance, Back and Continue controls at every viewport. Both configured themes render readable text, and the examples contain synthetic records."
           },
           "placement": "Beside Finance activity and earning-status steps; this is the complete activity list, not the full earnings overview.",
           "caption": "Example with demo data. One illustrative earning and its payout-status explanation.",
@@ -13736,28 +13470,28 @@
             "Synthetic example; no live customer, payment, payout or database behavior is certified."
           ]
         },
-        "mobile-dark": {
+        "desktop-dark": {
           "id": "finances",
           "workflow": "finances",
-          "path": "/assets/media/screenshots/finances/earning-detail/mobile-dark.png",
-          "state": "earning-detail",
+          "path": "/assets/media/screenshots/finances/populated/desktop-dark.png",
+          "state": "populated",
           "requested_route": "/producer-dashboard/finances",
           "route": "/producer-dashboard/finances?visual-smoke=1",
-          "captured_at": "2026-11-03T16:45:14.551Z",
+          "captured_at": "2026-12-11T01:22:46.480Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "856e10ba191447fabe280cd63b3b36334b383fb82f99fe538c42acbb41f66547",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "4cd7b9031d4d3b5c44b463775e8cca37273c9804345359ca5d6a4febc52c2e62",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "2f736658eb9995b5adbc5e8ae0ed1292c484e2cd535115395f1b52ecd4a4ff88",
+            "harness_sha256": "50744258510a3f5c3ac19fc015ee6ee3665815964d3142c0f77f4db0e6561c8a",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-11T01:20:56.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -13784,20 +13518,244 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
+            }
+          },
+          "theme": "dark",
+          "synthetic": true,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "artwork": {
+            "ready": true,
+            "visible_images": 2,
+            "bad_images": [],
+            "visible_discs": 1,
+            "unpainted_discs": []
+          },
+          "actor": {
+            "role": "producer",
+            "raw_role_names": [],
+            "authenticated": true,
+            "user_id": 101,
+            "permissions": [
+              "backstageRequests.create",
+              "comments.create",
+              "comments.view",
+              "custom_pages.view",
+              "files.create",
+              "localizations.view",
+              "lyrics.view",
+              "music.create",
+              "music.embed",
+              "music.play",
+              "music.view",
+              "plans.view",
+              "playlists.create",
+              "playlists.view",
+              "tags.view",
+              "uploads.create",
+              "users.view"
+            ],
+            "owned_artist_ids": [
+              5
+            ],
+            "primary_artist_id": 5,
+            "has_admin": false,
+            "can_create_music": true,
+            "is_producer": true,
+            "valid_subscription": false,
+            "paid_download_subscription": false,
+            "track": {
+              "id": 11,
+              "owner_id": 101,
+              "viewer_owns_track": true,
+              "licensing_type": "non_exclusive_only",
+              "non_exclusive_available": true,
+              "exclusive_status": "not_available"
             },
+            "paid_product_download_permission": false
+          },
+          "capture": {
+            "mode": "native-clip",
+            "full_page": false,
+            "capture_beyond_viewport": false
+          },
+          "image": {
+            "width": 786,
+            "height": 556,
+            "sha256": "854bc05476b637859243941a25ce8842589a7694b91f99045feb3927115e40cb"
+          },
+          "crop": {
+            "reviewed": true,
+            "method": "native browser clip of complete focused panel; no pixel edits",
+            "document_clip": {
+              "x": 483,
+              "y": 951,
+              "width": 786,
+              "height": 556
+            },
+            "full_controls": true,
+            "vertical_complete": true,
+            "target": {
+              "selector": "#finances-activity",
+              "top": 132,
+              "bottom": 688,
+              "left": 483,
+              "right": 1269,
+              "height": 556,
+              "complete": true,
+              "occluded_controls": []
+            },
+            "checks": {
+              "target": {
+                "selector": "#finances-activity",
+                "top": 132,
+                "bottom": 688,
+                "left": 483,
+                "right": 1269,
+                "height": 556,
+                "complete": true,
+                "occluded_controls": []
+              },
+              "font": {
+                "family": "Roboto, \"Noto Sans SC\", \"Noto Sans KR\", \"Microsoft YaHei\", \"Malgun Gothic\", sans-serif",
+                "loaded": true
+              },
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              },
+              "horizontal_overflow": false,
+              "clipped_controls": [],
+              "intentional_navigation_scroll": [],
+              "visible_control_count": 41,
+              "headings": [
+                "Finance activity",
+                "CAD to USD exchange rate"
+              ],
+              "desktop_insights": null,
+              "framework_overlay": false,
+              "placeholder_labels": [],
+              "accidental_text_selection": 0,
+              "images": [
+                {
+                  "loaded": true,
+                  "object_fit": "contain",
+                  "object_position": "0% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [],
+                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "AL"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "matrix(0.999992, 0.00410596, -0.00410596, 0.999992, 0, 0)",
+                  "filter": "none",
+                  "opacity": "0",
+                  "svg_text": [
+                    "PINE AVENUE",
+                    "GOLDEN HOUR"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                }
+              ]
+            },
+            "reviewed_at": "2026-12-11T01:24:44.992Z",
+            "visual_review": "Inspected all eight original images. Desktop Finances shows the new filters, payout statuses, grouped pending earnings and its minimum. The iPhone 13 task contains the full opened earning and payout summary. The bank currency step contains the selector, guidance, Back and Continue controls at every viewport. Both configured themes render readable text, and the examples contain synthetic records."
+          },
+          "placement": "Beside Finance activity and earning-status steps; this is the complete activity list, not the full earnings overview.",
+          "caption": "Example with demo data. Finance activity with illustrative amounts and statuses.",
+          "limitations": [
+            "Synthetic example; no live customer, payment, payout or database behavior is certified."
+          ]
+        },
+        "mobile-dark": {
+          "id": "finances",
+          "workflow": "finances",
+          "path": "/assets/media/screenshots/finances/earning-detail/mobile-dark.png",
+          "state": "earning-detail",
+          "requested_route": "/producer-dashboard/finances",
+          "route": "/producer-dashboard/finances?visual-smoke=1",
+          "captured_at": "2026-12-11T01:23:45.894Z",
+          "source": {
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.23.2",
+            "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
+            "frontend_sha256": "856e10ba191447fabe280cd63b3b36334b383fb82f99fe538c42acbb41f66547",
+            "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
+            "fixture_sha256": "2f736658eb9995b5adbc5e8ae0ed1292c484e2cd535115395f1b52ecd4a4ff88",
+            "harness_sha256": "50744258510a3f5c3ac19fc015ee6ee3665815964d3142c0f77f4db0e6561c8a",
+            "download_helper": {
+              "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
+            },
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-11T01:20:56.364Z",
+            "font_assets": [
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf",
+                "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b",
+                "bytes": 123720
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf",
+                "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f",
+                "bytes": 123904
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf",
+                "sha256": "f478ba88b0292e685e487901dfbb1401457d32d6ebee4030cdfd5698235bffa8",
+                "bytes": 124288
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf",
+                "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190",
+                "bytes": 124292
+              }
+            ],
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
             "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            "navigation_source": "https://open.beatpass.ca/",
+            "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
+            "navigation": {
+              "source": "https://open.beatpass.ca/",
+              "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+              "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+              "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
+            }
           },
           "theme": "dark",
           "synthetic": true,
@@ -13886,7 +13844,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "5ed1527b185719b30861dcba5bd09084b2f50d06597f65e9ad141b45851e101c"
+            "sha256": "9ed2308c74950d44c95fd305408856684a7f97d2d366470ad69dedf54a9454a8"
           },
           "crop": {
             "reviewed": true,
@@ -13895,22 +13853,22 @@
             "vertical_complete": true,
             "target": {
               "selector": "article[data-finance-activity]:has(details[open])",
-              "top": 189,
-              "bottom": 466,
+              "top": 189.25,
+              "bottom": 485.75,
               "left": 29,
               "right": 361,
-              "height": 277,
+              "height": 296.5,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "article[data-finance-activity]:has(details[open])",
-                "top": 189,
-                "bottom": 466,
+                "top": 189.25,
+                "bottom": 485.75,
                 "left": 29,
                 "right": 361,
-                "height": 277,
+                "height": 296.5,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -13927,36 +13885,32 @@
               "intentional_navigation_scroll": [
                 {
                   "scrollable_navigation": true,
-                  "label": "Leaderboards",
-                  "left": -52.703125,
-                  "right": 57.515625,
+                  "label": "Progress",
+                  "left": -52.03125,
+                  "right": 28.296875,
                   "top": 68,
                   "bottom": 112
                 },
                 {
                   "scrollable_navigation": true,
-                  "label": "Beat Requests",
-                  "left": 353.15625,
-                  "right": 467.78125,
+                  "label": "My Licenses",
+                  "left": 331.9375,
+                  "right": 434.15625,
                   "top": 68,
                   "bottom": 112
                 },
                 {
                   "scrollable_navigation": true,
-                  "label": "Currency",
-                  "left": 306.515625,
-                  "right": 390.671875,
+                  "label": "Earnings",
+                  "left": -1,
+                  "right": 81.703125,
                   "top": 123,
                   "bottom": 167
                 }
               ],
-              "visible_control_count": 23,
+              "visible_control_count": 22,
               "headings": [
-                "Golden Hour",
-                "Pocket Theory",
-                "Night Garden",
-                "Subscription earnings",
-                "Subscription earnings"
+                "Finance activity"
               ],
               "desktop_insights": null,
               "framework_overlay": false,
@@ -13989,7 +13943,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(1, 0.000249723, -0.000249723, 1, 0, 0)",
+                  "transform": "matrix(0.998245, 0.0592131, -0.0592131, 0.998245, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -14000,8 +13954,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.401Z",
-            "visual_review": "Inspected all four original PNGs. Desktop complete Finance activity panel has five coherent example entries; phone focuses on the complete expanded Golden Hour earning and status explanation. Adjacent later rows and pagination are context below the task; no live payout is claimed."
+            "reviewed_at": "2026-12-11T01:24:44.992Z",
+            "visual_review": "Inspected all eight original images. Desktop Finances shows the new filters, payout statuses, grouped pending earnings and its minimum. The iPhone 13 task contains the full opened earning and payout summary. The bank currency step contains the selector, guidance, Back and Continue controls at every viewport. Both configured themes render readable text, and the examples contain synthetic records."
           },
           "placement": "Beside Finance activity and earning-status steps; this is the complete activity list, not the full earnings overview.",
           "caption": "Example with demo data. One illustrative earning and its payout-status explanation.",
@@ -21148,8 +21102,8 @@
     },
     {
       "id": "license-wallet",
-      "alt": "Your licenses filtered to Golden Hour, with its Active license card, Details and Download actions",
-      "caption": "Find your license, then open its details or request the audio download. Example with demo data.",
+      "alt": "Active Golden Hour license with separate Download audio and Download certificate buttons",
+      "caption": "Search for a beat, then choose the audio file or its certificate. Example with demo data.",
       "variants": {
         "desktop-light": {
           "id": "license-wallet",
@@ -21158,21 +21112,21 @@
           "state": "populated",
           "requested_route": "/library/licenses?search=Golden%20Hour",
           "route": "/library/licenses?search=Golden+Hour&visual-smoke=1",
-          "captured_at": "2026-11-14T04:39:11.649Z",
+          "captured_at": "2026-12-12T07:08:43.536Z",
           "source": {
-            "head": "1b0eebeb34b62fc9b9480e830f897b1c7ff558d5",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "c9a8bf785851104474bda4b99d8d0bbe3bb55d4d89c3e1847218776e824fe21f",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "e33516bb83d6c30f7e862e72b0ffcc852ce2e6c29af8bfb2f1d248a215db7762",
-            "harness_sha256": "fa0bca947d831e06239a05f2798411d6d009560677ca807f4622e2a037782627",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-14T04:37:21.639Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -21274,7 +21228,7 @@
           "image": {
             "width": 1440,
             "height": 1000,
-            "sha256": "d1a25635a9f88aec0daaa9408795d23b2a0933c98c9f3b459cca9d9794712120"
+            "sha256": "867b5e801e3e4936ae20f3dd08d9bffc8967aa0f6007b021eeb40dde1bd88b7f"
           },
           "crop": {
             "reviewed": true,
@@ -21284,10 +21238,10 @@
             "target": {
               "selector": "[class*=\"container/license-wallet\"]",
               "top": 194,
-              "bottom": 732,
+              "bottom": 818.75,
               "left": 270,
               "right": 1395,
-              "height": 538,
+              "height": 624.75,
               "complete": true,
               "occluded_controls": []
             },
@@ -21295,10 +21249,10 @@
               "target": {
                 "selector": "[class*=\"container/license-wallet\"]",
                 "top": 194,
-                "bottom": 732,
+                "bottom": 818.75,
                 "left": 270,
                 "right": 1395,
-                "height": 538,
+                "height": 624.75,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -21349,7 +21303,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999996, 0.00274165, -0.00274165, 0.999996, 0, 0)",
+                  "transform": "none",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -21366,7 +21320,7 @@
                   "filter": "none",
                   "opacity": "1",
                   "svg_text": null,
-                  "source_id": "cd1d94c639bcb388806e5205a600f42ae1ab5b6a244c3a154ba1c5bd8adf37de"
+                  "source_id": "b8662416a14d453fa1b4a85ea370ed92447de219d2f583a75608ba3b3da992b8"
                 },
                 {
                   "loaded": true,
@@ -21382,7 +21336,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999996, 0.00281322, -0.00281322, 0.999996, 0, 0)",
+                  "transform": "matrix(1, 0.000931929, -0.000931929, 1, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -21393,8 +21347,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-14T04:40:24.457Z",
-            "visual_review": "Inspected all four unmodified PNGs after the latest auto-fit wallet grid and title-wrap changes: complete license card, loaded disc artwork, readable search and filter controls, complete Details and Download actions, desktop Verify/QR, native iPhone framing and configured themes. No clipping or squeezed task controls."
+            "reviewed_at": "2026-12-12T07:12:45.329Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "Before the steps for finding license details, certificates and verification actions.",
           "caption": "Example with demo data. License records in your account.",
@@ -21409,21 +21363,21 @@
           "state": "find-active-license",
           "requested_route": "/library/licenses?search=Golden%20Hour",
           "route": "/library/licenses?search=Golden+Hour&visual-smoke=1",
-          "captured_at": "2026-11-14T04:39:25.503Z",
+          "captured_at": "2026-12-12T07:09:40.933Z",
           "source": {
-            "head": "1b0eebeb34b62fc9b9480e830f897b1c7ff558d5",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "c9a8bf785851104474bda4b99d8d0bbe3bb55d4d89c3e1847218776e824fe21f",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "e33516bb83d6c30f7e862e72b0ffcc852ce2e6c29af8bfb2f1d248a215db7762",
-            "harness_sha256": "fa0bca947d831e06239a05f2798411d6d009560677ca807f4622e2a037782627",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-14T04:37:21.639Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -21548,7 +21502,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "4d63e5dcfc116a5221aafa6a548dfe2b726d31ba9e00272964f76551e30c86bf"
+            "sha256": "5695497d743ff3389e9c0f30cd93a3c4dd64ef1c0608925ca67771cefbc4bf6e"
           },
           "crop": {
             "reviewed": true,
@@ -21557,22 +21511,22 @@
             "vertical_complete": true,
             "target": {
               "selector": "[data-license-pass]",
-              "top": 474,
-              "bottom": 690,
+              "top": 371.5,
+              "bottom": 691.5,
               "left": 14,
               "right": 382,
-              "height": 216,
+              "height": 320,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "[data-license-pass]",
-                "top": 474,
-                "bottom": 690,
+                "top": 371.5,
+                "bottom": 691.5,
                 "left": 14,
                 "right": 382,
-                "height": 216,
+                "height": 320,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -21596,7 +21550,7 @@
                   "bottom": 118
                 }
               ],
-              "visible_control_count": 27,
+              "visible_control_count": 29,
               "headings": [
                 "Your licenses",
                 "Golden Hour"
@@ -21632,7 +21586,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(1, 0.000809005, -0.000809005, 1, 0, 0)",
+                  "transform": "none",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -21655,7 +21609,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(1, 0.000879187, -0.000879187, 1, 0, 0)",
+                  "transform": "matrix(1, 0.000899801, -0.000899801, 1, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -21666,8 +21620,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-14T04:40:24.458Z",
-            "visual_review": "Inspected all four unmodified PNGs after the latest auto-fit wallet grid and title-wrap changes: complete license card, loaded disc artwork, readable search and filter controls, complete Details and Download actions, desktop Verify/QR, native iPhone framing and configured themes. No clipping or squeezed task controls."
+            "reviewed_at": "2026-12-12T07:12:45.329Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "Before the steps for finding license details, certificates and verification actions.",
           "caption": "Example with demo data. License records in your account.",
@@ -21682,21 +21636,21 @@
           "state": "populated",
           "requested_route": "/library/licenses?search=Golden%20Hour",
           "route": "/library/licenses?search=Golden+Hour&visual-smoke=1",
-          "captured_at": "2026-11-14T04:39:38.235Z",
+          "captured_at": "2026-12-12T07:10:39.880Z",
           "source": {
-            "head": "1b0eebeb34b62fc9b9480e830f897b1c7ff558d5",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "c9a8bf785851104474bda4b99d8d0bbe3bb55d4d89c3e1847218776e824fe21f",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "e33516bb83d6c30f7e862e72b0ffcc852ce2e6c29af8bfb2f1d248a215db7762",
-            "harness_sha256": "fa0bca947d831e06239a05f2798411d6d009560677ca807f4622e2a037782627",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-14T04:37:21.639Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -21798,7 +21752,7 @@
           "image": {
             "width": 1440,
             "height": 1000,
-            "sha256": "42778f6cae7687005d4813df9b3cf40cf83c3f3292b79d8326867e469d2a4d21"
+            "sha256": "d0257668698928d3de1c747b970128fe5a3a91cc773ee689564ff5a5f004a034"
           },
           "crop": {
             "reviewed": true,
@@ -21808,10 +21762,10 @@
             "target": {
               "selector": "[class*=\"container/license-wallet\"]",
               "top": 194,
-              "bottom": 732,
+              "bottom": 818.75,
               "left": 270,
               "right": 1395,
-              "height": 538,
+              "height": 624.75,
               "complete": true,
               "occluded_controls": []
             },
@@ -21819,10 +21773,10 @@
               "target": {
                 "selector": "[class*=\"container/license-wallet\"]",
                 "top": 194,
-                "bottom": 732,
+                "bottom": 818.75,
                 "left": 270,
                 "right": 1395,
-                "height": 538,
+                "height": 624.75,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -21873,7 +21827,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999999, 0.00132012, -0.00132012, 0.999999, 0, 0)",
+                  "transform": "none",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -21890,7 +21844,7 @@
                   "filter": "none",
                   "opacity": "1",
                   "svg_text": null,
-                  "source_id": "377138a3483f5cba1ddd96fdee090ebe5bffabd718222b75da1242dac2b95ee3"
+                  "source_id": "9e98888d76e06e6750061f6541057e86e622549f09afe09ecff4e6834bf2d104"
                 },
                 {
                   "loaded": true,
@@ -21906,7 +21860,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999999, 0.00160837, -0.00160837, 0.999999, 0, 0)",
+                  "transform": "matrix(0.999999, 0.00152862, -0.00152862, 0.999999, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -21917,8 +21871,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-14T04:40:24.458Z",
-            "visual_review": "Inspected all four unmodified PNGs after the latest auto-fit wallet grid and title-wrap changes: complete license card, loaded disc artwork, readable search and filter controls, complete Details and Download actions, desktop Verify/QR, native iPhone framing and configured themes. No clipping or squeezed task controls."
+            "reviewed_at": "2026-12-12T07:12:45.329Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "Before the steps for finding license details, certificates and verification actions.",
           "caption": "Example with demo data. License records in your account.",
@@ -21933,21 +21887,21 @@
           "state": "find-active-license",
           "requested_route": "/library/licenses?search=Golden%20Hour",
           "route": "/library/licenses?search=Golden+Hour&visual-smoke=1",
-          "captured_at": "2026-11-14T04:39:51.637Z",
+          "captured_at": "2026-12-12T07:11:35.829Z",
           "source": {
-            "head": "1b0eebeb34b62fc9b9480e830f897b1c7ff558d5",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "c9a8bf785851104474bda4b99d8d0bbe3bb55d4d89c3e1847218776e824fe21f",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "e33516bb83d6c30f7e862e72b0ffcc852ce2e6c29af8bfb2f1d248a215db7762",
-            "harness_sha256": "fa0bca947d831e06239a05f2798411d6d009560677ca807f4622e2a037782627",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-14T04:37:21.639Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -22072,7 +22026,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "3888d70d14951e2c0e0819d859e9c24017130ccebcf54d2af55b93fd90e583d0"
+            "sha256": "ce79c009d8db3b088254acb656dc6f164d19bbe3d8e324588213eb4b49f9368f"
           },
           "crop": {
             "reviewed": true,
@@ -22081,22 +22035,22 @@
             "vertical_complete": true,
             "target": {
               "selector": "[data-license-pass]",
-              "top": 474,
-              "bottom": 690,
+              "top": 371.5,
+              "bottom": 691.5,
               "left": 14,
               "right": 382,
-              "height": 216,
+              "height": 320,
               "complete": true,
               "occluded_controls": []
             },
             "checks": {
               "target": {
                 "selector": "[data-license-pass]",
-                "top": 474,
-                "bottom": 690,
+                "top": 371.5,
+                "bottom": 691.5,
                 "left": 14,
                 "right": 382,
-                "height": 216,
+                "height": 320,
                 "complete": true,
                 "occluded_controls": []
               },
@@ -22120,7 +22074,7 @@
                   "bottom": 118
                 }
               ],
-              "visible_control_count": 27,
+              "visible_control_count": 29,
               "headings": [
                 "Your licenses",
                 "Golden Hour"
@@ -22156,7 +22110,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(1, 0.000631949, -0.000631949, 1, 0, 0)",
+                  "transform": "matrix(0.999999, 0.00103914, -0.00103914, 0.999999, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -22179,7 +22133,7 @@
                   "loaded": true,
                   "object_fit": "cover",
                   "object_position": "50% 50%",
-                  "transform": "matrix(0.999999, 0.0011115, -0.0011115, 0.999999, 0, 0)",
+                  "transform": "matrix(1, 0.000812972, -0.000812972, 1, 0, 0)",
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": [
@@ -22190,8 +22144,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-14T04:40:24.458Z",
-            "visual_review": "Inspected all four unmodified PNGs after the latest auto-fit wallet grid and title-wrap changes: complete license card, loaded disc artwork, readable search and filter controls, complete Details and Download actions, desktop Verify/QR, native iPhone framing and configured themes. No clipping or squeezed task controls."
+            "reviewed_at": "2026-12-12T07:12:45.329Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "Before the steps for finding license details, certificates and verification actions.",
           "caption": "Example with demo data. License records in your account.",
@@ -23216,21 +23170,21 @@
           "state": "populated",
           "requested_route": "/notifications",
           "route": "/notifications?visual-smoke=1",
-          "captured_at": "2026-11-03T16:40:38.842Z",
+          "captured_at": "2026-12-12T07:09:26.952Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "fd4dbaab25b401c489fa59fd003fc290c8f2a69f89b30d138df5da7231c467e3",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -23257,20 +23211,18 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            }
           },
           "theme": "light",
           "synthetic": true,
@@ -23334,7 +23286,7 @@
           "image": {
             "width": 1440,
             "height": 1000,
-            "sha256": "19eaf59da2ce784a1216e15ce0c23e2217352ef7ad6fd312f7d7af964619b613"
+            "sha256": "2ef75b4b3f97211482ae7e75e199ed1e9a938be636f253aefa4b6cb824ce37d4"
           },
           "crop": {
             "reviewed": true,
@@ -23448,256 +23400,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.883Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
-          },
-          "placement": "After the introductory explanation, before the task steps.",
-          "caption": "Example with demo data. BeatPass notifications.",
-          "limitations": [
-            "Synthetic example; no live customer, payment, payout or database behavior is certified."
-          ]
-        },
-        "desktop-dark": {
-          "id": "notifications",
-          "workflow": "notifications",
-          "path": "/assets/media/screenshots/notifications/populated/desktop-dark.png",
-          "state": "populated",
-          "requested_route": "/notifications",
-          "route": "/notifications?visual-smoke=1",
-          "captured_at": "2026-11-03T16:40:42.225Z",
-          "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
-            "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
-            "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "fd4dbaab25b401c489fa59fd003fc290c8f2a69f89b30d138df5da7231c467e3",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
-            "download_helper": {
-              "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
-            },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
-            "font_assets": [
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf",
-                "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b",
-                "bytes": 123720
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf",
-                "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f",
-                "bytes": 123904
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf",
-                "sha256": "f478ba88b0292e685e487901dfbb1401457d32d6ebee4030cdfd5698235bffa8",
-                "bytes": 124288
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf",
-                "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190",
-                "bytes": 124292
-              }
-            ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_source": "https://open.beatpass.ca/",
-            "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-            "navigation": {
-              "source": "https://open.beatpass.ca/",
-              "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
-              "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
-          },
-          "theme": "dark",
-          "synthetic": true,
-          "viewport": {
-            "width": 1440,
-            "height": 1000
-          },
-          "artwork": {
-            "ready": true,
-            "visible_images": 7,
-            "bad_images": [],
-            "visible_discs": 0,
-            "unpainted_discs": []
-          },
-          "actor": {
-            "role": "customer",
-            "raw_role_names": [],
-            "authenticated": true,
-            "user_id": 99,
-            "permissions": [
-              "backstageRequests.create",
-              "comments.create",
-              "comments.view",
-              "custom_pages.view",
-              "files.create",
-              "localizations.view",
-              "lyrics.view",
-              "music.download",
-              "music.embed",
-              "music.play",
-              "music.view",
-              "plans.view",
-              "playlists.create",
-              "playlists.view",
-              "tags.view",
-              "uploads.create",
-              "users.view"
-            ],
-            "owned_artist_ids": [],
-            "primary_artist_id": null,
-            "has_admin": false,
-            "can_create_music": false,
-            "is_producer": false,
-            "valid_subscription": true,
-            "paid_download_subscription": true,
-            "track": {
-              "id": 11,
-              "owner_id": 1099,
-              "viewer_owns_track": false,
-              "licensing_type": "non_exclusive_only",
-              "non_exclusive_available": true,
-              "exclusive_status": "not_available"
-            },
-            "paid_product_download_permission": true
-          },
-          "capture": {
-            "mode": "viewport",
-            "full_page": false,
-            "capture_beyond_viewport": false
-          },
-          "image": {
-            "width": 1440,
-            "height": 1000,
-            "sha256": "8375e87214f0eb213ab4e478989819c3ad5b6f51ddcdc02129ff4808698a36b3"
-          },
-          "crop": {
-            "reviewed": true,
-            "method": "unmodified full viewport; no ElementHandle.screenshot or pixel edits",
-            "full_controls": true,
-            "vertical_complete": null,
-            "target": null,
-            "checks": {
-              "target": null,
-              "font": {
-                "family": "Roboto, \"Noto Sans SC\", \"Noto Sans KR\", \"Microsoft YaHei\", \"Malgun Gothic\", sans-serif",
-                "loaded": true
-              },
-              "viewport": {
-                "width": 1440,
-                "height": 1000
-              },
-              "horizontal_overflow": false,
-              "clipped_controls": [],
-              "intentional_navigation_scroll": [],
-              "visible_control_count": 27,
-              "headings": [
-                "Notifications"
-              ],
-              "desktop_insights": null,
-              "framework_overlay": false,
-              "placeholder_labels": [],
-              "accidental_text_selection": 0,
-              "images": [
-                {
-                  "loaded": true,
-                  "object_fit": "contain",
-                  "object_position": "0% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [],
-                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "AL"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "PINE AVENUE",
-                    "GOLDEN HOUR"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "MS"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "JK"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "AVERY LANE",
-                    "AFTER HOURS"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "contain",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [],
-                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
-                }
-              ]
-            },
-            "reviewed_at": "2026-11-04T02:21:17.883Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-12T07:12:45.518Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. BeatPass notifications.",
@@ -23712,21 +23416,21 @@
           "state": "populated",
           "requested_route": "/notifications",
           "route": "/notifications?visual-smoke=1",
-          "captured_at": "2026-11-03T16:40:54.971Z",
+          "captured_at": "2026-12-12T07:10:26.470Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "fd4dbaab25b401c489fa59fd003fc290c8f2a69f89b30d138df5da7231c467e3",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -23753,20 +23457,18 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            }
           },
           "theme": "light",
           "synthetic": true,
@@ -23853,7 +23555,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "a7ff8f0244ce27bd7f621f81a391d1499ebbe090e7341abdfe0511fcce449a38"
+            "sha256": "254c8b4efe7c8e6ab36d79640740190fb5095e2066e8cd84afef55c1229795dd"
           },
           "crop": {
             "reviewed": true,
@@ -23967,8 +23669,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.883Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-12T07:12:45.518Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. BeatPass notifications.",
@@ -23976,28 +23678,28 @@
             "Synthetic example; no live customer, payment, payout or database behavior is certified."
           ]
         },
-        "mobile-dark": {
+        "desktop-dark": {
           "id": "notifications",
           "workflow": "notifications",
-          "path": "/assets/media/screenshots/notifications/populated/mobile-dark.png",
+          "path": "/assets/media/screenshots/notifications/populated/desktop-dark.png",
           "state": "populated",
           "requested_route": "/notifications",
           "route": "/notifications?visual-smoke=1",
-          "captured_at": "2026-11-03T16:40:58.536Z",
+          "captured_at": "2026-12-12T07:11:22.033Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.15.1",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "fd4dbaab25b401c489fa59fd003fc290c8f2a69f89b30d138df5da7231c467e3",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -24024,20 +23726,264 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
+            }
+          },
+          "theme": "dark",
+          "synthetic": true,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "artwork": {
+            "ready": true,
+            "visible_images": 7,
+            "bad_images": [],
+            "visible_discs": 0,
+            "unpainted_discs": []
+          },
+          "actor": {
+            "role": "customer",
+            "raw_role_names": [],
+            "authenticated": true,
+            "user_id": 99,
+            "permissions": [
+              "backstageRequests.create",
+              "comments.create",
+              "comments.view",
+              "custom_pages.view",
+              "files.create",
+              "localizations.view",
+              "lyrics.view",
+              "music.download",
+              "music.embed",
+              "music.play",
+              "music.view",
+              "plans.view",
+              "playlists.create",
+              "playlists.view",
+              "tags.view",
+              "uploads.create",
+              "users.view"
+            ],
+            "owned_artist_ids": [],
+            "primary_artist_id": null,
+            "has_admin": false,
+            "can_create_music": false,
+            "is_producer": false,
+            "valid_subscription": true,
+            "paid_download_subscription": true,
+            "track": {
+              "id": 11,
+              "owner_id": 1099,
+              "viewer_owns_track": false,
+              "licensing_type": "non_exclusive_only",
+              "non_exclusive_available": true,
+              "exclusive_status": "not_available"
             },
+            "paid_product_download_permission": true
+          },
+          "capture": {
+            "mode": "viewport",
+            "full_page": false,
+            "capture_beyond_viewport": false
+          },
+          "image": {
+            "width": 1440,
+            "height": 1000,
+            "sha256": "91d2aef0ce0cb02b1c68eb83eba7417ac355e8ded6c0d0a96f89ae8ec8063bbb"
+          },
+          "crop": {
+            "reviewed": true,
+            "method": "unmodified full viewport; no ElementHandle.screenshot or pixel edits",
+            "full_controls": true,
+            "vertical_complete": null,
+            "target": null,
+            "checks": {
+              "target": null,
+              "font": {
+                "family": "Roboto, \"Noto Sans SC\", \"Noto Sans KR\", \"Microsoft YaHei\", \"Malgun Gothic\", sans-serif",
+                "loaded": true
+              },
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              },
+              "horizontal_overflow": false,
+              "clipped_controls": [],
+              "intentional_navigation_scroll": [],
+              "visible_control_count": 27,
+              "headings": [
+                "Notifications"
+              ],
+              "desktop_insights": null,
+              "framework_overlay": false,
+              "placeholder_labels": [],
+              "accidental_text_selection": 0,
+              "images": [
+                {
+                  "loaded": true,
+                  "object_fit": "contain",
+                  "object_position": "0% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [],
+                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "AL"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "PINE AVENUE",
+                    "GOLDEN HOUR"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "MS"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "JK"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "AVERY LANE",
+                    "AFTER HOURS"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "contain",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [],
+                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
+                }
+              ]
+            },
+            "reviewed_at": "2026-12-12T07:12:45.518Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
+          },
+          "placement": "After the introductory explanation, before the task steps.",
+          "caption": "Example with demo data. BeatPass notifications.",
+          "limitations": [
+            "Synthetic example; no live customer, payment, payout or database behavior is certified."
+          ]
+        },
+        "mobile-dark": {
+          "id": "notifications",
+          "workflow": "notifications",
+          "path": "/assets/media/screenshots/notifications/populated/mobile-dark.png",
+          "state": "populated",
+          "requested_route": "/notifications",
+          "route": "/notifications?visual-smoke=1",
+          "captured_at": "2026-12-12T07:12:21.003Z",
+          "source": {
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.15.1",
+            "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
+            "frontend_sha256": "a0b50eed5668fdddcbfbf68b72c4f37676502c2680bc3c11089572f353d512f0",
+            "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
+            "fixture_sha256": "8f55fcdb86911eabe59710b3fa447c4d20656e5683b159ba44b4e875439dfd65",
+            "harness_sha256": "625f418d7cf92a4c1d47dacc0773070adc0d766298e737eecfabde7c30110f55",
+            "download_helper": {
+              "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
+            },
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-12T07:08:15.745Z",
+            "font_assets": [
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf",
+                "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b",
+                "bytes": 123720
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf",
+                "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f",
+                "bytes": 123904
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf",
+                "sha256": "f478ba88b0292e685e487901dfbb1401457d32d6ebee4030cdfd5698235bffa8",
+                "bytes": 124288
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf",
+                "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190",
+                "bytes": 124292
+              }
+            ],
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
             "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            "navigation_source": "https://open.beatpass.ca/",
+            "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
+            "navigation": {
+              "source": "https://open.beatpass.ca/",
+              "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+              "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+              "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
+            }
           },
           "theme": "dark",
           "synthetic": true,
@@ -24124,7 +24070,7 @@
           "image": {
             "width": 1170,
             "height": 2532,
-            "sha256": "09568c449606b1f555867283d203dd76ec2ac74e43e9591d2eb449f623387588"
+            "sha256": "f27170ab90bcfb0f41c0ce5bbbb95bbc9e9101db1a725822089012d65a6830cf"
           },
           "crop": {
             "reviewed": true,
@@ -24238,8 +24184,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.883Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-12T07:12:45.518Z",
+            "visual_review": "Checked all sixteen desktop and mobile light and dark captures. Both license buttons clear the player, search stays below navigation, Billing shows status and plan controls, the download prompt shows the backup reminder and Notifications has four alerts with sample avatars. No customer records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. BeatPass notifications.",
@@ -24261,21 +24207,21 @@
           "state": "choose-currency",
           "requested_route": "/account-settings",
           "route": "/account-settings?visual-smoke=1",
-          "captured_at": "2026-11-03T16:32:41.908Z",
+          "captured_at": "2026-12-11T01:21:48.235Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "856e10ba191447fabe280cd63b3b36334b383fb82f99fe538c42acbb41f66547",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "4ce8d5063cb277b77c67f35202cb65a5066d700f4a5ea7831c08a74d69aeea9a",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "2f736658eb9995b5adbc5e8ae0ed1292c484e2cd535115395f1b52ecd4a4ff88",
+            "harness_sha256": "50744258510a3f5c3ac19fc015ee6ee3665815964d3142c0f77f4db0e6561c8a",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-11T01:20:56.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -24302,20 +24248,18 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            }
           },
           "theme": "light",
           "synthetic": true,
@@ -24381,7 +24325,7 @@
           "image": {
             "width": 1440,
             "height": 1000,
-            "sha256": "7a08073e614d77a475ec4a50fa2aa4d5db79a38891ddcbc5114decb60bbf5979"
+            "sha256": "78e485d240eb36064214dd4dc930f2b6874c259e439beb8baaf4afb850d4c31f"
           },
           "crop": {
             "reviewed": true,
@@ -24468,231 +24412,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.963Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
-          },
-          "placement": "After the introductory explanation, before the task steps.",
-          "caption": "Example with demo data. Choosing a payout currency before adding bank details.",
-          "limitations": [
-            "Synthetic example; no live customer, payment, payout or database behavior is certified."
-          ]
-        },
-        "desktop-dark": {
-          "id": "payout-setup",
-          "workflow": "payout-setup",
-          "path": "/assets/media/screenshots/payout-setup/choose-currency/desktop-dark.png",
-          "state": "choose-currency",
-          "requested_route": "/account-settings",
-          "route": "/account-settings?visual-smoke=1",
-          "captured_at": "2026-11-03T16:32:46.465Z",
-          "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
-            "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
-            "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "4ce8d5063cb277b77c67f35202cb65a5066d700f4a5ea7831c08a74d69aeea9a",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
-            "download_helper": {
-              "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
-            },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
-            "font_assets": [
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf",
-                "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b",
-                "bytes": 123720
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf",
-                "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f",
-                "bytes": 123904
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf",
-                "sha256": "f478ba88b0292e685e487901dfbb1401457d32d6ebee4030cdfd5698235bffa8",
-                "bytes": 124288
-              },
-              {
-                "family": "Roboto",
-                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf",
-                "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190",
-                "bytes": 124292
-              }
-            ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_source": "https://open.beatpass.ca/",
-            "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-            "navigation": {
-              "source": "https://open.beatpass.ca/",
-              "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
-              "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
-          },
-          "theme": "dark",
-          "synthetic": true,
-          "viewport": {
-            "width": 1440,
-            "height": 1000
-          },
-          "artwork": {
-            "ready": true,
-            "visible_images": 3,
-            "bad_images": [],
-            "visible_discs": 0,
-            "unpainted_discs": []
-          },
-          "actor": {
-            "role": "producer",
-            "raw_role_names": [],
-            "authenticated": true,
-            "user_id": 101,
-            "permissions": [
-              "backstageRequests.create",
-              "comments.create",
-              "comments.view",
-              "custom_pages.view",
-              "files.create",
-              "localizations.view",
-              "lyrics.view",
-              "music.create",
-              "music.embed",
-              "music.play",
-              "music.view",
-              "plans.view",
-              "playlists.create",
-              "playlists.view",
-              "tags.view",
-              "uploads.create",
-              "users.view"
-            ],
-            "owned_artist_ids": [
-              5
-            ],
-            "primary_artist_id": 5,
-            "has_admin": false,
-            "can_create_music": true,
-            "is_producer": true,
-            "valid_subscription": false,
-            "paid_download_subscription": false,
-            "track": {
-              "id": 11,
-              "owner_id": 101,
-              "viewer_owns_track": true,
-              "licensing_type": "non_exclusive_only",
-              "non_exclusive_available": true,
-              "exclusive_status": "not_available"
-            },
-            "paid_product_download_permission": false
-          },
-          "capture": {
-            "mode": "viewport",
-            "full_page": false,
-            "capture_beyond_viewport": false
-          },
-          "image": {
-            "width": 1440,
-            "height": 1000,
-            "sha256": "d6a71f1230ddd2376758a95e777fc7c66de40921c7556a3f87f94319bea163d8"
-          },
-          "crop": {
-            "reviewed": true,
-            "method": "unmodified full viewport; no ElementHandle.screenshot or pixel edits",
-            "full_controls": true,
-            "vertical_complete": true,
-            "target": {
-              "selector": "[role=dialog]",
-              "top": 234.5,
-              "bottom": 765.5,
-              "left": 410,
-              "right": 1030,
-              "height": 531,
-              "complete": true,
-              "occluded_controls": []
-            },
-            "checks": {
-              "target": {
-                "selector": "[role=dialog]",
-                "top": 234.5,
-                "bottom": 765.5,
-                "left": 410,
-                "right": 1030,
-                "height": 531,
-                "complete": true,
-                "occluded_controls": []
-              },
-              "font": {
-                "family": "Roboto, \"Noto Sans SC\", \"Noto Sans KR\", \"Microsoft YaHei\", \"Malgun Gothic\", sans-serif",
-                "loaded": true
-              },
-              "viewport": {
-                "width": 1440,
-                "height": 1000
-              },
-              "horizontal_overflow": false,
-              "clipped_controls": [],
-              "intentional_navigation_scroll": [],
-              "visible_control_count": 27,
-              "headings": [
-                "Account Settings",
-                "Update name and profile image",
-                "Update password",
-                "Choose your bank account currency"
-              ],
-              "desktop_insights": null,
-              "framework_overlay": false,
-              "placeholder_labels": [],
-              "accidental_text_selection": 0,
-              "images": [
-                {
-                  "loaded": true,
-                  "object_fit": "contain",
-                  "object_position": "0% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [],
-                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "AL"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                },
-                {
-                  "loaded": true,
-                  "object_fit": "cover",
-                  "object_position": "50% 50%",
-                  "transform": "none",
-                  "filter": "none",
-                  "opacity": "1",
-                  "svg_text": [
-                    "AL"
-                  ],
-                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
-                }
-              ]
-            },
-            "reviewed_at": "2026-11-04T02:21:17.963Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-11T01:24:45.054Z",
+            "visual_review": "Inspected all eight original images. Desktop Finances shows the new filters, payout statuses, grouped pending earnings and its minimum. The iPhone 13 task contains the full opened earning and payout summary. The bank currency step contains the selector, guidance, Back and Continue controls at every viewport. Both configured themes render readable text, and the examples contain synthetic records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. Choosing a payout currency before adding bank details.",
@@ -24707,21 +24428,21 @@
           "state": "choose-currency",
           "requested_route": "/account-settings",
           "route": "/account-settings?visual-smoke=1",
-          "captured_at": "2026-11-03T16:33:00.224Z",
+          "captured_at": "2026-12-11T01:22:22.003Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "856e10ba191447fabe280cd63b3b36334b383fb82f99fe538c42acbb41f66547",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "025168e6227b897390d3d4b7f7d3929278fdde9f86d61ba4a025fdbe8b0d04c5",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "2f736658eb9995b5adbc5e8ae0ed1292c484e2cd535115395f1b52ecd4a4ff88",
+            "harness_sha256": "50744258510a3f5c3ac19fc015ee6ee3665815964d3142c0f77f4db0e6561c8a",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-11T01:20:56.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -24748,20 +24469,18 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
-            },
-            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            }
           },
           "theme": "light",
           "synthetic": true,
@@ -24935,8 +24654,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.963Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-11T01:24:45.054Z",
+            "visual_review": "Inspected all eight original images. Desktop Finances shows the new filters, payout statuses, grouped pending earnings and its minimum. The iPhone 13 task contains the full opened earning and payout summary. The bank currency step contains the selector, guidance, Back and Continue controls at every viewport. Both configured themes render readable text, and the examples contain synthetic records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. Choosing a payout currency before adding bank details.",
@@ -24944,28 +24663,28 @@
             "Synthetic example; no live customer, payment, payout or database behavior is certified."
           ]
         },
-        "mobile-dark": {
+        "desktop-dark": {
           "id": "payout-setup",
           "workflow": "payout-setup",
-          "path": "/assets/media/screenshots/payout-setup/choose-currency/mobile-dark.png",
+          "path": "/assets/media/screenshots/payout-setup/choose-currency/desktop-dark.png",
           "state": "choose-currency",
           "requested_route": "/account-settings",
           "route": "/account-settings?visual-smoke=1",
-          "captured_at": "2026-11-03T16:33:05.261Z",
+          "captured_at": "2026-12-11T01:23:01.576Z",
           "source": {
-            "head": "58388335f5eb50671bdf3d8c0db82a91021d5a5c",
-            "runtime_node_version": "v22.15.1",
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "b10aa4c4f9b7b8131d46cef1fc9905e650a3ca8f391dc016dc4bb4d651017dc2",
+            "frontend_sha256": "856e10ba191447fabe280cd63b3b36334b383fb82f99fe538c42acbb41f66547",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "025168e6227b897390d3d4b7f7d3929278fdde9f86d61ba4a025fdbe8b0d04c5",
-            "harness_sha256": "9059ceffe228794f381414440879204fd62cf2476007ec29b46c4a8779f36851",
+            "fixture_sha256": "2f736658eb9995b5adbc5e8ae0ed1292c484e2cd535115395f1b52ecd4a4ff88",
+            "harness_sha256": "50744258510a3f5c3ac19fc015ee6ee3665815964d3142c0f77f4db0e6561c8a",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "9f38016779e0b0c68dab3051a8220dec4d538aa07775793ad095d4c405ddc812"
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
             },
-            "download_eligibility_sha256": "2afafa044c0fdef583f5791775ec8a4f309b0ce55f21dd134ea79d8082b4a3e5",
-            "frontend_frozen_at": "2026-11-03T16:05:55.683Z",
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-11T01:20:56.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -24992,20 +24711,239 @@
                 "bytes": 124292
               }
             ],
-            "navigation_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+            "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+            "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_source": "https://open.beatpass.ca/",
             "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
             "navigation": {
               "source": "https://open.beatpass.ca/",
               "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
-              "sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
-              "public_sha256": "fea1a9db10f0cad6a9b9e95900884ba6ad3ab4c0d1aeabce3b9b809246dd8570",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
               "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
               "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
+            }
+          },
+          "theme": "dark",
+          "synthetic": true,
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "artwork": {
+            "ready": true,
+            "visible_images": 3,
+            "bad_images": [],
+            "visible_discs": 0,
+            "unpainted_discs": []
+          },
+          "actor": {
+            "role": "producer",
+            "raw_role_names": [],
+            "authenticated": true,
+            "user_id": 101,
+            "permissions": [
+              "backstageRequests.create",
+              "comments.create",
+              "comments.view",
+              "custom_pages.view",
+              "files.create",
+              "localizations.view",
+              "lyrics.view",
+              "music.create",
+              "music.embed",
+              "music.play",
+              "music.view",
+              "plans.view",
+              "playlists.create",
+              "playlists.view",
+              "tags.view",
+              "uploads.create",
+              "users.view"
+            ],
+            "owned_artist_ids": [
+              5
+            ],
+            "primary_artist_id": 5,
+            "has_admin": false,
+            "can_create_music": true,
+            "is_producer": true,
+            "valid_subscription": false,
+            "paid_download_subscription": false,
+            "track": {
+              "id": 11,
+              "owner_id": 101,
+              "viewer_owns_track": true,
+              "licensing_type": "non_exclusive_only",
+              "non_exclusive_available": true,
+              "exclusive_status": "not_available"
             },
+            "paid_product_download_permission": false
+          },
+          "capture": {
+            "mode": "viewport",
+            "full_page": false,
+            "capture_beyond_viewport": false
+          },
+          "image": {
+            "width": 1440,
+            "height": 1000,
+            "sha256": "c686ec067b424fdaf77739380b33d7b139cb3c54ef34a64bd222b73752502e18"
+          },
+          "crop": {
+            "reviewed": true,
+            "method": "unmodified full viewport; no ElementHandle.screenshot or pixel edits",
+            "full_controls": true,
+            "vertical_complete": true,
+            "target": {
+              "selector": "[role=dialog]",
+              "top": 234.5,
+              "bottom": 765.5,
+              "left": 410,
+              "right": 1030,
+              "height": 531,
+              "complete": true,
+              "occluded_controls": []
+            },
+            "checks": {
+              "target": {
+                "selector": "[role=dialog]",
+                "top": 234.5,
+                "bottom": 765.5,
+                "left": 410,
+                "right": 1030,
+                "height": 531,
+                "complete": true,
+                "occluded_controls": []
+              },
+              "font": {
+                "family": "Roboto, \"Noto Sans SC\", \"Noto Sans KR\", \"Microsoft YaHei\", \"Malgun Gothic\", sans-serif",
+                "loaded": true
+              },
+              "viewport": {
+                "width": 1440,
+                "height": 1000
+              },
+              "horizontal_overflow": false,
+              "clipped_controls": [],
+              "intentional_navigation_scroll": [],
+              "visible_control_count": 27,
+              "headings": [
+                "Account Settings",
+                "Update name and profile image",
+                "Update password",
+                "Choose your bank account currency"
+              ],
+              "desktop_insights": null,
+              "framework_overlay": false,
+              "placeholder_labels": [],
+              "accidental_text_selection": 0,
+              "images": [
+                {
+                  "loaded": true,
+                  "object_fit": "contain",
+                  "object_position": "0% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [],
+                  "source_id": "5f3807c3461b2902f229311a059e9ac5b3d0c62a0a0ab4d33caa3ead988849a6"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "AL"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                },
+                {
+                  "loaded": true,
+                  "object_fit": "cover",
+                  "object_position": "50% 50%",
+                  "transform": "none",
+                  "filter": "none",
+                  "opacity": "1",
+                  "svg_text": [
+                    "AL"
+                  ],
+                  "source_id": "a42ef0e400e61fd2dffb311b6feeb419e691398a8683816c86bcfb3dd17a321b"
+                }
+              ]
+            },
+            "reviewed_at": "2026-12-11T01:24:45.054Z",
+            "visual_review": "Inspected all eight original images. Desktop Finances shows the new filters, payout statuses, grouped pending earnings and its minimum. The iPhone 13 task contains the full opened earning and payout summary. The bank currency step contains the selector, guidance, Back and Continue controls at every viewport. Both configured themes render readable text, and the examples contain synthetic records."
+          },
+          "placement": "After the introductory explanation, before the task steps.",
+          "caption": "Example with demo data. Choosing a payout currency before adding bank details.",
+          "limitations": [
+            "Synthetic example; no live customer, payment, payout or database behavior is certified."
+          ]
+        },
+        "mobile-dark": {
+          "id": "payout-setup",
+          "workflow": "payout-setup",
+          "path": "/assets/media/screenshots/payout-setup/choose-currency/mobile-dark.png",
+          "state": "choose-currency",
+          "requested_route": "/account-settings",
+          "route": "/account-settings?visual-smoke=1",
+          "captured_at": "2026-12-11T01:24:20.766Z",
+          "source": {
+            "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
+            "runtime_node_version": "v22.23.2",
+            "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
+            "frontend_sha256": "856e10ba191447fabe280cd63b3b36334b383fb82f99fe538c42acbb41f66547",
+            "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
+            "fixture_sha256": "2f736658eb9995b5adbc5e8ae0ed1292c484e2cd535115395f1b52ecd4a4ff88",
+            "harness_sha256": "50744258510a3f5c3ac19fc015ee6ee3665815964d3142c0f77f4db0e6561c8a",
+            "download_helper": {
+              "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
+              "sha256": "3c1946193303405ec1c93ca7ad33fb45faaaeb99cb1c8eabb602316504f555fe"
+            },
+            "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
+            "frontend_frozen_at": "2026-12-11T01:20:56.364Z",
+            "font_assets": [
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbWmT.ttf",
+                "sha256": "dece7c71bbe61710787f0839c722c65e87355dd2eb4a823e6b5488121ff81e4b",
+                "bytes": 123720
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWub2bWmT.ttf",
+                "sha256": "4d984240cefb093a74300bcae4b5dbd49f700e0af501eaaa079c56aa64142d2f",
+                "bytes": 123904
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYaammT.ttf",
+                "sha256": "f478ba88b0292e685e487901dfbb1401457d32d6ebee4030cdfd5698235bffa8",
+                "bytes": 124288
+              },
+              {
+                "family": "Roboto",
+                "source": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWuYjammT.ttf",
+                "sha256": "35757eaa996b3359022f47f164a67ee9eac04971af24c5b8fbd4b89e844ff190",
+                "bytes": 124292
+              }
+            ],
+            "navigation_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
             "navigation_capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
             "navigation_payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
-            "navigation_projection": "Verified identical non-administrative runtime menu payload; capture hash and timestamps retained."
+            "navigation_source": "https://open.beatpass.ca/",
+            "navigation_retrieved_at": "2026-10-29T21:41:16.607115+00:00",
+            "navigation": {
+              "source": "https://open.beatpass.ca/",
+              "retrieved_at": "2026-10-29T21:41:16.607115+00:00",
+              "sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9",
+              "capture_source_sha256": "a8606ed0548c672d7cb80cf4ca4c08364280b7bd5278f843c7df0f1d0e7e63b5",
+              "payload_sha256": "e10634804cdf8bfedf30f9e2b2329478968b43594de06dea9edc1d36503a86a9"
+            }
           },
           "theme": "dark",
           "synthetic": true,
@@ -25179,8 +25117,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-11-04T02:21:17.963Z",
-            "visual_review": "Inspected both configured themes at desktop and native iPhone size: loaded fixture artwork, legible task labels, no squeezed or distorted UI; native scrolling/carousel continuation remains truthful."
+            "reviewed_at": "2026-12-11T01:24:45.054Z",
+            "visual_review": "Inspected all eight original images. Desktop Finances shows the new filters, payout statuses, grouped pending earnings and its minimum. The iPhone 13 task contains the full opened earning and payout summary. The bank currency step contains the selector, guidance, Back and Continue controls at every viewport. Both configured themes render readable text, and the examples contain synthetic records."
           },
           "placement": "After the introductory explanation, before the task steps.",
           "caption": "Example with demo data. Choosing a payout currency before adding bank details.",

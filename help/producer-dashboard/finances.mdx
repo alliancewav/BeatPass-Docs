@@ -30,7 +30,7 @@ The page always keeps the same order:
 
 1. **Earnings**, with **Payout setup** below the amounts in the same card
 2. **Finance activity**
-3. **Currency context**, which you can expand when available
+3. **Currency**, with the exchange-rate chart and converter
 
 If payout setup needs action, a short notice links to **Payout setup** without moving the section.
 
@@ -60,7 +60,9 @@ A real zero remains visible as zero. If BeatPass cannot load earnings, the secti
 | **Upgrade to BEATPAY** | Legacy Stripe is still active and BEATPAY setup is available |
 | **BEATPAY setup is under review** | Submitted bank details are being reviewed; no new action is requested |
 | **BEATPAY is ready** | Eligible earnings use the saved BEATPAY destination |
-| **Use a different bank account** | Replace the current BEATPAY destination |
+| **Use a different bank account** | Start verifying a replacement while your current bank remains active |
+
+Once your replacement bank is verified, BeatPass automatically moves eligible earnings that it confirms have never been sent. Transfers already with Wise keep their original destination.
 
 If no payout destination is active yet, **Payout setup** shows **Setup required**
 and asks you to choose a bank account currency that the receiving account can
@@ -88,12 +90,7 @@ See [BEATPAY Bank Payouts](/help/earnings/beatpay) for bank setup and [Payout Sc
 
 **Finance activity** is below Earnings and records individual track sales and subscription earnings.
 
-The two summary actions show the current number of:
-
-- **Pending** earnings
-- **Delayed** earnings
-
-Use the separate filters to narrow the list:
+Each row shows the earning, date, amount, currency and payout status. Select **Status** to see the number of records in each state. When an earnings balance is delayed, **View delayed payouts** opens the filtered history.
 
 | Filter | Options |
 | --- | --- |
@@ -105,20 +102,16 @@ Use the separate filters to narrow the list:
     Select **Status** and **Earning type**. Use **Delayed** to investigate an earning with an issue, or choose **All activity** to see the full list.
   </Step>
   <Step title="Open the earning">
-    Review the original-currency amount, provider, status explanation, and **Reference ID**. Keep that reference if you need support.
+    Review the original-currency amount, provider, status explanation, and **Earning reference**. Keep that reference if you need support.
   </Step>
   <Step title="Continue through history">
     The list shows 20 records at a time. Use **Previous** and **Next** and check the displayed range.
   </Step>
 </Steps>
 
-Each row can show:
+Open a row to see why it has that status and whether you need to do anything. For a small subscription earning, the minimum shown is the total needed for that payout. It can change with the transfer fee. You do not need to request a transfer.
 
-- The track or subscription earning period
-- The earning type, date, and payout provider
-- The **Reference ID** and, when shown, the payout group reference
-- The amount in its original currency
-- **Pending**, **Processing**, **Delayed**, **Sent**, or **Reversed**, with an explanation when one is available
+Below the explanation, the details list shows the payout provider, sale or recording date, and earning reference. The billing period and payout reference appear when available. If you need help with a delayed payout, use **Contact support** in that row.
 
 BeatPass refreshes records while payouts are pending or processing and checks again when you return to the page. A reversed customer payment appears as **Reversed**. A payout issue can appear as **Delayed**; read the earning for the reason and any action requested.
 
@@ -128,34 +121,26 @@ Failed payment attempts that never became earnings do not appear. A payout failu
 
 Open the earning and follow its explanation:
 
+- **Earnings awaiting payout** shows the balance being combined for the same bank destination. The payout minimum can change with the transfer fee or a minimum set by the bank route. When a recent quote is available, the progress bar shows the current target. If the quoted fee is CAD 5 or more, **Finances** suggests comparing international transfer fees and delivery times before switching banks.
+- Open a **Grouped subscription payout** to see its individual earnings and their references. The total covers the entire group. If a filter or page shows only some earnings, the group tells you how many are visible.
 - If it says BeatPass will retry automatically, wait for the status to update. You do not need to submit a payout yourself.
-- If it says BeatPass needs to review the payout, [contact support](/help/contact-support/getting-help) with the **Reference ID**.
+- If it says BeatPass needs to review the payout, [contact support](/help/contact-support/getting-help) with the **Earning reference**.
 
-A connection problem does not mean you need to replace your bank details. Change payout setup only when **Payout setup** asks you to.
+An earlier earning can still need review if its original payout destination is unavailable, even when your current BEATPAY setup is ready. Follow the instructions on that earning. Change your bank details only when **Payout setup** asks you to.
 
 ## Currency Context
 
-Expand **Currency context** below Finance activity to see the exchange-rate information available for your payout setup.
+Select **Currency** to jump to the chart below Finance activity. The chart compares one Canadian dollar with your verified bank currency. If your bank receives CAD or you haven’t connected a bank, it compares CAD with USD.
 
-Use **Comparison currency** to choose a currency, then select **7D**, **30D**, or **90D**. The graph shows:
-
-- The recent exchange-rate line
-- **Current**, **Low**, and **High**
-- The first and last dates in the selected range
-- A date and rate when you point to the graph or use the Left and Right Arrow keys
-
-On a touch screen, tap or drag across the graph to inspect a date. You can still
-scroll the page vertically while using the graph.
+Choose **7**, **30**, or **90 days** to change the date range. Drag across the line, or focus the chart and use the left and right arrow keys, to inspect a date and its rate. Enter an amount in **From** to see an estimate in **To**. Use **Swap currencies** to reverse the comparison.
 
 <Info>
-  Historical exchange-rate context is not a payout quote. The final rate is set when a payout is created.
+  The converter uses historical rates. Your payout uses the rate quoted for that transfer.
 </Info>
-
-An unavailable request, a period without enough history, and a same-currency selection are shown as different states.
 
 ## Loading and Errors
 
-**Finance activity**, **Earnings**, **Currency context**, **Payout setup**, and a legacy Stripe balance load independently. If one area is unavailable, the other sections remain usable.
+**Finance activity**, **Earnings**, **Currency**, **Payout setup**, and a legacy Stripe balance load independently. If one area is unavailable, the other sections remain usable.
 
 During a page change, the current finance activity stays visible until the next page is ready. If that request fails, use **Try again** without losing the other sections.
 

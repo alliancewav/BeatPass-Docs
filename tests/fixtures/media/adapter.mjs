@@ -378,6 +378,18 @@ export async function prepareAdapter({
     "  await vite.listen();\n  console.log(`Isolated documentation capture: ${origin}`);",
     "loopback startup",
   );
+  if (chosen.some((flow) => flow.id === "finances")) {
+    const flagAssets = ["/assets/country-flags/ca.svg", "/assets/country-flags/us.svg"];
+    runner = replaceOnce(
+      runner,
+      "const browserSmokeImages = new Map([",
+      `const browserSmokeImages = new Map([
+      ...await Promise.all(${JSON.stringify(flagAssets)}.map(async (asset) =>
+        [asset, await readFile(path.join(repositoryRoot, "public", asset))]
+      )),`,
+      "local currency flags",
+    );
+  }
   runner = replaceOnce(
     runner,
     "  browser = await puppeteer.launch({",

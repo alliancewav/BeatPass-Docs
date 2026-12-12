@@ -551,7 +551,7 @@
     {
       "path": "help/beat-requests/understanding-tokens.mdx",
       "reviewed": true,
-      "reviewed_sha256": "3d66eb3001ac3086ad141d5834e0e633a2921fb7aaf1e19488f776f45bb81779",
+      "reviewed_sha256": "e3e9ee31db7906782c991dadde1d5390ae1ac9d3c93c7ae0298156d4cdee9940",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/beat-requests/beat-requests-page.tsx",
@@ -564,17 +564,19 @@
         "resources/client/web-player/beat-requests/beat-request-draft.ts",
         "app/Services/BeatRequestService.php",
         "app/Models/BeatRequest.php",
-        "app/Http/Requests/CreateBeatRequestRequest.php"
+        "app/Http/Requests/CreateBeatRequestRequest.php",
+        "https://open.beatpass.ca/pricing",
+        "common/Billing/PricingPageController.php"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "A public catalog snapshot verifies the current offering. Completed payments and license issuance were outside this review."
       ],
-      "review_method": "full_page_current_source_refresh"
+      "review_method": "Compared the current public Pricing payload on December 10 with the calculator, plan entitlements and checkout disclosure in application source."
     },
     {
       "path": "help/billing/faq.mdx",
       "reviewed": true,
-      "reviewed_sha256": "6a759859f8da5a810c5542f5308bcbee2bb155793ca36aedf53c60c08e1f20a1",
+      "reviewed_sha256": "3b1c003cb3929814239a72063da1d3fb5a48471f5388d0b2a9aa077f836de132",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/billing-page/panels/active-plan-panel.tsx",
@@ -642,7 +644,7 @@
     {
       "path": "help/billing/managing-subscription/downgrading-plan.mdx",
       "reviewed": true,
-      "reviewed_sha256": "4311be0a820b8053efbdcbc53842f6b3dde2691f4c143467436fb3079fede11a",
+      "reviewed_sha256": "58562bfa02d8f4a31532982dad7f0d32f5cdc47ae2bbfa75244cfb9bc7f26b0f",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/billing-page/panels/active-plan-panel.tsx",
@@ -653,12 +655,16 @@
         "common/Billing/Gateways/Stripe/StripeScheduledPlanChange.php",
         "common/Billing/Gateways/Paypal/PaypalPlanChange.php",
         "app/Services/PlanChangeQuote.php",
-        "common/resources/client/billing/billing-page/plan-change-return.tsx"
+        "common/resources/client/billing/billing-page/plan-change-return.tsx",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Reviewed against isolated source; deployment, authenticated payment-provider journeys and policy publication remain release verification steps."
+        "Reviewed against isolated source; deployment, authenticated payment-provider journeys and policy publication remain release verification steps.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "full-text plan-change state/cancellation review against current frontend and provider-specific services",
+      "review_method": "source_and_public_agreement_review",
       "reviewed_at": "2026-11-13T19:45:32.064482+00:00"
     },
     {
@@ -698,7 +704,7 @@
     {
       "path": "help/billing/managing-subscription/upgrading-plan.mdx",
       "reviewed": true,
-      "reviewed_sha256": "048fa8f737fbea00e93c49c613a9a1166b4871b4905f3d01c6685bd6b629a2f0",
+      "reviewed_sha256": "da4313027be7107997012bd9b82aa9c570e5a50f924da49ee86293130efaf4dd",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/billing-page/panels/active-plan-panel.tsx",
@@ -710,12 +716,17 @@
         "app/Services/PlanChangeQuote.php",
         "common/Billing/Gateways/Stripe/StripePlanChange.php",
         "common/Billing/Gateways/Paypal/PaypalPlanChange.php",
-        "common/resources/client/legal/plan-change-quote-summary.tsx"
+        "common/resources/client/legal/plan-change-quote-summary.tsx",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json",
+        "common/resources/client/billing/billing-page/plan-change-return.tsx"
       ],
       "remaining_gaps": [
-        "Reviewed against isolated source; deployment, authenticated payment-provider journeys and policy publication remain release verification steps."
+        "Reviewed against isolated source; deployment, authenticated payment-provider journeys and policy publication remain release verification steps.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "independent full-text review of committed November12 changes and current working-source behavior; actual invoice lines and public signup configuration checked",
+      "review_method": "source_and_public_agreement_review",
       "reviewed_at": "2026-11-13T19:54:10.398981+00:00"
     },
     {
@@ -1145,18 +1156,22 @@
     {
       "path": "help/downloads-and-licensing/faq.mdx",
       "reviewed": true,
-      "reviewed_sha256": "b5d6d9a8aa5f0ca2684c50d5d216e10b71026931b614265b0d3b2320255dc24a",
+      "reviewed_sha256": "bfcfb0a7e273b9f5edaf64de4fdc8b6fe01fe09e71f4bb3cbc95fd818af5cf59",
       "generated": false,
       "source_paths": [
         "app/Policies/TrackPolicy.php",
         "app/Services/StandardNonExclusiveTerms.php",
         "app/Services/LicenseCertificateService.php",
-        "resources/client/web-player/library/library-licenses-page.tsx"
+        "resources/client/web-player/library/library-licenses-page.tsx",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/downloads-and-licensing/how-downloads-work.mdx",
@@ -1186,7 +1201,7 @@
     {
       "path": "help/downloads-and-licensing/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "0aa5f666c9acc870784671e246bb30a9d144c58dac6365ba6382bbeff40f06c9",
+      "reviewed_sha256": "36145650ca5df4d1a0e821c617227ec8b837cac1d04e5380ee0abc45c65796cb",
       "generated": false,
       "source_paths": [
         "app/Policies/TrackPolicy.php",
@@ -1198,17 +1213,21 @@
         "resources/client/web-player/library/use-library-navigation.ts",
         "resources/client/web-player/library/library-navigation.tsx",
         "resources/client/web-player/layout/account-menu-shortcuts.tsx",
-        "resources/client-translations.json"
+        "resources/client-translations.json",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/downloads-and-licensing/license-certificates.mdx",
       "reviewed": true,
-      "reviewed_sha256": "ab99a2c7198195d70414d149b8e6f09dc9144fe0f37ba4bfb7c02cdf880ee89f",
+      "reviewed_sha256": "1f14fb9fb9d5bc5ca2307a67029ae39487e95aa2931f729d000acb8e56d2f34c",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/library/library-licenses-page.tsx",
@@ -1220,32 +1239,42 @@
         "resources/client/web-player/library/use-library-navigation.ts",
         "resources/client/web-player/library/library-navigation.tsx",
         "resources/client/web-player/layout/account-menu-shortcuts.tsx",
-        "resources/client-translations.json"
+        "resources/client-translations.json",
+        "resources/client/web-player/library/license-audio-download-button.tsx",
+        "tests/Feature/Database/LicensedAudioDownloadJourneyTest.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/downloads-and-licensing/releasing-music.mdx",
       "reviewed": true,
-      "reviewed_sha256": "2c1a589bd7b7324d8a1690608a03114fcc8f27d0c60df74f89078da952f696ba",
+      "reviewed_sha256": "4e47c8282dcf880b976576d14d4db31442f944fecca34aeed0e7b2ca83da6fe7",
       "generated": false,
       "source_paths": [
         "app/Services/StandardNonExclusiveTerms.php",
         "https://open.beatpass.ca/pages/non-exclusive-license-agreement",
-        "https://open.beatpass.ca/pages/exclusive-license-agreement"
+        "https://open.beatpass.ca/pages/exclusive-license-agreement",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/downloads-and-licensing/verifying-licenses.mdx",
       "reviewed": true,
-      "reviewed_sha256": "40adaebafeb68cd337110bb43386467794caa3437c23d68ab37483ba60b8a46e",
+      "reviewed_sha256": "3fd898fe7a5fcaf719845fec5c0c4862d943b8b17288a2d22ecf9ad1f86cbaf1",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/tracks/license-verification-page.tsx",
@@ -1260,7 +1289,7 @@
     {
       "path": "help/earnings/beatpay/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "96b7efad65249ba5cd5f4b1413779cbaa0c62574d863da8f9ef31f88a700e0a6",
+      "reviewed_sha256": "86237448631b9a8ffbe269a2dcae079072beb3eefd665d266e54a6ccd9802dab",
       "generated": false,
       "source_paths": [
         "resources/client/producer-dashboard/pages/producer-finances.tsx",
@@ -1270,12 +1299,14 @@
         "app/Services/Payouts/ProducerPayoutCapabilityService.php",
         "resources/client/producer-dashboard/components/wise-setup-wizard.tsx",
         "app/Services/Wise/WiseRecipientService.php",
-        "app/Services/AccountLegalIdentity.php"
+        "app/Services/AccountLegalIdentity.php",
+        "resources/client/producer-dashboard/components/wise-exchange-rate-chart.tsx",
+        "docs/engineering/wise-subscription-groups.md"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Manual payouts, bank settlement and actual bank switches were outside this review."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "Checked the deployed Finances chart release, current app components, and the verified-bank and payout aggregation behavior."
     },
     {
       "path": "help/earnings/contribution-system/formula.mdx",
@@ -1536,19 +1567,21 @@
     {
       "path": "help/earnings/viewing-finances.mdx",
       "reviewed": true,
-      "reviewed_sha256": "83d6e928fc641f50545ee8b1ea5b8ba93049ee564897a736ee21af36dcb19c2a",
+      "reviewed_sha256": "6cc918c9d3baba4d537f332576bfe6dddc412e74011d7156b0dfa04a7fabd317",
       "generated": false,
       "source_paths": [
         "resources/client/producer-dashboard/pages/producer-finances.tsx",
         "resources/client/producer-dashboard/components/finances-dashboard-sections.tsx",
         "app/Services/Finances/ProducerFinancesDashboardService.php",
         "app/Services/Payouts/PayoutRouteService.php",
-        "app/Services/Payouts/ProducerPayoutCapabilityService.php"
+        "app/Services/Payouts/ProducerPayoutCapabilityService.php",
+        "resources/client/producer-dashboard/components/wise-exchange-rate-chart.tsx",
+        "docs/engineering/wise-subscription-groups.md"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Manual payouts, bank settlement and actual bank switches were outside this review."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "Checked the deployed Finances chart release, current app components, and the verified-bank and payout aggregation behavior."
     },
     {
       "path": "help/faq.mdx",
@@ -2149,7 +2182,7 @@
     {
       "path": "help/legal/license-terms/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "3f247e3849bbcf6b759f534d47a7e71bb57feb7854d7f764ed459c99179419f8",
+      "reviewed_sha256": "5c109ac8efa6b59e481db5cfa8581fbd734d666f0eb23e77596ed108e69e5793",
       "generated": false,
       "source_paths": [
         "https://open.beatpass.ca/pages/non-exclusive-license-agreement",
@@ -2160,32 +2193,40 @@
         "resources/client/web-player/library/use-library-navigation.ts",
         "resources/client/web-player/library/library-navigation.tsx",
         "resources/client/web-player/layout/account-menu-shortcuts.tsx",
-        "resources/client-translations.json"
+        "resources/client-translations.json",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/legal/license-terms/non-exclusive.mdx",
       "reviewed": true,
-      "reviewed_sha256": "ca844514790831a6222e89454c773ae818f2cafcdd1bc57e38e4aade315e047a",
+      "reviewed_sha256": "692e7a1d9e96a2ec253ca3539c9b50ebdc7db94a4f5103198cb63dbbef1d3c22",
       "generated": false,
       "source_paths": [
         "https://open.beatpass.ca/pages/non-exclusive-license-agreement",
         "app/Policies/TrackPolicy.php",
-        "app/Services/StandardNonExclusiveTerms.php"
+        "app/Services/StandardNonExclusiveTerms.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/legal/license-terms/usage-rights.mdx",
       "reviewed": true,
-      "reviewed_sha256": "735a3ca177039f772ba3b2f4a577a5ebcf959c51447a1721893522b0e1dfbacd",
+      "reviewed_sha256": "49b2cfcf9681c24b192ab0ff552cdb10e113e74140c2bae782e78d99fe756f41",
       "generated": false,
       "source_paths": [
         "https://open.beatpass.ca/pages/non-exclusive-license-agreement",
@@ -2195,12 +2236,16 @@
         "resources/client/web-player/tracks/track-purchase/exclusive-license-preview-modal.tsx",
         "resources/views/partials/license-certificate-document.blade.php",
         "app/Services/TrackPurchaseService.php",
-        "resources/client/web-player/library/library-licenses-page.tsx"
+        "resources/client/web-player/library/library-licenses-page.tsx",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/legal/marketing-communications-consent.mdx",
@@ -2276,7 +2321,7 @@
     {
       "path": "help/legal/subscription-plan-terms.mdx",
       "reviewed": true,
-      "reviewed_sha256": "f0ad0dd8822cb5d231706f6415f0ddf7b3e45fb687bcdcfae9f910fc4a6f700e",
+      "reviewed_sha256": "95b0f4c7c2f3a078a84760692202f3e3108c819e30c1f4db562aea666773d571",
       "generated": false,
       "source_paths": [
         "https://open.beatpass.ca/pages/subscription-and-plan-terms",
@@ -2288,12 +2333,16 @@
         "common/resources/client/billing/checkout/checkout.tsx",
         "common/resources/client/billing/billing-page/confirm-plan-change-page.tsx",
         "common/resources/client/billing/checkout/subscription-confirmation.tsx",
-        "app/Services/TrackPurchaseService.php"
+        "app/Services/TrackPurchaseService.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Reviewed against isolated source; deployment, authenticated payment-provider journeys and policy publication remain release verification steps."
+        "Reviewed against isolated source; deployment, authenticated payment-provider journeys and policy publication remain release verification steps.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "independent full-text review of committed November12 changes and current working-source behavior; actual invoice lines and public signup configuration checked",
+      "review_method": "source_and_public_agreement_review",
       "reviewed_at": "2026-11-13T19:54:10.398981+00:00"
     },
     {
@@ -2351,7 +2400,7 @@
     {
       "path": "help/library/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "d186ff7b296f3318c4c787707d0adc130a3a40a74d008a42009419a4d5c4f262",
+      "reviewed_sha256": "05fbd685a1721601a6b305adbdeed63177260f107e1492e266275f84800f32f6",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/library/library-tracks-page.tsx",
@@ -2376,7 +2425,7 @@
     {
       "path": "help/library/licenses.mdx",
       "reviewed": true,
-      "reviewed_sha256": "9a245d45e03a9d0ad5572f915ac39892880f96b44df3f9d4fec5ca49f24f8b59",
+      "reviewed_sha256": "3a7ed6b08d3e026431d7ac47b061d2cf470fd0dbe394b19dda6a58d6ea0bc924",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/library/library-tracks-page.tsx",
@@ -2393,12 +2442,18 @@
         "resources/client/web-player/library/use-library-navigation.ts",
         "resources/client/web-player/library/library-navigation.tsx",
         "resources/client/web-player/layout/account-menu-shortcuts.tsx",
-        "resources/client-translations.json"
+        "resources/client-translations.json",
+        "resources/client/web-player/library/license-audio-download-button.tsx",
+        "tests/Feature/Database/LicensedAudioDownloadJourneyTest.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/library/listening-history.mdx",
@@ -2428,7 +2483,7 @@
     {
       "path": "help/library/lyrics.mdx",
       "reviewed": true,
-      "reviewed_sha256": "902eeb97f7c17fee202b891f8b08e4a34417312d48e730ff4fa6008d7656f9f0",
+      "reviewed_sha256": "40df014de3dd0ab0550033e7511e019fc1134266b11e09e2f283a324497cefc4",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/library/library-tracks-page.tsx",
@@ -2443,7 +2498,9 @@
         "resources/client/web-player/library/use-library-navigation.ts",
         "resources/client/web-player/library/library-navigation.tsx",
         "resources/client/web-player/layout/account-menu-shortcuts.tsx",
-        "resources/client-translations.json"
+        "resources/client-translations.json",
+        "resources/client/web-player/tracks/lyrics/workspace/notebook-entry.ts",
+        "tests/Feature/LyricNotebookApiTest.php"
       ],
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
@@ -2612,22 +2669,26 @@
     {
       "path": "help/licensing-for-producers/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "2c4d14dc3d99cbf2a87fd30a8b172c1f62298ac5019f366719eaa79ab9a37d84",
+      "reviewed_sha256": "ef6a52821d0a33601c3de33ef32b4349ba77c028acfde2cb79c03ce9437c708e",
       "generated": false,
       "source_paths": [
         "resources/client/admin/tracks-datatable-page/track-form/exclusive-licensing-section.tsx",
         "app/Services/StandardNonExclusiveTerms.php",
-        "app/Services/TrackPurchaseService.php"
+        "app/Services/TrackPurchaseService.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/licensing-for-producers/license-certificates.mdx",
       "reviewed": true,
-      "reviewed_sha256": "a408ba574b882d074ef7f907c6c93c67b3cc6359bbee71a69dcb2478ac4abf66",
+      "reviewed_sha256": "7ef3eed9941ed64e1bbdc64966f0c3858730ffe79e9973e9ac23b263b72a14dd",
       "generated": false,
       "source_paths": [
         "resources/client/admin/tracks-datatable-page/track-form/exclusive-licensing-section.tsx",
@@ -2635,29 +2696,37 @@
         "app/Services/TrackPurchaseService.php",
         "app/Http/Controllers/LicenseCertificateController.php",
         "app/Services/AccountLegalIdentity.php",
-        "app/Services/LicenseCertificateService.php"
+        "app/Services/LicenseCertificateService.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/licensing-for-producers/non-exclusive-licenses.mdx",
       "reviewed": true,
-      "reviewed_sha256": "cb301c9a7b76afe52857268b8542c22044dd87c262f8e40d523407676de7bd49",
+      "reviewed_sha256": "352cca0d166f5934e97404846d12219acc24882884f192ec563a9bd7b2b05014",
       "generated": false,
       "source_paths": [
         "resources/client/admin/tracks-datatable-page/track-form/exclusive-licensing-section.tsx",
         "app/Services/StandardNonExclusiveTerms.php",
         "app/Services/TrackPurchaseService.php",
         "app/Policies/TrackPolicy.php",
-        "app/Services/LicenseCertificateService.php"
+        "app/Services/LicenseCertificateService.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/licensing-for-producers/when-beat-sells.mdx",
@@ -2842,7 +2911,7 @@
     {
       "path": "help/notifications/notification-settings/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "3873ab98d1031f10722066abe6c2928812a7f89d65224a096dcc7f3df94958b8",
+      "reviewed_sha256": "bb56bcf6ce5f24010c691a38c4471aa9c601662c1009a9b280fd4c5f115f723d",
       "generated": false,
       "source_paths": [
         "common/resources/client/notifications/subscriptions/notification-settings-page.tsx",
@@ -2852,7 +2921,14 @@
         "common/resources/client/notifications/notification-routes.tsx",
         "common/resources/client/notifications/use-visible-notifications.ts",
         "common/resources/client/notifications/requests/use-mark-notifications-as-read.ts",
-        "common/Notifications/NotificationController.php"
+        "common/Notifications/NotificationController.php",
+        "common/Notifications/EmailUnsubscribeController.php",
+        "tests/Feature/NotificationEmailPreferencesTest.php",
+        "resources/views/emails/track-purchase-confirmation.blade.php",
+        "resources/views/emails/track-sale-notification.blade.php",
+        "resources/views/emails/partials/design-footer.blade.php",
+        "resources/lang/en/purchase-mail.php",
+        "resources/lang/en/release-mail.php"
       ],
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
@@ -2877,7 +2953,7 @@
     {
       "path": "help/plans-and-pricing/choosing-a-plan.mdx",
       "reviewed": true,
-      "reviewed_sha256": "c8cece369243761a01dfa0896b651f16625a397eb274cf122fe9b18b2c91e288",
+      "reviewed_sha256": "14c3b9a67bfb3179a8b412ab635c6b28625a2dd300ba84cc32bc493f44ec5bf6",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/pricing-table/use-subscription-quotes.ts",
@@ -2888,47 +2964,64 @@
         "resources/client/web-player/library/use-library-navigation.ts",
         "resources/client/web-player/library/library-navigation.tsx",
         "resources/client/web-player/layout/account-menu-shortcuts.tsx",
-        "resources/client-translations.json"
+        "resources/client-translations.json",
+        "https://open.beatpass.ca/pricing",
+        "common/Billing/PricingPageController.php",
+        "app/Services/BeatRequestTokenService.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "A public catalog snapshot verifies the current offering. Completed payments and license issuance were outside this review.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/plans-and-pricing/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "aae33e394de519844067562591c642e45e67a9fd89f10abf09e5b0f5cdcff765",
+      "reviewed_sha256": "db307516241ace28857d66b8c1d3df5689e5498d80eea5cbc3e6edbf5f9c8cd3",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/pricing-table/use-subscription-quotes.ts",
         "app/Policies/TrackPolicy.php",
-        "https://open.beatpass.ca/pages/subscription-and-plan-terms"
+        "https://open.beatpass.ca/pages/subscription-and-plan-terms",
+        "https://open.beatpass.ca/pricing",
+        "common/Billing/PricingPageController.php",
+        "app/Services/BeatRequestTokenService.php"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "A public catalog snapshot verifies the current offering. Completed payments and license issuance were outside this review."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "Compared the current public Pricing payload on December 10 with the calculator, plan entitlements and checkout disclosure in application source."
     },
     {
       "path": "help/plans-and-pricing/plan-comparison.mdx",
       "reviewed": true,
-      "reviewed_sha256": "68abb352da3105b4a8896a894db95ee3be9ea822e4dc5a8fe7b18a41d962437c",
+      "reviewed_sha256": "6361cf8ab2a459fb7795b9bf56c44ea801f16950b75166517343b48d8966835c",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/pricing-table/use-subscription-quotes.ts",
         "app/Policies/TrackPolicy.php",
-        "https://open.beatpass.ca/pages/subscription-and-plan-terms"
+        "https://open.beatpass.ca/pages/subscription-and-plan-terms",
+        "https://open.beatpass.ca/pricing",
+        "common/Billing/PricingPageController.php",
+        "app/Services/BeatRequestTokenService.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "A public catalog snapshot verifies the current offering. Completed payments and license issuance were outside this review.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "help/playing-music/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "b8fc966f1b2a0dbd076b5d4ff42ee8beedca4e59b0426b8a7589b9a84febbf00",
+      "reviewed_sha256": "9e43497330696c14bcad33c7dba142f2ef9d9eb239f43876dcc4e20deee0752b",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/player-controls/mobile-player-controls.tsx",
@@ -2945,14 +3038,18 @@
     {
       "path": "help/playing-music/lyrics.mdx",
       "reviewed": true,
-      "reviewed_sha256": "679870ef0d1f30f076a8fae14a7ac42edf8a2f17eb5065230c05f857109f03b3",
+      "reviewed_sha256": "01879b27feb3b43228405aef0c33b3f8c9af119862224f72bff22ca2dd46368e",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/player-controls/mobile-player-controls.tsx",
         "common/resources/client/player/handle-player-keybinds.ts",
         "resources/client/web-player/layout/queue/playback-queue.tsx",
         "resources/client/web-player/tracks/use-track-download-action.ts",
-        "resources/client/web-player/tracks/lyrics/requests/use-lyrics.ts"
+        "resources/client/web-player/tracks/lyrics/requests/use-lyrics.ts",
+        "resources/client/web-player/tracks/lyrics/workspace/notebook-view.tsx",
+        "resources/client/web-player/tracks/lyrics/workspace/notebook-section-timing.tsx",
+        "resources/client/web-player/tracks/lyrics/workspace/notebook-save-status.tsx",
+        "resources/client/web-player/tracks/lyrics/workspace/notebook-transition-dialog.tsx"
       ],
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
@@ -3162,7 +3259,7 @@
     {
       "path": "help/producer-dashboard/finances.mdx",
       "reviewed": true,
-      "reviewed_sha256": "587e82693ca131909468cd99d517fa38bcd6382609212117dce8c561e25790c0",
+      "reviewed_sha256": "2c218e5c8ca5a37e4f636bcba754baa27539d83948cfc2873da6d303cea6ab7f",
       "generated": false,
       "source_paths": [
         "resources/client/producer-dashboard/producer-dashboard-layout.tsx",
@@ -3170,12 +3267,14 @@
         "resources/client/producer-dashboard/pages/producer-finances.tsx",
         "resources/client/producer-dashboard/components/finances-dashboard-sections.tsx",
         "app/Services/Finances/ProducerFinancesDashboardService.php",
-        "resources/client/producer-dashboard/components/finances-dashboard-sections.tsx"
+        "tests/Feature/Database/ProducerFinancesQueriesTest.php",
+        "resources/client/producer-dashboard/components/wise-exchange-rate-chart.tsx",
+        "docs/engineering/wise-subscription-groups.md"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Manual payouts, bank settlement and actual bank switches were outside this review."
       ],
-      "review_method": "full-text current-source delta review and independent copy review; rendered and transaction limits retained",
+      "review_method": "Checked the deployed Finances chart release, current app components, and the verified-bank and payout aggregation behavior.",
       "reviewed_at": "2026-11-13T19:38:45.999264+00:00"
     },
     {
@@ -3769,14 +3868,16 @@
     {
       "path": "help/troubleshooting/payment-issues.mdx",
       "reviewed": true,
-      "reviewed_sha256": "fd25b310a70320581001819e44e8649fc808e3a4bc435073e2fa31fae21bc60c",
+      "reviewed_sha256": "4837c615a65cb268c624b4f026e4461c93da049905e151ab07706f63bf7063f0",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/checkout/subscription-confirmation.tsx",
         "resources/client/web-player/tracks/track-purchase/exclusive-purchase-confirmation.tsx",
         "https://open.beatpass.ca/pages/refund-policy",
         "common/resources/client/billing/checkout/checkout.tsx",
-        "common/resources/client/billing/checkout/checkout-support.tsx"
+        "common/resources/client/billing/checkout/checkout-support.tsx",
+        "common/resources/client/billing/billing-page/plan-change-return.tsx",
+        "common/resources/client/billing/billing-page/confirm-plan-change-page.tsx"
       ],
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
@@ -4385,7 +4486,7 @@
     {
       "path": "release-notes/changelog.mdx",
       "reviewed": true,
-      "reviewed_sha256": "400568d6da89a34d268597b6242a4da9287d5633b8b65b5267d9895c167571af",
+      "reviewed_sha256": "7d1d0123359f1542efe7478eb8e0bc36c4231687f9d32b105639b9125fa7dea1",
       "generated": false,
       "source_paths": [
         "audit/pending-release.json",
@@ -4395,21 +4496,34 @@
         "resources/client/web-player/backstage/backstage-type-selector.tsx",
         "resources/client/web-player/backstage/backstage-request-form/backstage-request-form-page.tsx",
         "resources/client/web-player/backstage/backstage-request-form/backstage-form-attachments.tsx",
-        "resources/client/web-player/backstage/backstage-request-submitted-page.tsx"
+        "resources/client/web-player/backstage/backstage-request-submitted-page.tsx",
+        "release-notes/v4.0/4.2.1.mdx",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json",
+        "resources/views/emails/track-purchase-confirmation.blade.php",
+        "resources/views/emails/track-sale-notification.blade.php",
+        "resources/views/emails/partials/design-footer.blade.php",
+        "resources/lang/en/purchase-mail.php",
+        "resources/lang/en/release-mail.php"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "full-text current-source delta review and independent copy review; rendered and transaction limits retained",
+      "review_method": "source_and_public_agreement_review",
       "reviewed_at": "2026-11-13T19:38:45.999264+00:00"
     },
     {
       "path": "release-notes/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "55daa29737843169c86c04cde83e072cf7b0545361b2f7af0836f0b9c82fd29d",
+      "reviewed_sha256": "a2d6e4b08e3805f0fd49cc9ec8f32f15f255953a84357ce834f71753e0a92276",
       "generated": false,
       "source_paths": [
-        "audit/pending-release.json"
+        "audit/pending-release.json",
+        "docs.json",
+        "release-notes/v4.0/4.2.1.mdx",
+        "release-notes/kiosk/studio-pilot.mdx"
       ],
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
@@ -5389,7 +5503,7 @@
     {
       "path": "release-notes/v4.0/4.2.1.mdx",
       "reviewed": true,
-      "reviewed_sha256": "2fa575d9c1cba3e7cd2a0a66b001bd601a0636db22faf41b1ec99a54735877ea",
+      "reviewed_sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230",
       "generated": false,
       "source_paths": [
         "audit/pending-release.json",
@@ -5408,21 +5522,51 @@
         "resources/client/web-player/tracks/track-page.tsx",
         "resources/client/web-player/layout/use-queue-page-intent.ts",
         "resources/client/web-player/player-controls/use-mobile-navigation-visibility.ts",
-        "app/Services/Artists/PaginateArtistAlbums.php"
+        "app/Services/Artists/PaginateArtistAlbums.php",
+        "resources/client/web-player/library/license-audio-download-button.tsx",
+        "tests/Feature/Database/LicensedAudioDownloadJourneyTest.php",
+        "resources/client/web-player/tracks/license-verification-page.tsx",
+        "app/Http/Controllers/LicenseCertificateController.php",
+        "common/resources/client/notifications/subscriptions/notification-settings-page.tsx",
+        "common/Notifications/EmailUnsubscribeController.php",
+        "tests/Feature/NotificationEmailPreferencesTest.php",
+        "resources/client/producer-dashboard/components/finances-dashboard-sections.tsx",
+        "tests/Feature/Database/ProducerFinancesQueriesTest.php",
+        "resources/client/web-player/tracks/lyrics/workspace/notebook-view.tsx",
+        "tests/Feature/PlaylistEmailInvitationTest.php",
+        "tests/Feature/Api/ProducerApplicationJourneyTest.php",
+        "tests/Feature/WelcomeEmailTest.php",
+        "resources/client/web-player/tracks/track-key-scale-filter.tsx",
+        "https://open.beatpass.ca/pricing",
+        "common/Billing/PricingPageController.php",
+        "app/Services/BeatRequestTokenService.php",
+        "resources/client/producer-dashboard/pages/producer-finances.tsx",
+        "resources/client/producer-dashboard/components/wise-exchange-rate-chart.tsx",
+        "docs/engineering/wise-subscription-groups.md",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json",
+        "resources/views/emails/track-purchase-confirmation.blade.php",
+        "resources/views/emails/track-sale-notification.blade.php",
+        "resources/views/emails/partials/design-footer.blade.php",
+        "resources/lang/en/purchase-mail.php",
+        "resources/lang/en/release-mail.php"
       ],
       "remaining_gaps": [
-        "Reviewed against isolated source; deployment, authenticated payment-provider journeys and policy publication remain release verification steps."
+        "End-to-end payment settlement and customer account activity were outside this review. The pricing translations are validated separately for app deployment.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "independent full-text review of committed November12 changes and current working-source behavior; actual invoice lines and public signup configuration checked; rendered sidebar label aligned with the reviewed release title",
+      "review_method": "source_and_public_agreement_review",
       "reviewed_at": "2026-11-14T04:36:33.838490+00:00"
     },
     {
       "path": "release-notes/v4.0/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "dbcdf75788195b02b282628386e5e046338eae64bb77f3287d2373ef3772aa1d",
+      "reviewed_sha256": "c2d738c090338a784c2e77b05b3a785da7a92d974b17aa2da5da8350776b4c06",
       "generated": false,
       "source_paths": [
-        "audit/pending-release.json"
+        "audit/pending-release.json",
+        "release-notes/v4.0/4.2.1.mdx"
       ],
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
@@ -5502,30 +5646,41 @@
     {
       "path": "snippets/data/plan-comparison-table.mdx",
       "reviewed": true,
-      "reviewed_sha256": "16e3ab7d7b156b658c57c3809cd6628a2d5f0e7a44d55940796b577eb9542b43",
+      "reviewed_sha256": "82d48d676aa369defb5a99e6fb1e43795effec8fd04de3ac16b962a87e1965d7",
       "generated": false,
       "source_paths": [
         "Documentation/audit/policy-sources.json",
-        "Documentation/audit/claims.yml"
+        "Documentation/audit/claims.yml",
+        "https://open.beatpass.ca/pricing",
+        "common/Billing/PricingPageController.php",
+        "app/Services/BeatRequestTokenService.php",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "A public catalog snapshot verifies the current offering. Completed payments and license issuance were outside this review.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained exact bytes from previous full editorial review; current source delta scans"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "snippets/data/platform-constants.mdx",
       "reviewed": true,
-      "reviewed_sha256": "040ad897681b74ef4ae930db9b0428829b40ead3fd982ad057bd29cfdb65ba89",
+      "reviewed_sha256": "6081cd11f92628ed6212f5a13da52a1e433cf50f4f2188b30f20930c1f2f9cda",
       "generated": false,
       "source_paths": [
         "config/sanctum.php",
-        "Documentation/audit/policy-sources.json"
+        "Documentation/audit/policy-sources.json",
+        "app/Services/PlanLicenseTerms.php",
+        "app/Services/CertificatePlanRights.php",
+        "docs/engineering/plan-license-policy/manifest.json"
       ],
       "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
+        "Deployed configuration and authenticated transactions are outside static documentation verification.",
+        "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "retained exact bytes from previous full editorial review; current source delta scans"
+      "review_method": "source_and_public_agreement_review"
     },
     {
       "path": "snippets/developer/bearer-auth-example.mdx",
@@ -5636,7 +5791,7 @@
     {
       "path": "snippets/media/billing.mdx",
       "reviewed": true,
-      "reviewed_sha256": "1e61d06328c6a5bcf5d82ce6054d6f501bae5c654eaff6f0b4522d9e79a1e1b4",
+      "reviewed_sha256": "290a9cb7c289851c46b0aa28f4a7306e5be569e5ab666f9ebc8aada3d5eedcf8",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required"
     },
@@ -5670,7 +5825,7 @@
     {
       "path": "snippets/media/download.mdx",
       "reviewed": true,
-      "reviewed_sha256": "0680c52681eee5ad5bf7c670122ce9a66227493f8283ccb6293b282c541ff073",
+      "reviewed_sha256": "9d982d72cd29284549a6d390c5a06c07c4bd480bcecfeaa462ef0409313a001f",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
       "reviewed_at": "2026-11-13T20:14:26.516Z",
@@ -5680,9 +5835,12 @@
     {
       "path": "snippets/media/finances.mdx",
       "reviewed": true,
-      "reviewed_sha256": "f0683cc16fd63d19440fe92d68e054d4e56fef1cde3bec8cedb6ee3686b0b0bc",
+      "reviewed_sha256": "244486719a7ef578186d586dd7750c314849f0827970ba296c991aad53a6f5f1",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-11T01:24:45.415Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-finances-docs-capture-v2-20261210-6a6503927779"
     },
     {
       "path": "snippets/media/insights-artist-overview.mdx",
@@ -5736,7 +5894,7 @@
     {
       "path": "snippets/media/license-wallet.mdx",
       "reviewed": true,
-      "reviewed_sha256": "13187cbe36d7c7a221c326956c517cc31981d2486108cc5295b029e05db46c1b",
+      "reviewed_sha256": "f5800760d516a97d58aa34cbc5692ec6e9b9ca153f2f719c293617d7871938cc",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
       "reviewed_at": "2026-11-14T04:40:24.686Z",
@@ -5762,7 +5920,10 @@
       "reviewed": true,
       "reviewed_sha256": "b523ae053b0b7e484db7a1e6f642f8af4beea8e5e35e1bbc87f14f9cecfc579a",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-11T01:24:45.415Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-finances-docs-capture-v2-20261210-6a6503927779"
     },
     {
       "path": "snippets/media/player.mdx",
@@ -6013,9 +6174,23 @@
       "review_method": "catalog-generated; all four original application captures personally reviewed before promotion",
       "reviewed_at": "2026-11-13T19:58:22.968866+00:00",
       "generated_from": "audit/media-catalog.json"
+    },
+    {
+      "path": "release-notes/kiosk/studio-pilot.mdx",
+      "reviewed": true,
+      "reviewed_sha256": "55bca300005a0fc4150aa62bfe1139294bec9b74396d70fb2c0e12a06d897bac",
+      "generated": false,
+      "source_paths": [
+        "BeatPass Kiosk Android visitor UI and strings",
+        "BeatPass Kiosk Android studio pilot release ledger",
+        "app/Services/Kiosk/KioskCatalog.php"
+      ],
+      "remaining_gaps": [
+        "Source-confirmed pilot scope. Installed build and public availability were not verified."
+      ]
     }
   ],
-  "last_targeted_review_at": "2026-11-13T19:54:10.398981+00:00",
+  "last_targeted_review_at": "2026-11-29T20:59:52.590Z",
   "support_inbox_review": {
     "reviewed_at": "2026-11-04T17:48:14+00:00",
     "scope": "Support inbox and mailto links only; prior product, policy and release verification limits remain unchanged.",
