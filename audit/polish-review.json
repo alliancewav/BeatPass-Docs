@@ -2458,7 +2458,7 @@
     {
       "path": "help/library/listening-history.mdx",
       "reviewed": true,
-      "reviewed_sha256": "12d8b7a765db78ca9a4911fb30bcd6d15fc4c78cd40c6339d419ddb9d7698fb7",
+      "reviewed_sha256": "9f9c887a20f0078bc264addbbb673292feb617ae5a5ed5c8e3464d66be0d4162",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/library/library-tracks-page.tsx",
@@ -2478,7 +2478,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "muse_stage2_tier_review_claim_verified_2026-12-25"
     },
     {
       "path": "help/library/lyrics.mdx",
@@ -3123,7 +3123,7 @@
     {
       "path": "help/playlists/collaborative-playlists.mdx",
       "reviewed": true,
-      "reviewed_sha256": "4774793cd08964e80fc1c68aa1a8437392b7a3482eb28d1554602eefb2806db8",
+      "reviewed_sha256": "3ce10b6b6cd11f92c6cdb7a9eb8049de25900841efde48c7f281c5bbf46e6d44",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/playlists/hooks/use-playlist-permissions.ts",
@@ -3135,7 +3135,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "muse_stage2_tier_review_claim_verified_2026-12-25"
     },
     {
       "path": "help/playlists/creating-playlists.mdx",
@@ -3208,7 +3208,7 @@
     {
       "path": "help/playlists/playlist-privacy.mdx",
       "reviewed": true,
-      "reviewed_sha256": "63078a7ec22528262d75631ed3efae4998e82768ac84baea41d42f8894f30af5",
+      "reviewed_sha256": "d8d754c5dc96a91987d48a1f103dffab8fba90c906b94c935549101cceac457a",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/playlists/hooks/use-playlist-permissions.ts",
@@ -3220,7 +3220,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "muse_stage2_tier_review_claim_verified_2026-12-25"
     },
     {
       "path": "help/producer-dashboard/activity.mdx",
@@ -3328,7 +3328,7 @@
     {
       "path": "help/producer-dashboard/pro-page.mdx",
       "reviewed": true,
-      "reviewed_sha256": "ce3c81a045b51d7ad79a6b3dbba8bd11b5e39fffcd003e3968be7ba9eb710cca",
+      "reviewed_sha256": "f62b8602569e89b5b647743800357005626a723216b2bd23a5d553ea784d9afb",
       "generated": false,
       "source_paths": [
         "resources/client/producer-dashboard/producer-dashboard-layout.tsx",
@@ -3342,7 +3342,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "full_page_current_source_refresh"
+      "review_method": "muse_stage2_tier_review_claim_verified_2026-12-25"
     },
     {
       "path": "help/producer-dashboard/progress.mdx",
@@ -3366,7 +3366,7 @@
     {
       "path": "help/producer-dashboard/tracks.mdx",
       "reviewed": true,
-      "reviewed_sha256": "2977a19f3a97146f11e4baef0b02eeb2a6d9e8ac5e57aa5262114e006d2bc6e2",
+      "reviewed_sha256": "437f4c178a1d1fcee6455592f4aa755f530887ad628056dbc9dc727cec40706d",
       "generated": false,
       "source_paths": [
         "resources/client/producer-dashboard/producer-dashboard-layout.tsx",
@@ -3378,7 +3378,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "muse_stage2_tier_review_claim_verified_2026-12-25"
     },
     {
       "path": "help/producer-program/after-approval.mdx",
@@ -3930,7 +3930,7 @@
     {
       "path": "help/uploading/audio-fingerprinting.mdx",
       "reviewed": true,
-      "reviewed_sha256": "0798c8691308556541c8da15514f233e0c892bc59a6833733bc79a049098db9b",
+      "reviewed_sha256": "503af455b33ba836c09ad87489547e712ac48ae5a3b1e9b4e59710de8d044d66",
       "generated": false,
       "source_paths": [
         "resources/client/admin/tracks-datatable-page/track-form/track-form.tsx",
@@ -3944,7 +3944,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "muse_stage2_tier_review_claim_verified_2026-12-25"
     },
     {
       "path": "help/uploading/collaborations.mdx",
@@ -4053,7 +4053,7 @@
     {
       "path": "help/uploading/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "e23a5786955e5a00d5acc73e106e12301394cce97eff6944ba4f187f4d83c4f4",
+      "reviewed_sha256": "5d497a65df1a255a73b65e6e469f18de535fbef23ea44937bb7b69b5c7a47f5e",
       "generated": false,
       "source_paths": [
         "resources/client/admin/tracks-datatable-page/track-form/track-form.tsx",
@@ -4063,7 +4063,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "muse_stage2_tier_review_claim_verified_2026-12-25"
     },
     {
       "path": "help/uploading/sample-safe.mdx",
@@ -4166,7 +4166,7 @@
     {
       "path": "help/uploading/upload-page.mdx",
       "reviewed": true,
-      "reviewed_sha256": "12387cd19a18aef9013d8c8ec725d86037da2aafec09ad1a3b7d4b2a5fce6ee6",
+      "reviewed_sha256": "d82253d79e260913f1663ac2363b2ce1cc6d032d99c952c0230461fae16670fd",
       "generated": false,
       "source_paths": [
         "resources/client/admin/tracks-datatable-page/track-form/track-form.tsx",
@@ -4179,7 +4179,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained_exact_prior_review_and_dependency_delta_check"
+      "review_method": "muse_stage2_tier_review_claim_verified_2026-12-25"
     },
     {
       "path": "developers/api-reference/beat-requests.mdx",
@@ -4486,7 +4486,7 @@
     {
       "path": "release-notes/changelog.mdx",
       "reviewed": true,
-      "reviewed_sha256": "7d1d0123359f1542efe7478eb8e0bc36c4231687f9d32b105639b9125fa7dea1",
+      "reviewed_sha256": "188e975cb6fb22d883a67509912a954769407dc7c40276d4598760fdd02884c5",
       "generated": false,
       "source_paths": [
         "audit/pending-release.json",
@@ -4511,7 +4511,7 @@
         "Deployed configuration and authenticated transactions are outside static documentation verification.",
         "Only published license limits are described. Future plan-specific rights are excluded until activated."
       ],
-      "review_method": "source_and_public_agreement_review",
+      "review_method": "muse_delta_review_and_sensitive_term_scan_2026-12-25",
       "reviewed_at": "2026-11-13T19:38:45.999264+00:00"
     },
     {
@@ -5094,7 +5094,7 @@
     {
       "path": "release-notes/v3.0/3.0.8-25.mdx",
       "reviewed": true,
-      "reviewed_sha256": "9e2d05359c3c3999ee35e296b603f34020804494b0374023a59cb43dc6037bac",
+      "reviewed_sha256": "8dfd55ed7b622986537161fb51ebd0d2a5685effd141c5d89fc8238458f88514",
       "generated": false,
       "source_paths": [
         "Documentation/release-notes/v3.0/3.0.8-25.mdx",
@@ -5105,7 +5105,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained exact bytes from previous full editorial review; historical scope preserved"
+      "review_method": "muse_authored_redaction_verified_2026-12-25"
     },
     {
       "path": "release-notes/v3.0/3.0.8-3.mdx",
@@ -5282,7 +5282,7 @@
     {
       "path": "release-notes/v3.0/3.1.2.mdx",
       "reviewed": true,
-      "reviewed_sha256": "639d7fd0a65c0bdff167726f11e5ede5120e633fca3f4252b7ba13e4f705b929",
+      "reviewed_sha256": "7500d257cca09eadb2a5d8804a9fe60bf06ce9c7e49f441df1f232bdc4029a4c",
       "generated": false,
       "source_paths": [
         "release-notes/v3.0/3.1.2.mdx"
@@ -5290,12 +5290,12 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained exact bytes from previous full editorial review; historical scope preserved"
+      "review_method": "muse_authored_redaction_verified_2026-12-25"
     },
     {
       "path": "release-notes/v3.0/3.1.3.mdx",
       "reviewed": true,
-      "reviewed_sha256": "a9cf3670d8ad8fe8a56dcd221b9276cffa34a4c4952e5171202dcfd01ebef3a1",
+      "reviewed_sha256": "b7398d455b565d6a895ab581333e1bb3478e41b94aa22a75c16cff8d44107236",
       "generated": false,
       "source_paths": [
         "release-notes/v3.0/3.1.3.mdx"
@@ -5303,7 +5303,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained exact bytes from previous full editorial review; historical scope preserved"
+      "review_method": "muse_full_rereview_2026-12-25"
     },
     {
       "path": "release-notes/v3.0/3.1.4.mdx",
@@ -5438,7 +5438,7 @@
     {
       "path": "release-notes/v3.0/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "7007614f212aca74196d6fba12c37fce78c2fec184602bd09a2b9dea91e4933d",
+      "reviewed_sha256": "f470648013ea1e17929cde0ea2294f43735b13e2403496fd4c8dbd9d9bdea183",
       "generated": false,
       "source_paths": [
         "release-notes/v3.0/index.mdx"
@@ -5446,7 +5446,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "retained exact bytes from previous full editorial review; historical scope preserved"
+      "review_method": "muse_full_rereview_2026-12-25"
     },
     {
       "path": "release-notes/v4.0/4.0.0.mdx",
@@ -5503,7 +5503,7 @@
     {
       "path": "release-notes/v4.0/4.2.1.mdx",
       "reviewed": true,
-      "reviewed_sha256": "5396fdb0c473d776b7ca64ed7a91fa98f28f5106e8a9bee12e9929a07b2c1230",
+      "reviewed_sha256": "ba002a466c13b082637c57c5d1369186d98f1bb85aad4d6cf833522570166ee7",
       "generated": false,
       "source_paths": [
         "audit/pending-release.json",
@@ -5554,9 +5554,10 @@
       ],
       "remaining_gaps": [
         "End-to-end payment settlement and customer account activity were outside this review. The pricing translations are validated separately for app deployment.",
-        "Only published license limits are described. Future plan-specific rights are excluded until activated."
+        "Only published license limits are described. Future plan-specific rights are excluded until activated.",
+        "Pro platform-fee waiver statement carried from the release record; plan-terms confirmation still pending with the founder (Stage 2 hold H2)."
       ],
-      "review_method": "source_and_public_agreement_review",
+      "review_method": "muse_full_rereview_2026-12-25",
       "reviewed_at": "2026-11-14T04:36:33.838490+00:00"
     },
     {
@@ -5763,30 +5764,42 @@
     {
       "path": "snippets/media/achievement-goal.mdx",
       "reviewed": true,
-      "reviewed_sha256": "423ecd3e20b30ea79c54f18ef14830486feac5aa2b0b1c149ec78f45a058c870",
+      "reviewed_sha256": "96cdee6d020bc8e59792ff50bbfa61a47fc6016be137fecc89296bb6ec40344e",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/activity.mdx",
       "reviewed": true,
-      "reviewed_sha256": "fcdcf6f8bee89b614fde6b79f64ac59b00a60b3d6c71ef9d3751c8e7992fa1ee",
+      "reviewed_sha256": "36628148083dd90d4e72a318a5b0c0479408a03d3eb4197e4dcdc9875316a37a",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/audio-recon.mdx",
       "reviewed": true,
-      "reviewed_sha256": "0f58eb8184206b3f89f7530260eaccf8b46b850359c4f61c39d3447d746bb659",
+      "reviewed_sha256": "67285d9c4f0c2e8bde53f3cf7af6cbff8e1a2b76c3983aedf11e5f6426ef36ca",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/beat-catalog.mdx",
       "reviewed": true,
-      "reviewed_sha256": "efa094ce70755adae0dd15d651273a7d2efd7d3129b11072e767fec569c79e30",
+      "reviewed_sha256": "530c2937d092958bb080f3d43e3510af2ed373d9a4fc7c5c0d4410916b75a0dd",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/billing.mdx",
@@ -5798,19 +5811,22 @@
     {
       "path": "snippets/media/collection-catalog.mdx",
       "reviewed": true,
-      "reviewed_sha256": "3901de2a8fbd80a2ee5aacafecb88d8053e151fb2745db8a5886c870469255bc",
+      "reviewed_sha256": "f8b28cea2d80c0c6740017194ed032d90a172cc7f942260cf625c52c3f01fd19",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/dashboard.mdx",
       "reviewed": true,
-      "reviewed_sha256": "7231eab454ce6f8690fbbcdc4eed2b6536abafb73629bbf77d18bb7ba5159fb9",
+      "reviewed_sha256": "5702b62c680d2a5a0db94cc67cbe1f943055b1b36b56adba0620efc273796bc8",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-11-13T19:29:08.667Z",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "capture-9ca7ab8e67a0"
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/discover.mdx",
@@ -5854,7 +5870,10 @@
       "reviewed": true,
       "reviewed_sha256": "b77b04b57f68a349c05a7bbeea787ac35dc79e9b29b18a09fbfe0c6d65ceaeca",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/insights-audience.mdx",
@@ -5873,9 +5892,12 @@
     {
       "path": "snippets/media/leaderboards.mdx",
       "reviewed": true,
-      "reviewed_sha256": "842984176fe78dd929381b081abdbe89155c5bea8656af1647254ec7705a9273",
+      "reviewed_sha256": "67240f867c16c0d31292028959bbe1f6e67f88bca914e6364250eba90c7c4bc6",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/library.mdx",
@@ -5889,7 +5911,10 @@
       "reviewed": true,
       "reviewed_sha256": "feb3318575608a4d1f218bdf220ae796eb98f1fb38da864a57f5eef1fa327634",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/license-wallet.mdx",
@@ -5952,9 +5977,12 @@
     {
       "path": "snippets/media/pro-page.mdx",
       "reviewed": true,
-      "reviewed_sha256": "647a1ef71dc096462132a5dcef0295a0f0fe5f2ddc681c4b623b4ee39f7064dd",
+      "reviewed_sha256": "699499a130be447cdc4b234b429bf7c0f067fee7e7288aebbc0c26e95b9fa1e5",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/profile.mdx",
@@ -5966,9 +5994,12 @@
     {
       "path": "snippets/media/progress.mdx",
       "reviewed": true,
-      "reviewed_sha256": "37b0a6bfcf7fe68da6619ce8468e5cbbd04bb36f9598915a9225567f7e67f1fe",
+      "reviewed_sha256": "b819302690dbdcec6546de0c203cab3dc4fed7ee387c417aa72942a2a4c61c09",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/queue.mdx",
@@ -5993,16 +6024,22 @@
     {
       "path": "snippets/media/rights-declarations.mdx",
       "reviewed": true,
-      "reviewed_sha256": "e87b128822fefd0804b470010ddc802379126be4c1e7af115db7ad90d777f601",
+      "reviewed_sha256": "815b4b9dc1322ed906f57708a8761ee40b8bca78ad4cda48025422723ad87f63",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/sample-safe.mdx",
       "reviewed": true,
-      "reviewed_sha256": "6b0c8208f6962f2e0b8a78bacefd80e0b05a09f755b8d95a9aab06c9e5d235dc",
+      "reviewed_sha256": "a7b62dd4c6764aa281013b92e8d37c0d96848caac26b7b85ab8163869c2be9ee",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/media/track.mdx",
@@ -6019,7 +6056,10 @@
       "reviewed": true,
       "reviewed_sha256": "444279dc2018b3ff6c42d47bd6793877a0c9fc0c42bd3b15181dff8e4e77eb75",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
     },
     {
       "path": "snippets/sections/api-getting-help.mdx",
