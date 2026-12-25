@@ -1,121 +1,55 @@
 ---
-title: "API Security Hardening"
+title: "Account and Platform Protection"
 date: "2026-02-07"
 severity: "hotfix"
 audience: "All"
-tags: ["security", "api", "improvement"]
-components: ["api", "authentication", "rate-limiting"]
+tags: ["platform", "improvement"]
+components: ["api"]
 status: "published"
 related: []
-sidebarTitle: "API Security Hardening"
-description: "Release notes for API Security Hardening."
+sidebarTitle: "Account and Platform Protection"
+description: "Release notes for Account and Platform Protection."
 canonical: "https://docs.beatpass.ca/release-notes/v3.0/3.0.8-25"
 ---
 
 import ReleaseFeedback from "/snippets/sections/release-feedback.mdx";
-import SecurityTrust from "/snippets/sections/security-trust.mdx";
 
 
 This is an archived release note for the version and date shown. For current instructions, start in [BeatPass Help](/help). Features and instructions below describe that historical release.
 
-# API Security Hardening
+# Account and Platform Protection
 
-<Card title="Security Update" icon="shield">
-  <Badge color="green" size="lg">SECURITY</Badge>
-  Comprehensive API security audit and hardening
-</Card>
-
-We've completed a comprehensive security audit of the BeatPass API, strengthening authentication, rate limiting, and data protection across the platform.
+We made a round of behind-the-scenes improvements that help keep your account, your content, and your earnings protected while you use BeatPass.
 
 <Note>
-  No action is required from users. All improvements have been automatically applied. Existing developer tokens continue to work normally.
+  No action is required from users. All improvements have been automatically applied, and the way you sign in and use BeatPass has not changed.
 </Note>
 
 ---
 
 ## What's Improved
 
-### Authentication Hardening
-
-Sensitive API endpoints now enforce authentication at the routing level, providing defense-in-depth security:
-
-- **Track downloads and licensing** — Download, license certificate, and license generation endpoints now require authentication
-- **Audio fingerprinting** — Fingerprint generation, status checks, and duplicate detection endpoints are now protected
-- **Video uploads** — Video chunk upload and processing endpoints require authentication
-- **Producer earnings** — Contribution pool and earnings data endpoints are now secured
-- **Content management** — Genre creation/editing and coupon management require authentication
-
-### Developer Token Support
-
-The API now fully supports **personal access tokens** for developer integrations:
-
-- Generate tokens from the **Developers** panel in **Account Settings**
-- Tokens use `Bearer` authentication in the `Authorization` header
-- Tokens expire after **90 days** for security
-- The `api.access` permission is enforced for external API requests
-
-### Rate Limiting
-
-New rate limits protect against abuse while maintaining smooth normal usage:
-
-| Endpoint | Limit | Purpose |
-|----------|-------|---------|
-| **Global API** | 300/min | Platform-wide baseline |
-| **Audio proxy** | 30/min | Audio file serving |
-| **Image proxy** | 60/min | Image file serving |
-| **Track plays** | 30/min | Play count logging |
-| **Video uploads** | 60/min | Chunked video uploads |
-| **Play duration** | 60/min | Listen duration tracking |
-
-<Info>
-  These limits are generous for normal usage. A typical listening session uses fewer than 5 requests per minute.
-</Info>
-
-### Data Protection
-
-API responses now follow the principle of least privilege for data exposure:
-
-- **Audio fingerprint data** — Proprietary fingerprint data and direct audio URLs are no longer exposed in API responses
-- **Internal system fields** — Internal-only fields (waveform metadata, system timestamps) are hidden from API responses
-- **Sensitive user data** — Contact emails, buyer information, and internal fields are protected from external API access while remaining available to the platform interface
-
-### CORS Configuration
-
-Cross-Origin Resource Sharing is now configured with explicit domain whitelisting instead of wildcard access, with a 24-hour preflight cache for improved performance.
+- **Stronger account protection** — Your account and the content tied to it are better protected against unauthorized access
+- **Safer downloads and licenses** — Beats you buy and the licenses you receive are better protected against misuse
+- **More dependable platform** — Everyday actions like playing tracks, uploading, and viewing your earnings run on a steadier, better-guarded setup
 
 ---
 
 ## For Developers
 
-If you use the BeatPass API with developer tokens:
-
-- **No breaking changes** — All existing public endpoints continue to work
-- **Token expiration** — Tokens now expire after 90 days. Generate a new token from Account Settings when needed
-- **Rate limit headers** — Monitor `X-RateLimit-Remaining` headers to stay within limits
-- **Updated documentation** — See [Authentication](/developers/auth) and [Rate Limits](/developers/rate-limits) for full details
+If you build on BeatPass with developer access, nothing about your integration changed in this release. For current guidance on managing your developer access, see [Authentication](/developers/auth).
 
 ---
 
-## Your Data & Security
+## Your Data
 
 | Data Type | Status |
 |-----------|--------|
 | **Passwords** | No change to password handling in this release |
 | **Payment info** | No impact — handled by Stripe |
-| **Personal data** | Enhanced protection — sensitive fields restricted |
-| **Uploaded content** | Enhanced protection — fingerprint data secured |
-
----
-
-## Updated Documentation
-
-- [Authentication Guide](/developers/auth) — Updated with developer token details
-- [Rate Limits](/developers/rate-limits) — Updated with new global and route-specific limits
-- [API Overview](/developers/overview) — Updated authentication model
-- [Quickstart](/developers/quickstart) — Updated with token auth flow
+| **Personal data** | No changes to what BeatPass collects or how you manage it |
+| **Uploaded content** | No changes to your content or your rights in it |
 
 ---
 
 <ReleaseFeedback />
-
-<SecurityTrust />

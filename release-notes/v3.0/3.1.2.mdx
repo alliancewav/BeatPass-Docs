@@ -1,21 +1,21 @@
 ---
-title: "Stripe Webhook Consolidation"
+title: "Payment Reliability Improvements"
 date: "2026-03-19"
 severity: "minor"
 version: "3.1.2"
 audience: "All"
 tags: ["platform", "billing", "improvement"]
-components: ["billing", "stripe-connect", "webhooks"]
+components: ["billing", "stripe-connect"]
 status: "published"
 related: []
-sidebarTitle: "Stripe Webhook Consolidation"
-description: "Release notes for Stripe Webhook Consolidation."
+sidebarTitle: "Payment Reliability Improvements"
+description: "Release notes for Payment Reliability Improvements."
 canonical: "https://docs.beatpass.ca/release-notes/v3.0/3.1.2"
 ---
 
 import ReleaseFeedback from "/snippets/sections/release-feedback.mdx";
 
-# Stripe Webhook Consolidation
+# Payment Reliability Improvements
 
 <Note>
   These notes describe this version at release. For current steps, open [BeatPass Help](/help). Current checkout and your issued license terms govern purchases and rights.
@@ -23,43 +23,23 @@ import ReleaseFeedback from "/snippets/sections/release-feedback.mdx";
 
 ## Summary
 
-This release consolidates all Stripe payment processing into a unified, reliable system. By streamlining our webhook architecture, we've eliminated configuration complexity and improved payment event handling across subscriptions, beat purchases, and producer payouts.
+Payments, subscriptions, and producer payouts now run through a simpler and more reliable setup. You should see fewer payment hiccups, and any payment issue that does come up is easier for our team to spot and resolve.
 
 ---
 
 ## What Changed
 
-### Unified Payment Processing
-
-- **Unified payment processing** — All Stripe payment events now flow through one consolidated, reliable path
-- **Improved reliability** — Removed duplicate charge processing and setup conflicts
-- **Better error handling** — Clearer logging and faster issue resolution for payment events
-
-### Enhanced Event Coverage
-
-All payment-related events are now handled consistently:
-
-| Category | Events |
-|----------|--------|
-| **Subscriptions** | Invoice payments, subscription lifecycle, customer updates |
-| **Beat Purchases** | Payment completion, failures, refunds |
-| **Producer Payouts** | Payout initiated, deposited, and failed notifications |
-| **Stripe Connect** | Account status updates, balance changes |
-
-### Configuration Simplification
-
-- **One reliable setup** — Stripe payment settings live in a single place
-- **Reduced complexity** — Removed redundant configuration options
-- **Easier maintenance** — Streamlined for future improvements
+- **More reliable payments** — Purchases and subscription payments are handled more consistently, with less chance of a payment being processed twice or missed
+- **Steadier producer payouts** — Payout updates reach producers through the same dependable flow as every other payment
+- **Faster help with payment issues** — When something goes wrong with a payment, our team can find and fix it faster
 
 ---
 
 ## Why It Matters
 
-- **More reliable payments** — Consistent handling of all payment events reduces the chance of missed or duplicate processing
-- **Faster issue resolution** — Consolidated logging makes it easier to diagnose and fix payment issues
-- **Better producer experience** — Payout notifications now flow through the same reliable system as all other payment events
-- **Simpler setup** — One place to configure all Stripe payment settings
+- **Buy with confidence** — Your checkout and subscription payments behave the way you expect
+- **Producers get clearer payout updates** — Payout status is handled consistently from start to finish
+- **Less setup confusion** — Billing settings are simpler to understand and manage
 
 ---
 
@@ -81,9 +61,6 @@ All payment-related events are now handled consistently:
 ## Related
 
 <Columns cols={2}>
-  <Card title="Webhooks Overview" icon="link" href="/developers/webhooks">
-    How BeatPass processes payment events
-  </Card>
   <Card title="Stripe Connect Setup" icon="link" href="/help/earnings/stripe-connect">
     Producer payout configuration guide
   </Card>
