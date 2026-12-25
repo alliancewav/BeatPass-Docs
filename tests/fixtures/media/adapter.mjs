@@ -337,11 +337,16 @@ export async function prepareAdapter({
           const special=specialResponse(endpoint,fixture,url.searchParams);if(special!==undefined){await request.respond({status:200,contentType:'application/json',body:JSON.stringify(special)});return true;}`,
     "populated API adapter",
   );
+  // Anchor adapted 2026-12-25 (Stage 3 refresh): the harness replaced its
+  // mobile-only producer-rail assertion block with a compact producer
+  // list/detail block written on one line. The insertion point in the flow
+  // (after the privacy journey, before the producer-navigation assertions)
+  // is unchanged, so the capture-branch anchor was re-based to the new line.
   // The smoke harness scrolls a fixed privacy action into view before refusal.
   // Restore the real page top before its existing layout assertions; otherwise
   // the first theme can inherit that synthetic bottom-of-page scroll position.
   s = replaceOnce(s,
-    '          if (\n            ["dashboard", "dashboard-limited", "finances"].includes(name) &&',
+    '          if (["dashboard", "dashboard-limited", "finances"].includes(name)) {',
     `          if (process.env.VISUAL_CAPTURE_ONLY) {
             await page.evaluate(() => {
               let owner = document.querySelector("h1")?.parentElement;
@@ -351,8 +356,7 @@ export async function prepareAdapter({
             });
             await new Promise(resolve => setTimeout(resolve,350));
           }
-          if (
-            ["dashboard", "dashboard-limited", "finances"].includes(name) &&`,
+          if (["dashboard", "dashboard-limited", "finances"].includes(name)) {`,
     "restore native page top after harness privacy dismissal",
   );
   const start = s.indexOf("          if (process.env.VISUAL_CAPTURE_ONLY) {");
