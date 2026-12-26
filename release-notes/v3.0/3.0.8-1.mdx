@@ -1,12 +1,12 @@
 ---
-title: "Billing Platform Security & Reliability"
+title: "Billing Platform Reliability"
 date: "2025-11-04"
 severity: "patch"
 audience: "Developers"
-tags: ["billing", "security", "critical"]
-components: ["billing", "payments", "security"]
-sidebarTitle: "Billing Platform Security & Reliability"
-description: "Release notes for Billing Platform Security & Reliability."
+tags: ["billing", "reliability"]
+components: ["billing", "payments"]
+sidebarTitle: "Billing Platform Reliability"
+description: "Release notes for Billing Platform Reliability."
 canonical: "https://docs.beatpass.ca/release-notes/v3.0/3.0.8-1"
 ---
 
@@ -15,19 +15,19 @@ This is an archived release note for the version and date shown. For current ins
 
 ## Summary
 
-A major security and reliability update for the billing system, addressing critical vulnerabilities in payment method handling and subscription upgrades.
+A major reliability update for the billing system, making payment methods and subscription upgrades behave more consistently.
 
 ## What's New
 
 - **Strict Payment Validation**: Immediate upgrades now require successful payment confirmation before the plan change is applied.
 - **Scheduled Upgrades**: Fixed a bug where scheduled plan changes (e.g., at renewal) could apply without charging the user.
-- **Payment Method Security**: Implemented strict ownership validation to prevent unauthorized payment method updates.
+- **Payment Method Updates**: Payment methods can only be changed from the account they belong to, so your saved payment details stay under your control.
 - **Invoice Generation**: Guaranteed invoice creation for all successful upgrades and renewals.
 
 ## Why It Matters
 
 - **Revenue Protection**: Ensures that all premium features are paid for.
-- **Security**: Prevents malicious actors from manipulating subscription states.
+- **Confidence**: Your subscription stays in the state you chose, and plan changes only apply once payment is confirmed.
 - **Trust**: Users receive accurate invoices and transparent error messages if payments fail.
 
 ## Technical Details
