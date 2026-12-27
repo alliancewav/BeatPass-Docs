@@ -101,6 +101,11 @@ export async function assertDownloadPresentation(page, { output, id, lines }) {
   );
 }
 
+// Re-reviewed 2026-12-27 (Path 4 cycle 0157): the app helper's current bytes
+// were re-read in full; every assertion copied below is unchanged (3 fact
+// rows, no overflow, Download audio/Cancel footer, single GET
+// /tracks/11/download handoff, Download requested receipt, license link,
+// status role, page preserved). Pin updated after that review.
 // Re-reviewed 2026-12-25 (Stage 3 refresh): the app helper gained an additive
 // waitForCommerceSheet settle-wait and one extra receipt screenshot in the
 // app-side test. Every assertion copied below (3 fact rows, no overflow,
@@ -109,5 +114,5 @@ export async function assertDownloadPresentation(page, { output, id, lines }) {
 // is unchanged in the original; pin updated after that review.
 export const originalDownloadHelper = {
   path: "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-  sha256: "bfbeaea44e658e04a912b42adde540c63b2d66f8d29e78893341c10b5865c298",
+  sha256: "b47875046213a567ae76258b0b939c81930b349d53401ec9eeb2dd754147719f",
 };
