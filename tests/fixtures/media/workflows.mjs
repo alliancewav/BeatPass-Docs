@@ -194,8 +194,8 @@ export const workflows = [
     }[id] || "After the introductory explanation, before the task steps.",
 }));
 export const variants = [
-  { device: "desktop", theme: "light", width: 1440, height: 1000 },
-  { device: "desktop", theme: "dark", width: 1440, height: 1000 },
+  { device: "desktop", theme: "light", width: 1440, height: 1000, deviceScaleFactor: 2 },
+  { device: "desktop", theme: "dark", width: 1440, height: 1000, deviceScaleFactor: 2 },
   {
     device: "mobile",
     theme: "light",

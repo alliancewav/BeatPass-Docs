@@ -247,7 +247,7 @@ export async function prepareAdapter({
   const desktopWidth =
     chosen.length === 1 && chosen[0].id === "requests" ? 780 : 1440;
   const viewportList = [
-    { width: desktopWidth, height: chosen.some(flow => flow.id === "track") ? 1160 : 1000 },
+    { width: desktopWidth, height: chosen.some(flow => flow.id === "track") ? 1160 : 1000, deviceScaleFactor: 2 },
     { ...iphone13.viewport },
   ].filter(
     (viewport) =>
@@ -381,6 +381,24 @@ export async function prepareAdapter({
     "  await vite.listen();",
     "  await vite.listen();\n  console.log(`Isolated documentation capture: ${origin}`);",
     "loopback startup",
+  );
+  // Docs screenshot fix (audit 2026-12-28, class D): the app harness page
+  // factory hardcodes deviceScaleFactor 1 when creating a page, discarding
+  // the adapter viewport's DSF 2. Pass the viewport's own DSF through so
+  // desktop captures are retina-sharp; mobile still uses the phone profile.
+  runner = replaceOnce(
+    runner,
+    `  await page.setViewport({
+    width: viewport?.width ?? 1440,
+    height: viewport?.height ?? 1000,
+    deviceScaleFactor: 1,
+  });`,
+    `  await page.setViewport({
+    width: viewport?.width ?? 1440,
+    height: viewport?.height ?? 1000,
+    deviceScaleFactor: viewport?.deviceScaleFactor ?? 1,
+  });`,
+    "desktop device scale factor",
   );
   if (chosen.some((flow) => flow.id === "finances")) {
     const flagAssets = ["/assets/country-flags/ca.svg", "/assets/country-flags/us.svg"];

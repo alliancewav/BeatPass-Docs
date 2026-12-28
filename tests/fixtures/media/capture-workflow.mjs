@@ -203,6 +203,54 @@ async function waitForAllArtwork(page) {
   }
   throw new Error("Visible artwork not ready: " + JSON.stringify(metrics));
 }
+
+// Docs screenshot fix (audit 2026-12-28, class B): refuse to shoot while the
+// page is still transitioning. A finite CSS transition/animation that is
+// still running, or a large fixed/absolute surface caught mid-fade, means
+// the previous view can bleed into the frame ("ghost" captures). Infinite
+// animations (spinners, rotating artwork) are part of the settled UI and
+// are ignored. Two consecutive stable samples are required so a momentary
+// gap between chained transitions cannot pass as settled.
+export function inspectPageSettled() {
+  const running = document
+    .getAnimations()
+    .filter(
+      (animation) =>
+        animation.playState === "running" &&
+        animation.effect?.getTiming().iterations !== Infinity,
+    );
+  const fading = [...document.querySelectorAll("body *")].filter((node) => {
+    const style = getComputedStyle(node);
+    if (style.position !== "fixed" && style.position !== "absolute")
+      return false;
+    const rect = node.getBoundingClientRect();
+    if (rect.width < innerWidth * 0.5 || rect.height < innerHeight * 0.5)
+      return false;
+    const opacity = Number(style.opacity);
+    return opacity > 0.02 && opacity < 0.98;
+  });
+  return {
+    settled: running.length === 0 && fading.length === 0,
+    running_animations: running.length,
+    fading_surfaces: fading.length,
+  };
+}
+async function waitForPageSettled(page) {
+  let metrics;
+  for (let attempt = 0; attempt < 40; attempt++) {
+    metrics = await page.evaluate(inspectPageSettled);
+    if (metrics.settled) {
+      await wait(350);
+      metrics = await page.evaluate(inspectPageSettled);
+      if (metrics.settled) return metrics;
+    }
+    await wait(300);
+  }
+  throw new Error(
+    "Page did not settle before capture: " + JSON.stringify(metrics),
+  );
+}
+
 async function phoneMetrics(page) {
   const value = await page.evaluate(() => ({
     innerWidth,
@@ -885,6 +933,7 @@ export async function captureWorkflow({
   if (["activity", "audio-recon"].includes(flow.id))
     await waitForPaintedArtwork(page, focusSelector);
   const artwork = await waitForAllArtwork(page);
+  await waitForPageSettled(page);
   const actor = await observeActor(page, flow.audience, eligibility);
   const emulation = device === "mobile" ? await phoneMetrics(page) : null;
   const geometry = await page.evaluate(
@@ -1206,10 +1255,39 @@ export async function captureWorkflow({
       "achievement-gallery",
     ].includes(flow.id)
   ) {
-    const box = await page.$eval(focusSelector, (node) => {
-      const r = node.getBoundingClientRect();
-      return { x: r.x, y: r.y, width: r.width, height: r.height };
-    });
+    const box = await page.$eval(
+      focusSelector,
+      (node, flowId) => {
+        const r = node.getBoundingClientRect();
+        let top = r.top,
+          bottom = r.bottom;
+        // Docs screenshot fix (audit 2026-12-28, class E): the declaration
+        // figures must include their section heading. Union the panel box
+        // with the heading box so the heading can never sit outside the
+        // clip; if the union cannot fit the viewport, documentClip below
+        // shrinks it and the mismatch check fails the capture loudly
+        // instead of publishing a sliced heading.
+        if (["rights-declarations", "sample-safe"].includes(flowId)) {
+          // The title heading is not a descendant of the focused panel
+          // (it sits above it in the section), so find it by its exact
+          // title text in the document, the same way the task setup does.
+          const title =
+            flowId === "rights-declarations"
+              ? "AI use declaration"
+              : "Sample-Safe\u2122 warranty";
+          const heading = [...document.querySelectorAll("h4")].find(
+            (n) => n.textContent.trim() === title,
+          );
+          if (heading) {
+            const h = heading.getBoundingClientRect();
+            top = Math.min(top, h.top);
+            bottom = Math.max(bottom, h.bottom);
+          }
+        }
+        return { x: r.x, y: top, width: r.width, height: bottom - top };
+      },
+      flow.id,
+    );
     const scroll = await page.evaluate(() => ({ x: scrollX, y: scrollY }));
     clip = documentClip(box, page.viewport(), scroll);
     if (
