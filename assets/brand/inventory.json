@@ -305,7 +305,12 @@
       ],
       "id": "brand-spot-chart",
       "kind": "spot",
-      "placements": [],
+      "placements": [
+        "help/analytics/backstage-insights/album-insights",
+        "help/analytics/backstage-insights/exporting-data",
+        "help/analytics/reference/faq",
+        "help/analytics/reference/metrics-glossary"
+      ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
       "subject": "Decoration spot, analytics: ink card with four rising white bars beside a mint-blue sleeve",
