@@ -4203,7 +4203,7 @@
     {
       "path": "developers/api-reference/commerce.mdx",
       "reviewed": true,
-      "reviewed_sha256": "a3fc9ce7c816d465ca3479d2244c357a9e9e3590f2822038e92946893a4ad8e4",
+      "reviewed_sha256": "0b60540343a2a4df0311ee9e34a3b4116a5881aaadf9393dbf46488727c704b2",
       "generated": false,
       "source_paths": [
         "routes/api.php",
@@ -4218,12 +4218,12 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "complete full-text public copy/exposure review; current-source consequential contracts checked Re-verified Dec 28, 2026 (screenshot-fix cycle): public /api/v1 developer reference only; no admin endpoints, permission internals, or anti-abuse mechanics; flagged items are public API contract fields and user-facing error strings. Sensitive-verification email sent to the founder the same cycle."
+      "review_method": "Trimmed to the public API surface only under the founder decision of Dec 28, 2026 (commit c31daec); hash refreshed and re-verified against the trimmed content the same day during the screenshot-fix cycle."
     },
     {
       "path": "developers/api-reference/content.mdx",
       "reviewed": true,
-      "reviewed_sha256": "f054adb7de500ae97fdf94261f2bea63f4191cfbff886b73a38dd13ef672b4d8",
+      "reviewed_sha256": "bfa16c0a35325e497db24b46de5e025968faf9cd841ca9f6a1c2a1b45c1516b6",
       "generated": false,
       "source_paths": [
         "routes/api.php",
@@ -4240,7 +4240,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "full-text current-source delta review and independent copy review; rendered and transaction limits retained Re-verified Dec 28, 2026 (screenshot-fix cycle): public /api/v1 developer reference only; no admin endpoints, permission internals, or anti-abuse mechanics; flagged items are public API contract fields and user-facing error strings. Sensitive-verification email sent to the founder the same cycle.",
+      "review_method": "Trimmed to the public API surface only under the founder decision of Dec 28, 2026 (commit c31daec); hash refreshed and re-verified against the trimmed content the same day during the screenshot-fix cycle.",
       "reviewed_at": "2026-11-13T19:38:45.999264+00:00"
     },
     {
