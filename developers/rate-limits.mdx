@@ -192,10 +192,20 @@ async function apiRequest(url, options) {
 
 When you hit a rate limit:
 
-1. Pause requests that share the affected budget.
-2. Read the message and `Retry-After` header. An exhausted feature allowance needs a different recovery step from HTTP throttling.
-3. Retry safe reads after the wait; reconcile a write's state before repeating it.
-4. Contact support if the approved integration needs a different request budget.
+<Steps>
+  <Step title="Pause">
+    Pause requests that share the affected budget.
+  </Step>
+  <Step title="Read the response">
+    Read the message and `Retry-After` header. An exhausted feature allowance needs a different recovery step from HTTP throttling.
+  </Step>
+  <Step title="Retry carefully">
+    Retry safe reads after the wait; reconcile a write's state before repeating it.
+  </Step>
+  <Step title="Ask about budget">
+    Contact support if the approved integration needs a different request budget.
+  </Step>
+</Steps>
 
 ---
 
