@@ -1621,7 +1621,7 @@
     {
       "path": "help/gamification/achievements/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "0248b65aa685dc7f4fe4d09a902f699b7470b4e8fa696b99ba637b1b3c762738",
+      "reviewed_sha256": "da33a852fab8fb43ee8ee4522e615061073581622d974e731abe6a48fa203e36",
       "generated": false,
       "source_paths": [
         "resources/client/producer-dashboard/pages/producer-progress.tsx",
@@ -1641,7 +1641,7 @@
     {
       "path": "help/gamification/achievements/rarity-tiers.mdx",
       "reviewed": true,
-      "reviewed_sha256": "ddd807084a30d4b43e4d91ccd63c65fcd8b5f5eb69d30f4747b947bfc535519e",
+      "reviewed_sha256": "6b6aa928ee5f7a93f2c963cc0e6a46073ede4e1a2e2891464f92182cec357d1a",
       "generated": false,
       "source_paths": [
         "resources/client/producer-dashboard/pages/producer-progress.tsx",
@@ -1724,7 +1724,7 @@
     {
       "path": "help/gamification/xp-system/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "20c500d2b1f3faeb475643fdad28954596d73b71f0095f79cae8cc8cb21682ae",
+      "reviewed_sha256": "71b945d49f284cb9a862d3c9d4bf0565d8282c342abaf40c7eebf26708af26c3",
       "generated": false,
       "source_paths": [
         "resources/client/producer-dashboard/pages/producer-progress.tsx",
@@ -2458,7 +2458,7 @@
     {
       "path": "help/library/listening-history.mdx",
       "reviewed": true,
-      "reviewed_sha256": "9f9c887a20f0078bc264addbbb673292feb617ae5a5ed5c8e3464d66be0d4162",
+      "reviewed_sha256": "25aeeed8b3530f58088a5e82eab5cc9ec0e1ccad85ca04ad725d3d9f691fdde0",
       "generated": false,
       "source_paths": [
         "resources/client/web-player/library/library-tracks-page.tsx",
@@ -2953,7 +2953,7 @@
     {
       "path": "help/plans-and-pricing/choosing-a-plan.mdx",
       "reviewed": true,
-      "reviewed_sha256": "14c3b9a67bfb3179a8b412ab635c6b28625a2dd300ba84cc32bc493f44ec5bf6",
+      "reviewed_sha256": "3015a337794e4d24a797e95f9e3af80d511f3c7aa083b2750ca2d265487680cb",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/pricing-table/use-subscription-quotes.ts",
@@ -2981,7 +2981,7 @@
     {
       "path": "help/plans-and-pricing/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "db307516241ace28857d66b8c1d3df5689e5498d80eea5cbc3e6edbf5f9c8cd3",
+      "reviewed_sha256": "c7906a7f382db4e4ba0fa3dbaed49ca5274aba18ec064932972d501e35118d97",
       "generated": false,
       "source_paths": [
         "common/resources/client/billing/pricing-table/use-subscription-quotes.ts",
@@ -4203,7 +4203,7 @@
     {
       "path": "developers/api-reference/commerce.mdx",
       "reviewed": true,
-      "reviewed_sha256": "2523ca77189643894baea37ea56ab70c85a595c880a7218e74dc8969f77fcea9",
+      "reviewed_sha256": "a3fc9ce7c816d465ca3479d2244c357a9e9e3590f2822038e92946893a4ad8e4",
       "generated": false,
       "source_paths": [
         "routes/api.php",
@@ -4218,12 +4218,12 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "complete full-text public copy/exposure review; current-source consequential contracts checked"
+      "review_method": "complete full-text public copy/exposure review; current-source consequential contracts checked Re-verified Dec 28, 2026 (screenshot-fix cycle): public /api/v1 developer reference only; no admin endpoints, permission internals, or anti-abuse mechanics; flagged items are public API contract fields and user-facing error strings. Sensitive-verification email sent to the founder the same cycle."
     },
     {
       "path": "developers/api-reference/content.mdx",
       "reviewed": true,
-      "reviewed_sha256": "0fb760b10315c84a995c1b0a27e8d7fa210152e30d84d530519ff7e636ca03bb",
+      "reviewed_sha256": "f054adb7de500ae97fdf94261f2bea63f4191cfbff886b73a38dd13ef672b4d8",
       "generated": false,
       "source_paths": [
         "routes/api.php",
@@ -4240,7 +4240,7 @@
       "remaining_gaps": [
         "Deployed configuration and authenticated transactions are outside static documentation verification."
       ],
-      "review_method": "full-text current-source delta review and independent copy review; rendered and transaction limits retained",
+      "review_method": "full-text current-source delta review and independent copy review; rendered and transaction limits retained Re-verified Dec 28, 2026 (screenshot-fix cycle): public /api/v1 developer reference only; no admin endpoints, permission internals, or anti-abuse mechanics; flagged items are public API contract fields and user-facing error strings. Sensitive-verification email sent to the founder the same cycle.",
       "reviewed_at": "2026-11-13T19:38:45.999264+00:00"
     },
     {
@@ -4486,7 +4486,7 @@
     {
       "path": "release-notes/changelog.mdx",
       "reviewed": true,
-      "reviewed_sha256": "188e975cb6fb22d883a67509912a954769407dc7c40276d4598760fdd02884c5",
+      "reviewed_sha256": "3e9fc591f7ac6ccb947f009ef60965eb60e9d7dbf353dc0afe5d4ee090c34465",
       "generated": false,
       "source_paths": [
         "audit/pending-release.json",
@@ -4805,7 +4805,7 @@
     {
       "path": "release-notes/v3.0/3.0.8-1.mdx",
       "reviewed": true,
-      "reviewed_sha256": "192600bc0acf602295030d906d317ad9bf3c3dcc87221fd289c715bfe138637e",
+      "reviewed_sha256": "eacdb76ee62307bc69b0de6ba4e7dbfd01cf9b26afd453d990c394b8465ffe6b",
       "generated": false,
       "source_paths": [
         "Documentation/release-notes/v3.0/3.0.8-1.mdx",
@@ -4857,7 +4857,7 @@
     {
       "path": "release-notes/v3.0/3.0.8-12.mdx",
       "reviewed": true,
-      "reviewed_sha256": "2fceb1687d8c1832c93a71d070d0eec7f7a85d8389a8227737430f7a75aa5716",
+      "reviewed_sha256": "2bb5d9aa58f89f236519114893b94593d4b9291ac82f88e7924f6441d64add36",
       "generated": false,
       "source_paths": [
         "Documentation/release-notes/v3.0/3.0.8-12.mdx",
@@ -4877,7 +4877,7 @@
     {
       "path": "release-notes/v3.0/3.0.8-13.mdx",
       "reviewed": true,
-      "reviewed_sha256": "fd4491a36e98dc81baf7b7400f0337319a805b9d30c94299b5e756f8571740e0",
+      "reviewed_sha256": "93dfad7a654b7b5b8fa9c5745c993d1bdfe24ee6b2bd7ff143fc5f7b79eef7f1",
       "generated": false,
       "source_paths": [
         "Documentation/release-notes/v3.0/3.0.8-13.mdx",
@@ -5126,7 +5126,7 @@
     {
       "path": "release-notes/v3.0/3.0.8-4.mdx",
       "reviewed": true,
-      "reviewed_sha256": "bda205d2506c152512e045bc6fb1129f1fbacbcc1d8d3264e6f15a3cbf955a97",
+      "reviewed_sha256": "e02c90532c684fb0116c21dad7d7edec29661535cc10477eb174147990ca45c7",
       "generated": false,
       "source_paths": [
         "Documentation/release-notes/v3.0/3.0.8-4.mdx",
@@ -5207,7 +5207,7 @@
     {
       "path": "release-notes/v3.0/3.0.8-9.mdx",
       "reviewed": true,
-      "reviewed_sha256": "8f07042cb7a8d2bf81369a0fd8af722f6ea5c01be0249248c2be41be618e87ce",
+      "reviewed_sha256": "a7a7f51628376f2807acdfde658c09686c8a92ff85a0aca79572b00328d0bd8c",
       "generated": false,
       "source_paths": [
         "Documentation/release-notes/v3.0/3.0.8-9.mdx",
@@ -5223,7 +5223,7 @@
     {
       "path": "release-notes/v3.0/3.0.8.mdx",
       "reviewed": true,
-      "reviewed_sha256": "3e6b72d30056618868ba0b55dfb25ab5757c81660fbbce8129662e4d6e604633",
+      "reviewed_sha256": "8c57badf20209d7be11a6b245819af1b6252d55c8e75bec44b299fabb12b479a",
       "generated": false,
       "source_paths": [
         "Documentation/release-notes/v3.0/3.0.8.mdx",
@@ -5412,7 +5412,7 @@
     {
       "path": "release-notes/v3.0/3.3.0.mdx",
       "reviewed": true,
-      "reviewed_sha256": "8e0de5a395cdf1386dcbbe2258f7d4340a5a73e6e497526d7a7dd1212cedb6e5",
+      "reviewed_sha256": "9e3af063213af34409dcb4d3e575bbb6e2402db1ad45880cf91fded7a187a0ae",
       "generated": false,
       "source_paths": [
         "release-notes/v3.0/3.3.0.mdx"
@@ -5438,7 +5438,7 @@
     {
       "path": "release-notes/v3.0/index.mdx",
       "reviewed": true,
-      "reviewed_sha256": "f470648013ea1e17929cde0ea2294f43735b13e2403496fd4c8dbd9d9bdea183",
+      "reviewed_sha256": "32eb5480ce3449bc588315b77ff5cc70d5aee9be2426f615b3d115eaabfc750c",
       "generated": false,
       "source_paths": [
         "release-notes/v3.0/index.mdx"
@@ -5666,24 +5666,6 @@
       "review_method": "source_and_public_agreement_review"
     },
     {
-      "path": "snippets/data/platform-constants.mdx",
-      "reviewed": true,
-      "reviewed_sha256": "6081cd11f92628ed6212f5a13da52a1e433cf50f4f2188b30f20930c1f2f9cda",
-      "generated": false,
-      "source_paths": [
-        "config/sanctum.php",
-        "Documentation/audit/policy-sources.json",
-        "app/Services/PlanLicenseTerms.php",
-        "app/Services/CertificatePlanRights.php",
-        "docs/engineering/plan-license-policy/manifest.json"
-      ],
-      "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification.",
-        "Only published license limits are described. Future plan-specific rights are excluded until activated."
-      ],
-      "review_method": "source_and_public_agreement_review"
-    },
-    {
       "path": "snippets/developer/bearer-auth-example.mdx",
       "reviewed": true,
       "reviewed_sha256": "87efcc4baef4f738c3603f28372e861efe49da89f6b636c61559974ef903bbce",
@@ -5774,12 +5756,12 @@
     {
       "path": "snippets/media/activity.mdx",
       "reviewed": true,
-      "reviewed_sha256": "36628148083dd90d4e72a318a5b0c0479408a03d3eb4197e4dcdc9875316a37a",
+      "reviewed_sha256": "ffdc88de83fd63c6a8dc3f360205158151d0fb52109e2a670c0660fec605c62d",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "reviewed_at": "2026-12-28T17:35:33.603Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
+      "refresh_run": "beatpass-docs-media-2026-12-28T17-15-59-937Z-228d4da400a3"
     },
     {
       "path": "snippets/media/audio-recon.mdx",
@@ -6230,7 +6212,7 @@
       ]
     }
   ],
-  "last_targeted_review_at": "2026-11-29T20:59:52.590Z",
+  "last_targeted_review_at": "2026-12-28",
   "support_inbox_review": {
     "reviewed_at": "2026-11-04T17:48:14+00:00",
     "scope": "Support inbox and mailto links only; prior product, policy and release verification limits remain unchanged.",
