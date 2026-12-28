@@ -31,6 +31,7 @@ The founder directed a richer visual presence: "every page and guide must feel a
 | `help/beat-requests/index` | New brand-requests graphic at the opening; the requests figure sits inside the second Tab, a full Tabs block and two sections later. Best Practices prose pair converted to two side-by-side cards. | Evolution 2026-12-28, R1, R7 | 2026-12-28 |
 | `help/billing/index` | New brand-billing graphic at the opening; the billing figure sits inside the "Active paid plan" Tab, two sections later. Rest of the page already card/tab structured. | Evolution 2026-12-28, R1, R7 | 2026-12-28 |
 | `help/gamification/index` | New brand-progress graphic (achievement medal) at the opening; the progress figure sits mid-page under its own heading, a full card section later. | Evolution 2026-12-28, R1 | 2026-12-28 |
+| `help/troubleshooting/index` | Was the site's one bare landing (cards + accordions, no visual). New brand-troubleshooting graphic at the opening; no figure on the page to compete with it. | Evolution 2026-12-28, §6.1 | 2026-12-28 |
 | `help/getting-started/quick-start-guides/producer-guide` | Dashboard figure at opening, vinyl-needle photo at a late section break with two sections after it. Model task-guide case. | §2.3, R4 | 2026-12-28 |
 
 ## Class decisions (no edit, do not re-propose per page)
@@ -51,5 +52,5 @@ The founder directed a richer visual presence: "every page and guide must feel a
 | `help/analytics/index` | brand-analytics placed at top | done 2026-12-28 |
 | `help/producer-program/index` | brand-program placed at top | done 2026-12-28 |
 | `help/plans-and-pricing/index` | brand-plans placed at top | done 2026-12-28 |
-| `help/troubleshooting/index` | Identity graphic only if a composition clearly distinct from brand-support exists; otherwise stays bare by decision | open question |
+| `help/troubleshooting/index` | brand-troubleshooting placed at top (circular recovery arrows on an ink card — a reload/recover subject, clearly distinct from brand-support's chat bubbles; a wrench composition was attempted first and rejected at QA as illegible) | done 2026-12-28 |
 | `help/beat-requests/receiving-submissions` | One rest-point photo at the largest section break, only if a candidate passes the full taste screen; otherwise none, recorded | queued |

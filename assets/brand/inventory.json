@@ -218,6 +218,23 @@
       "status": "active",
       "subject": "Progress and Achievements identity: iridescent medal disc with a navy star and warm ribbons beside a mint-blue sleeve",
       "version": 1
+    },
+    {
+      "file": "assets/brand/brand-troubleshooting.svg",
+      "grammar": [
+        "ink-card",
+        "refresh-glyph",
+        "warm-sleeve"
+      ],
+      "id": "brand-troubleshooting",
+      "kind": "section",
+      "placements": [
+        "help/troubleshooting/index"
+      ],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "status": "active",
+      "subject": "Troubleshooting identity: ink card with white circular recovery arrows beside a warm sleeve",
+      "version": 1
     }
   ],
   "format": "SVG only, transparent background, no baked page background. One file serves dark and light themes. PNG exports are generated previews only and are never committed as source.",
