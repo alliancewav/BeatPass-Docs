@@ -85,3 +85,151 @@ Placement is editorial, not decoration. Every graphic must earn its place:
 - [ ] Transparent background; file < 8 KB; no embedded raster, fonts, or scripts
 - [ ] Inventory entry added/updated; placements accurate
 - [ ] Alt text written at each placement
+## The imagery system (binding, Dec 28, 2026)
+
+How imagery is chosen, placed and audited across the whole site. This section is the standing ruleset the docs loop applies every cycle. It extends the grammar, photography and placement rules above; where it tightens them, this section governs.
+
+## 1. The three layers, their jobs, and the fourth answer: no visual
+
+Every visual on a docs page must hold exactly one job. If it holds none, it does not ship.
+
+| Layer | Job (one verb) | What it is | Form on the page | Source of truth |
+|---|---|---|---|---|
+| Screenshot figure | **Instruct** | The real product screen the reader must recognise or act on, demo data only, captioned | `<Frame>` with a caption, via `snippets/media/<id>.mdx`, 4 variants (desktop/mobile × light/dark) | `audit/media-catalog.json` (36 figures) |
+| Brand graphic | **Orient** | Section identity: tells the reader which part of BeatPass they are in before they read a word | Borderless `<img>`, transparent SVG, never framed, never inside a layout cell | `assets/brand/inventory.json` |
+| Photograph | **Humanise** | Atmosphere and real-world context: the studio, the instrument, the craft behind the screen | `<Frame>` with a credit caption, full content width | `assets/photos/inventory.json` |
+| **No visual** | **Respect** | The page is a lookup, a legal text, a dense reference, or already visually complete | Text, tables, code, callouts only | Default state of most pages |
+
+Rules that follow from the jobs:
+
+- **L1. One job per visual, one visual per job per page.** A page never carries two visuals doing the same job (two identity graphics, two atmosphere photos). Two screenshot figures are allowed only when they instruct two different screens in two different steps (see rhythm rules).
+- **L2. A screenshot is never decoration.** If the reader does not need to recognise the screen to complete the task, there is no figure. Conversely, a step that names a screen the reader must find gets a figure if one exists in the catalog; if none exists, that is a capture-queue item, not a reason to substitute a photo or graphic.
+- **L3. A brand graphic never instructs.** It carries no information the reader needs. Removing it must not make the page harder to follow, only less recognisable.
+- **L4. A photo never instructs and never identifies a section.** It sets a scene at a structural moment. A photo that could be swapped for any other moody studio shot without changing the page is filler and fails (see failure mode A1).
+- **L5. No visual is the correct answer when:** the page is reference/API (lookup density wins), policy/legal (tone and precision win), a short page (< ~40 lines) that already ends in a clear action, a page whose opening is a screenshot figure and whose length is under ~120 lines, or any page where the only candidate visual would repeat a job already done on that page.
+
+## 2. Page archetypes: allowed layers, counts, placement, bans
+
+Archetype is decided by path first, then by page shape. A page has exactly one archetype.
+
+### 2.1 Root landing (`index.mdx`) — the only hero page
+- Allowed: 1 brand hero + 1 photo. Max visuals: **2**.
+- Placement: hero at the opening (before or beside the main heading, borderless, large); photo as a single immersive band after the destination cards and before the first how-to section.
+- Banned: screenshot figures (the home orients, it does not instruct), a second graphic, a second photo, any visual inside the cards/tabs.
+- Current state: compliant (hero line 10, photo band line 26), but the two visuals sit 16 lines apart with only a card grid between them — the tightest spacing allowed anywhere on the site; do not tighten further, and do not add anything visual above the fold beyond these two.
+
+### 2.2 Section landing (any `*/index.mdx` that heads a nav group: Help home, Getting Started, Earnings, Uploading, Analytics, Legal, Troubleshooting, Producer Program, etc.)
+- Allowed: **either** 1 brand graphic (opening identity) **or** the section's screenshot figures, and in one defined exception both (below). Max visuals: **1 non-screenshot visual**; screenshot figures per §2.4 rhythm rules.
+- Placement: brand graphic at the top, after the intro line, before the first `##`. Screenshot figures only beside the steps they instruct.
+- The exception (graphic + figure on one landing): allowed only when (a) the graphic is at the opening, (b) the first figure appears after at least one full `##` section of prose/steps, and (c) the figure instructs a screen central to the section. `help/earnings/index` is the standing example (graphic line 13, finances figure line 46, after the How It Works steps) and is compliant under this exception. This tightens BRAND-ASSETS.md's earlier blanket "no graphic on a page with figures" into a distance-and-job test.
+- Banned: photos on section landings (identity + atmosphere + instruction is three jobs competing at the door), graphics on landings whose first screen is a figure in the opening section, any graphic on a sub-index that is a pure link list under ~35 lines.
+
+### 2.3 Task guide (help leaf pages: how-tos, explainers, quick-starts)
+- Allowed: screenshot figures as needed by the steps; **optionally** 1 photo as a rest point on long guides only. Max: figures per rhythm rules; photo max **1**, and only when the page is > ~120 lines or has ≥ 4 `##` sections.
+- Placement: figures immediately after the step or paragraph that names their screen. Photo only at a genuine section break (before a `##`), never at the opening if the opening carries a figure, never inside Steps/Tabs/Cards.
+- Banned: brand graphics (a leaf page has no section-identity job; its parent landing carries it), opening photos on figure-led pages, photos on pages < 120 lines.
+- Model case: `help/getting-started/quick-start-guides/producer-guide` — dashboard figure at the opening (line 20), vinyl-needle photo at a late section break (line 55, before "Make the profile yours"). Two visuals, two jobs, two sections apart.
+
+### 2.4 Reference / API pages (`developers/api-reference/*`, `developers/error-catalog`, `developers/rate-limits`)
+- Allowed: **no visuals.** Max: **0**.
+- The reference's visual language is code blocks, tables and the API playground. A graphic or photo here reads as marketing inside a lookup tool and breaks scan rhythm.
+- Exception: none for graphics/photos. A screenshot figure is allowed only if a page documents a visual console state the reader must recognise (none currently does).
+
+### 2.5 Developer overview / guides (`developers/overview`, `quickstart`, `auth`, `webhooks`)
+- Allowed: overview may carry the developers brand graphic (it is a section landing in effect; §2.2 rules apply). Guide leaves: **0** non-screenshot visuals; diagrams only if hand-authored in the brand grammar and registered (none exist yet; see §6).
+- Banned: photos anywhere under `developers/` (wrong register for the audience), graphics on guide leaves.
+
+### 2.6 Support / contact page (`help/contact-support/index`)
+- Allowed: 1 brand graphic (support), opening. Max: **1**. No figures, no photo: the page's job is to route the reader to a channel fast; atmosphere slows it down.
+- Current state: compliant.
+
+### 2.7 Release notes (`release-notes/index` + version pages)
+- Index: 1 brand banner (changelog), opening, wide and thin. Max: **1**. Current state: compliant.
+- Version/entry pages: **0** visuals by default. A screenshot figure is allowed only when the entry announces a screen that changed and the catalog holds that exact figure (standing example: `release-notes/v4.0/4.2.1` carrying the finances figure). Photos and graphics are banned on entry pages; the changelog's rhythm is text and dates.
+- Sensitive-wording rule still applies: a figure never reveals what the redacted note does not say.
+
+### 2.8 Policy / legal pages (`help/legal/*`, license terms, privacy, guidelines)
+- Allowed: **0** graphics, **0** photos. Screenshot figures only where the page instructs a rights/privacy action in the product (standing examples: privacy figure on `help/legal/privacy-policy` and `privacy-governance`, rights-declarations figure on `help/legal/ai-audio-human-made-content`) and only beside that instruction.
+- Banned: any atmosphere or identity visual. Legal pages earn trust by precision; imagery reads as softening.
+
+### 2.9 Index / listing pages (pure link indexes, glossaries, catalogs of links, quick-start index)
+- Allowed: **0** visuals, unless the page is also a section landing (§2.2), in which case §2.2 governs.
+- Banned: rest-point photos (a listing is scanned, not read), graphics on sub-indexes under ~35 lines.
+
+## 3. Rhythm and spacing rules (the anti-awkwardness core)
+
+Measured in rendered reading order, not source imports.
+
+- **R1. Minimum text between visuals:** at least one full prose paragraph **and** one structural element (a `##` section, a Steps block, or ~25 source lines) between any two visuals. Two visuals separated only by a heading, a card grid, or a caption fail.
+- **R2. No adjacent figures:** two screenshot figures may never render within the same step sequence without the step text that each one instructs between them. Reviewed Dec 28, 2026: no live violation exists. The closest case, `help/uploading/upload-page`, places its two declaration figures in separate Tabs of one Tabs block, which is the R7 parallel pattern, not stacking; `help/downloads-and-licensing/how-downloads-work` separates its two figures by a paragraph and a section heading, one per section. The rule stands as the test for future edits.
+- **R3. Opening rule:** a page gets **one** opening visual at most — the first visual element in the first screen. It is, by archetype: hero (root), brand graphic (landing/support/developer overview), screenshot figure (figure-led task guide), or nothing (reference, legal, listing, release entries). A photo is an opening visual only on a page with no figure and no graphic (standing example: `help/uploading/index`).
+- **R4. Closing rule:** no visual in the final section of a page unless it instructs the final step. Pages end on text, a next-step card, or the NeedHelp section — never on decoration. (Photos at a *late* section break are allowed under §2.3 only when at least one full section follows them; producer-guide complies, its photo is followed by two sections.)
+- **R5. Figure-led pages:** if a page's opening is a screenshot figure, no graphic or photo may appear in the first two sections. A photo may join later only under §2.3's length test and only at a section break.
+- **R6. Graphic-led pages:** if a page opens with a brand graphic, the first screenshot figure must wait until after the first full section (the §2.2 exception test).
+- **R7. Tabbed figures are parallel, not stacked:** figures inside different Tabs on one page (standing example: Help home's three figures, one per tab) count as one visual per rendered view and pass R1/R2, provided each tab holds at most one figure and the tab also carries its own text and action card.
+- **R8. One photo per page, one graphic per page** — restated from BRAND-ASSETS.md; the system adds: **one non-screenshot visual per page, total.** A page never carries a graphic *and* a photo.
+- **R9. Density ceiling:** no page, however long, carries more than 4 visuals total, and long pages (> 250 lines) should use the budget on figures for unnamed screens before any photo is considered.
+
+## 4. Decision procedures
+
+### 4.1 "This page needs a visual — which layer, which asset, where?"
+Ask in order; stop at the first yes.
+
+1. **Is a screen named that the reader must recognise or act on?** → Screenshot figure. Find it in `audit/media-catalog.json`. Exists → place beside the naming step. Missing → file a capture-queue item (workshop pipeline); place nothing meanwhile.
+2. **Is this page the opening door of a section** (root, landing, support, developer overview) **and does it carry no opening figure?** → Brand graphic for that section. Exists in inventory → place at top per §2. Only if the section has no asset → §6 production rules.
+3. **Is the page a long task guide (> 120 lines or ≥ 4 sections) with a genuine section break where the reader's attention needs a rest, and no visual in the surrounding two sections?** → Photo, sourced per §6 taste rules, placed at that break in a Frame with credit.
+4. **None of the above?** → No visual. Record "reviewed, no visual warranted" in the cycle's imagery map so the page is not re-litigated next cycle.
+
+### 4.2 "This visual feels awkward — diagnose why"
+Named failure modes. Each maps to a fix; if none applies, the visual is probably fine.
+
+- **A1 Decoration without a job.** The visual orients nothing, instructs nothing, and its removal changes nothing. *Fix: remove.*
+- **A2 Job collision.** Two visuals on one page do the same job (two identity graphics; a photo beside a figure both "showing the studio/product"). *Fix: keep the one whose job the page needs more; remove or relocate the other.*
+- **A3 Stacked visuals.** Two visuals with less than R1's minimum text between them (any two figures in one step sequence; a hero-then-photo with only cards between is the borderline form). *Fix: separate by a full section, move one to its step, or cut one.*
+- **A4 Opening competition.** A graphic or photo shares the first screen with a screenshot figure, so the reader cannot tell whether the page is about identity, atmosphere, or a task. *Fix: the figure wins on task pages, the graphic wins on landings; the loser moves past the second section or leaves.*
+- **A5 Two heroes.** Hero treatment (large, opening, borderless) anywhere except the root landing, or two large visuals on one page. *Fix: demote to section size or remove.*
+- **A6 Framed graphic / borderless screenshot.** A brand graphic inside a `<Frame>`, card, column, tab or callout (boxed identity art always looks like a screenshot that failed to load); or a screenshot/photo without its Frame and caption. *Fix: re-embed in the layer's correct form.*
+- **A7 Tone clash.** The visual's register fights the page: bright daylight photo on a dark product page, playful graphic on a legal page, marketing photo inside API reference. *Fix: replace per §6 taste rules or remove; on legal/reference the answer is removal.*
+- **A8 Stock recognisability.** A photo a reader has seen as another site's hero, or a top-of-search Pexels result. *Fix: replace with a deep cut or remove; log the rejected id in the photo inventory as rejected so it is never re-picked.*
+- **A9 Caption debt.** A figure or photo whose caption is missing, generic ("Screenshot"), or does not say what the reader is looking at / credit the photographer. *Fix: rewrite the caption before any other change is considered.*
+- **A10 Orphan visual.** The visual's subject no longer matches the page (page rewritten, feature renamed, figure recaptured for a different screen). *Fix: re-audit against the current page text; replace or remove.*
+- **A11 Rest point in a corridor.** A photo placed mid-steps, mid-table, or inside a procedure where the reader is carrying instructions in working memory. *Fix: move to a section break or remove.*
+- **A12 Identity on a leaf.** A brand graphic on a task-guide leaf, duplicating the identity its landing already carries. *Fix: remove; identity lives on landings only.*
+
+## 5. Coverage method: how the docs loop audits imagery every cycle
+
+The loop already runs every 4 hours. Imagery becomes one standing check inside it, driven from the two inventories plus an MDX scan — never from memory.
+
+**Per cycle (cheap, every run):**
+1. Scan all content MDX (exclude `snippets/`) for: `/assets/brand/*.svg`, `/assets/photos/*.jpg`, `snippets/media/*` imports **and** their rendered usage positions (line numbers of `<XFigure />`), `<Frame`, raw `![...](...)`, `<img`, video/embed tags.
+2. Reconcile three ways: (a) every file in `assets/brand/` and `assets/photos/` has an inventory entry and every entry's `placements` match the scan (a mismatch either way is a defect, fixed or reported in the same cycle); (b) every media snippet used exists in `audit/media-catalog.json`; (c) any image reference outside the three registered systems (e.g. the orphaned legacy PNGs under `assets/screenshots/`, currently referenced by zero pages) is flagged as unregistered imagery — it is either registered, or proposed for deletion, never silently left.
+3. Recompute the imagery map (below) and diff against last cycle: new pages, changed pages, and pages whose visual count changed get a rules pass (§2 archetype + §3 rhythm) in the same cycle.
+
+**The imagery map** (one markdown table, kept in the goal's hidden files, regenerated each cycle): one row per content page — path, archetype, lines, visuals by layer with source-line positions, spacing verdict (pass / A-code), last-reviewed date. A complete map covers 100% of content pages; "complete" means every page has an explicit state, including "reviewed, no visual warranted."
+
+**Weekly deep pass (one cycle per week):** walk the map for A-code failures in priority order (A3/A4 on high-traffic landings first), long guides with no rest point, landings with no identity, and inventory drift (unplaced assets, assets placed but deprecated). Fix at most a small batch per cycle; verify live per the QA gate.
+
+**Rollout order** (which page classes get the system applied first):
+1. Landings and root (identity correctness, highest visibility).
+2. Figure-led task guides (stacking and opening-competition fixes).
+3. Long guides (rest-point photos, sparingly).
+4. Release-notes and legal (mostly confirming zero-visual correctness).
+5. Reference/API (confirm and lock the zero-visual rule; no work expected).
+
+## 6. New-asset production rules
+
+### 6.1 A new brand SVG is justified only when ALL hold:
+- A section landing (or the root/support/developer-overview class) exists with **no** registered graphic and no opening figure, and the section is a permanent nav group, not a campaign or a leaf.
+- No existing inventory asset's subject honestly covers the section (reuse beats novelty; one asset per subject).
+- The composition can be built from registered grammar tokens only: sleeve trio, wax/iridescent disc, ink card, chat bubbles, waveform marks, cover sleeve — 2–3 objects, ±9–13° rotation, white marks, one soft shadow, transparent, < 8 KB, hand-authored by Muse, never copied or traced from app artwork.
+- Production flow (existing rule, restated): author → inventory entry (id, kind, subject, grammar tokens, provenance) → placement at the landing's top → dual-theme render check (#0A0A0A / #FCFEFF, display size and phone width) → commit → live-page QA → record in cycle report. Unregistered files are defects.
+
+### 6.2 A new photo is justified only when ALL hold:
+- A task guide passes §2.3's length test, has a genuine section break free of visuals for two surrounding sections, and the page's subject has a real-world scene that helps (making, recording, listening, crafting).
+- Search strategy (founder taste, binding): Pexels only; **never** the top results of a broad query; start from narrow queries ("beat making", "mixing engineer", "vinyl needle", "home recording studio"), go to later result pages, prefer smaller photographers; record view/download counts and prefer low; reject on sight: clichés, posed grins/thumbs-up, staged party shots, corporate settings, bright daylight, murk without detail, anything recognisable from other sites' heroes.
+- Prefer: editorial detail and texture (hands on keys/faders, microphone in moody light, vinyl, gear close-ups, atmospheric interiors), faces obscured or absent, dark moody but detailed.
+- Production flow: download → crop to a wide band if portrait (subject's working area, not the top of the frame) → optimise (max 1600px wide, JPEG ~q80, < 350 KB) → contrast review at display size on #0A0A0A and #FCFEFF (both must pass) → inventory entry (Pexels id, photographer, source URL, counts at selection, crop note, contrast review + date, placements) → place in a `<Frame>` with a credit caption at the chosen break → commit → live QA on the page in both themes → record in cycle report.
+- Standing autonomy: within these rules, selection and placement are Muse's call (founder delegation, Dec 28, 2026). Anything outside the rules, or a change to the rules, goes to the founder.
+
+### 6.3 A new screenshot figure is never produced by this system.
+Figures come only from the workshop capture pipeline (isolated fixture/demo environment, production-protection constraint). This system may *request* a figure (capture-queue item naming the screen and the page/step that needs it); it never substitutes a photo or graphic for a missing figure, and never hand-edits a capture.
