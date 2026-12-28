@@ -1,1 +1,86 @@
-{"photos":[{"contrast_review":{"dark":"pass","date":"2026-12-28","light":"pass"},"crop":"Portrait original cropped to a 1600x900 wide band across the mic, headphones and brick wall","downloads_at_selection":635,"file":"photo-studio-corner.jpg","id":"studio-corner","pexels_id":20456604,"photographer":"Brendon Costa","placements":["index"],"source_url":"https://www.pexels.com/photo/microhpone-and-headphones-in-room-20456604/","status":"live","subject":"Microphone and headphones on a stand in a dim brick-walled studio, warm bulb glow","views_at_selection":46800},{"contrast_review":{"dark":"pass","date":"2026-12-28","light":"pass"},"crop":"Portrait original cropped to a 1600x900 wide band across the knobs and keys","downloads_at_selection":74,"file":"photo-synth-detail.jpg","id":"synth-detail","pexels_id":36064768,"photographer":"manu gvzman","placements":["help/uploading/index"],"source_url":"https://www.pexels.com/photo/analog-synthesizer-keyboard-close-up-with-dials-36064768/","status":"live","subject":"Analog synthesizer knobs and keys in shallow focus, warm wood cheek","views_at_selection":22300},{"contrast_review":{"dark":"pass","date":"2026-12-28","light":"pass"},"crop":"None (native landscape)","downloads_at_selection":216,"file":"photo-vinyl-needle.jpg","id":"vinyl-needle","pexels_id":9501874,"photographer":"Branimir Klaric","placements":["help/getting-started/quick-start-guides/producer-guide"],"source_url":"https://www.pexels.com/photo/close-up-shot-of-a-spinning-music-disc-9501874/","status":"live","subject":"Turntable needle on a spinning vinyl record, motion-blurred grooves","views_at_selection":141000}],"rule":"Every photo file in assets/photos/ must have an entry here before it is committed. Selection, taste, brightness and contrast rules live in ../brand/BRAND-ASSETS.md.","source":"Pexels (Pexels License: free to use, no attribution required; credit given anyway per BRAND-ASSETS.md)","updated":"2026-12-28","version":1}
+{
+  "photos": [
+    {
+      "contrast_review": {
+        "dark": "pass",
+        "date": "2026-12-28",
+        "light": "pass"
+      },
+      "crop": "Portrait original cropped to a 1600x900 wide band across the mic, headphones and brick wall",
+      "downloads_at_selection": 635,
+      "file": "photo-studio-corner.jpg",
+      "id": "studio-corner",
+      "pexels_id": 20456604,
+      "photographer": "Brendon Costa",
+      "placements": [
+        "index"
+      ],
+      "source_url": "https://www.pexels.com/photo/microhpone-and-headphones-in-room-20456604/",
+      "status": "live",
+      "subject": "Microphone and headphones on a stand in a dim brick-walled studio, warm bulb glow",
+      "views_at_selection": 46800
+    },
+    {
+      "contrast_review": {
+        "dark": "pass",
+        "date": "2026-12-28",
+        "light": "pass"
+      },
+      "crop": "Portrait original cropped to a 1600x900 wide band across the knobs and keys",
+      "downloads_at_selection": 74,
+      "file": "photo-synth-detail.jpg",
+      "id": "synth-detail",
+      "pexels_id": 36064768,
+      "photographer": "manu gvzman",
+      "placements": [
+        "help/uploading/index"
+      ],
+      "source_url": "https://www.pexels.com/photo/analog-synthesizer-keyboard-close-up-with-dials-36064768/",
+      "status": "live",
+      "subject": "Analog synthesizer knobs and keys in shallow focus, warm wood cheek",
+      "views_at_selection": 22300
+    },
+    {
+      "contrast_review": {
+        "dark": "pass",
+        "date": "2026-12-28",
+        "light": "pass"
+      },
+      "crop": "None (native landscape)",
+      "downloads_at_selection": 216,
+      "file": "photo-vinyl-needle.jpg",
+      "id": "vinyl-needle",
+      "pexels_id": 9501874,
+      "photographer": "Branimir Klaric",
+      "placements": [
+        "help/getting-started/quick-start-guides/producer-guide"
+      ],
+      "source_url": "https://www.pexels.com/photo/close-up-shot-of-a-spinning-music-disc-9501874/",
+      "status": "live",
+      "subject": "Turntable needle on a spinning vinyl record, motion-blurred grooves",
+      "views_at_selection": 141000
+    }
+  ],
+  "rule": "Every photo file in assets/photos/ must have an entry here before it is committed. Selection, taste, brightness and contrast rules live in ../brand/BRAND-ASSETS.md.",
+  "source": "Pexels (Pexels License: free to use, no attribution required; credit given anyway per BRAND-ASSETS.md)",
+  "updated": "2026-12-28",
+  "version": 1,
+  "rejected": [
+    {
+      "pexels_id": 5872834,
+      "photographer": "Vivek R K",
+      "considered_for": "help/beat-requests/receiving-submissions",
+      "reason": "Rejected Dec 28, 2026: ring-lamp disc is blown out and dominates the frame; the headphones (the subject) are underexposed silhouettes over a near-black lower half. Fails the contrast review on both counts (blown highlights, murk). Do not re-pick.",
+      "views_at_review": 52200,
+      "downloads_at_review": 96
+    },
+    {
+      "pexels_id": 17263154,
+      "photographer": "Egor Komarov",
+      "considered_for": "help/beat-requests/receiving-submissions",
+      "reason": "Rejected Dec 28, 2026: bright outdoor daylight flat-lay of branded production gear on a picnic table. Fails the dark-first brightness rule and reads as a product shot. Do not re-pick.",
+      "views_at_review": 32700,
+      "downloads_at_review": 104
+    }
+  ]
+}
