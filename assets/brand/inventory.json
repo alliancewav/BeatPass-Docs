@@ -200,6 +200,24 @@
       "status": "active",
       "subject": "Billing identity: ink card with a white payment-card glyph beside a mint-blue sleeve",
       "version": 1
+    },
+    {
+      "file": "assets/brand/brand-progress.svg",
+      "grammar": [
+        "iridescent-disc",
+        "groove-rings",
+        "medal-ribbons",
+        "mint-sleeve"
+      ],
+      "id": "brand-progress",
+      "kind": "section",
+      "placements": [
+        "help/gamification/index"
+      ],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "status": "active",
+      "subject": "Progress and Achievements identity: iridescent medal disc with a navy star and warm ribbons beside a mint-blue sleeve",
+      "version": 1
     }
   ],
   "format": "SVG only, transparent background, no baked page background. One file serves dark and light themes. PNG exports are generated previews only and are never committed as source.",

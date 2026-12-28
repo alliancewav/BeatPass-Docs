@@ -30,6 +30,7 @@ The founder directed a richer visual presence: "every page and guide must feel a
 | `help/earnings/index` | Graphic at opening + finances figure after a full section. The standing graphic+figure exception. | §2.2 exception, R6 | 2026-12-28 |
 | `help/beat-requests/index` | New brand-requests graphic at the opening; the requests figure sits inside the second Tab, a full Tabs block and two sections later. Best Practices prose pair converted to two side-by-side cards. | Evolution 2026-12-28, R1, R7 | 2026-12-28 |
 | `help/billing/index` | New brand-billing graphic at the opening; the billing figure sits inside the "Active paid plan" Tab, two sections later. Rest of the page already card/tab structured. | Evolution 2026-12-28, R1, R7 | 2026-12-28 |
+| `help/gamification/index` | New brand-progress graphic (achievement medal) at the opening; the progress figure sits mid-page under its own heading, a full card section later. | Evolution 2026-12-28, R1 | 2026-12-28 |
 | `help/getting-started/quick-start-guides/producer-guide` | Dashboard figure at opening, vinyl-needle photo at a late section break with two sections after it. Model task-guide case. | §2.3, R4 | 2026-12-28 |
 
 ## Class decisions (no edit, do not re-propose per page)
