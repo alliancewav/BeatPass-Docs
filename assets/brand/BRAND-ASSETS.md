@@ -40,6 +40,10 @@ Docs pages use three visual layers, each with one job: **screenshots** show the 
 - **Placement:** one photograph per page at most, full content width, inside a `<Frame>` with a caption crediting the photographer and Pexels (e.g. `Photo by <name> on Pexels`). Place at the top of the page or at a genuine section break, never inside steps, cards or callouts, and never on a page whose opening is already a screenshot figure unless the photo replaces decoration, not information.
 - **Registry:** photos are inventoried separately in `assets/photos/inventory.json` with `source: pexels`, `photo_id`, `photographer`, `source_url`, `placements`, `contrast_review` (dark/light pass + date). The same bulk-action discipline applies: unregistered photo files are defects.
 
+## The logo and the favicon (real mark only)
+
+The BeatPass logo is a real brand asset: the blue gradient circle with the white waveform-bars mark, exactly as the app ships it. It is never redrawn, simplified, re-created or replaced with an invented mark, in any context, including the favicon. The docs favicon is the real logo file, resized only (`favicon.png`, 256×256, from the app's 512×512 logo asset). If the logo artwork ever changes in the app, the docs favicon is re-exported from the new real asset the same way. (Correction recorded Dec 28, 2026: an earlier cleanup replaced the oversized original favicon with a hand-drawn substitute mark; the founder flagged it and the real mark was restored the same day.)
+
 ## File rules
 
 - **Format:** SVG source only. Small (target < 8 KB), hand-authored or generated as vector. PNGs are previews/exports, never the committed source for brand graphics.
