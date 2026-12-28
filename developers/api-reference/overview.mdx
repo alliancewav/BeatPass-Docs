@@ -81,16 +81,14 @@ Documented public reads can return public data without a token. Protected operat
 
 <SyntheticFixtures />
 
-### Public Request
+<CodeGroup>
 
-```bash
+```bash Public request (cURL)
 curl "https://api.example.com/api/v1/tracks" \
   -H "Accept: application/json"
 ```
 
-### Authenticated Request
-
-```javascript
+```javascript Authenticated request (JavaScript)
 const response = await fetch('https://api.example.com/api/v1/tracks/900000007', {
   headers: {
     Accept: 'application/json',
@@ -101,6 +99,8 @@ if (!response.ok) throw new Error(`Request failed: ${response.status}`);
 const data = await response.json();
 // Read the wrapper and fields documented for this operation.
 ```
+
+</CodeGroup>
 
 ## Endpoint Categories
 
