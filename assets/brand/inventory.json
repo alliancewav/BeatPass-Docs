@@ -183,6 +183,23 @@
       "status": "active",
       "subject": "Beat Requests identity: sleeve trio with a white target on the front indigo sleeve",
       "version": 1
+    },
+    {
+      "file": "assets/brand/brand-billing.svg",
+      "grammar": [
+        "ink-card",
+        "card-glyph",
+        "mint-sleeve"
+      ],
+      "id": "brand-billing",
+      "kind": "section",
+      "placements": [
+        "help/billing/index"
+      ],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "status": "active",
+      "subject": "Billing identity: ink card with a white payment-card glyph beside a mint-blue sleeve",
+      "version": 1
     }
   ],
   "format": "SVG only, transparent background, no baked page background. One file serves dark and light themes. PNG exports are generated previews only and are never committed as source.",
