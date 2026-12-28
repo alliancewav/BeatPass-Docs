@@ -374,7 +374,14 @@
       ],
       "id": "brand-spot-target",
       "kind": "spot",
-      "placements": [],
+      "placements": [
+        "help/beat-requests/creating-requests",
+        "help/beat-requests/managing-requests",
+        "help/beat-requests/receiving-submissions",
+        "help/beat-requests/request-specifications",
+        "help/beat-requests/understanding-tokens",
+        "help/beat-requests/for-producers"
+      ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
       "subject": "Decoration spot, beat requests: sleeve trio with a white target on the front indigo sleeve",
