@@ -263,7 +263,15 @@
         "help/library/your-collections",
         "help/library/your-producers",
         "help/playing-music/lyrics",
-        "help/playing-music/waveform-comments"
+        "help/playing-music/waveform-comments",
+        "help/playlists/following-playlists",
+        "help/playlists/playlist-privacy",
+        "help/producer-dashboard/pro-page",
+        "help/producer-dashboard/tracks",
+        "help/profiles/producer-profiles/index",
+        "help/profiles/producer-profiles/profile-elements",
+        "help/profiles/producer-profiles/youtube-videos",
+        "help/profiles/user-vs-producer-comparison"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -304,7 +312,8 @@
         "help/earnings/contribution-system/maximizing-earnings",
         "help/earnings/stripe-connect/accessing-stripe-dashboard",
         "help/earnings/stripe-connect/index",
-        "help/earnings/tax-information"
+        "help/earnings/tax-information",
+        "help/producer-dashboard/finances"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -354,7 +363,9 @@
         "help/analytics/backstage-insights/album-insights",
         "help/analytics/backstage-insights/exporting-data",
         "help/analytics/reference/faq",
-        "help/analytics/reference/metrics-glossary"
+        "help/analytics/reference/metrics-glossary",
+        "help/producer-dashboard/activity",
+        "help/producer-program/growing-on-beatpass"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -397,7 +408,8 @@
         "help/account-settings/localization",
         "help/account-settings/social-login",
         "help/account-settings/developer-api",
-        "help/notifications/notification-settings/index"
+        "help/notifications/notification-settings/index",
+        "help/profiles/user-profiles/editing-profile"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -447,7 +459,10 @@
         "help/beat-requests/request-specifications",
         "help/beat-requests/understanding-tokens",
         "help/beat-requests/for-producers",
-        "help/library/beat-requests"
+        "help/library/beat-requests",
+        "help/producer-program/application-process",
+        "help/producer-program/application-types/index",
+        "help/producer-program/requirements"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -463,7 +478,9 @@
       ],
       "id": "brand-spot-star",
       "kind": "spot",
-      "placements": [],
+      "placements": [
+        "help/producer-program/benefits"
+      ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
       "subject": "Decoration spot, progress/achievements: iridescent medal disc with a navy star on warm ribbons",
@@ -485,7 +502,9 @@
         "help/account-settings/password/forgot-password",
         "help/getting-started/password-reset",
         "help/getting-started/beatpass-trust-stack",
-        "help/messaging/moderation"
+        "help/messaging/moderation",
+        "help/producer-program/application-types/claim-existing-artist",
+        "help/producer-program/application-types/get-verified"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
