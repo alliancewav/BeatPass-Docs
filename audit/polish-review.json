@@ -5746,12 +5746,12 @@
     {
       "path": "snippets/media/achievement-goal.mdx",
       "reviewed": true,
-      "reviewed_sha256": "96cdee6d020bc8e59792ff50bbfa61a47fc6016be137fecc89296bb6ec40344e",
+      "reviewed_sha256": "09246bccf4b1898dfaa42ec469187b35fb4f72398dcbfef0e684ad9a2bac5c34",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "reviewed_at": "2026-12-28T18:45:29.175Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-09-34-634Z-15786813714a"
     },
     {
       "path": "snippets/media/activity.mdx",
@@ -5766,12 +5766,12 @@
     {
       "path": "snippets/media/audio-recon.mdx",
       "reviewed": true,
-      "reviewed_sha256": "67285d9c4f0c2e8bde53f3cf7af6cbff8e1a2b76c3983aedf11e5f6426ef36ca",
+      "reviewed_sha256": "cea71c9f041377f216c574c22a9864223d4aa671ae999bbd2b26e42f67a0c7ee",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "reviewed_at": "2026-12-28T18:45:30.039Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-11-23-022Z-d40042749cb2"
     },
     {
       "path": "snippets/media/beat-catalog.mdx",
@@ -5833,36 +5833,42 @@
     {
       "path": "snippets/media/finances.mdx",
       "reviewed": true,
-      "reviewed_sha256": "244486719a7ef578186d586dd7750c314849f0827970ba296c991aad53a6f5f1",
+      "reviewed_sha256": "a447315fbf79b8dfa7379709e3c2d3413716e23febdfea0d0a2d436b96e67b1d",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-12-11T01:24:45.415Z",
+      "reviewed_at": "2026-12-28T18:45:31.806Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "beatpass-finances-docs-capture-v2-20261210-6a6503927779"
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-15-02-891Z-2b4b27d22b1f"
     },
     {
       "path": "snippets/media/insights-artist-overview.mdx",
       "reviewed": true,
-      "reviewed_sha256": "168d3061cff0977160d4dab6ace67a62d555f884b896afa3b71d545a0c6adc58",
+      "reviewed_sha256": "30d4d76a65b0730be1e27c43542bc89ce3540a04cd62f2107db6e06b485844c6",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-28T18:45:35.248Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-29-53-785Z-bb1ca3fbf1d5"
     },
     {
       "path": "snippets/media/insights-artist-pro-page.mdx",
       "reviewed": true,
-      "reviewed_sha256": "b77b04b57f68a349c05a7bbeea787ac35dc79e9b29b18a09fbfe0c6d65ceaeca",
+      "reviewed_sha256": "1a85aa034f06c114f2d971500316f6b21f76b79fa8b45aaad2bc6ce253980d1f",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "reviewed_at": "2026-12-28T18:45:36.088Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-31-37-704Z-5f929cb9921b"
     },
     {
       "path": "snippets/media/insights-audience.mdx",
       "reviewed": true,
-      "reviewed_sha256": "2fdc68bde4183496f24871d7e10d2e1f90de7028d8f44c4217b295ee1e0e40e6",
+      "reviewed_sha256": "de2d926b447a7bfc52158ff4297a648bb114d311abd2b6d6f6656c21af7b2195",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-28T18:45:36.928Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-33-07-520Z-2d7c392f9758"
     },
     {
       "path": "snippets/media/insights-track-overview.mdx",
@@ -5874,12 +5880,12 @@
     {
       "path": "snippets/media/leaderboards.mdx",
       "reviewed": true,
-      "reviewed_sha256": "67240f867c16c0d31292028959bbe1f6e67f88bca914e6364250eba90c7c4bc6",
+      "reviewed_sha256": "2c637a9d2babb1222d61c952c4bf9f627944bd5883e40157b9a3d0efdeb45cd2",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "reviewed_at": "2026-12-28T18:45:32.652Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-20-15-759Z-94f3c0ad4418"
     },
     {
       "path": "snippets/media/library.mdx",
@@ -5918,9 +5924,12 @@
     {
       "path": "snippets/media/notifications.mdx",
       "reviewed": true,
-      "reviewed_sha256": "d9a980567c68f6da7f7630793f24adcc266da70b84dbc6fffdf0a5f97695f95d",
+      "reviewed_sha256": "062344aef67a3ce85cb2db0b5b8ca9c1ac05cfc7f424acdb0f3baa00beadbe65",
       "generated": true,
-      "review_method": "catalog-generated; separate complete-variant visual acceptance required"
+      "review_method": "catalog-generated; separate complete-variant visual acceptance required",
+      "reviewed_at": "2026-12-28T18:45:33.539Z",
+      "generated_from": "audit/media-catalog.json",
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-21-37-240Z-aeb6ee110823"
     },
     {
       "path": "snippets/media/payout-setup.mdx",
@@ -5959,12 +5968,12 @@
     {
       "path": "snippets/media/pro-page.mdx",
       "reviewed": true,
-      "reviewed_sha256": "699499a130be447cdc4b234b429bf7c0f067fee7e7288aebbc0c26e95b9fa1e5",
+      "reviewed_sha256": "5af98e30dd87332b6239ea1e84ee57deb0b1dc76660cc6c8ca890dcb0d9779f2",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "reviewed_at": "2026-12-28T18:45:34.415Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-26-07-203Z-cd38ab3361c8"
     },
     {
       "path": "snippets/media/profile.mdx",
@@ -5976,12 +5985,12 @@
     {
       "path": "snippets/media/progress.mdx",
       "reviewed": true,
-      "reviewed_sha256": "b819302690dbdcec6546de0c203cab3dc4fed7ee387c417aa72942a2a4c61c09",
+      "reviewed_sha256": "f4dfed273f5d1069ad780125379d46667cb35d6bbaee672618e3ad39c51d56f2",
       "generated": true,
       "review_method": "catalog-generated; separate complete-variant visual acceptance required",
-      "reviewed_at": "2026-12-25T08:14:48.674Z",
+      "reviewed_at": "2026-12-28T18:45:30.919Z",
       "generated_from": "audit/media-catalog.json",
-      "refresh_run": "beatpass-docs-media-stage3d-93e2dea9adf4"
+      "refresh_run": "beatpass-docs-media-2026-12-28T18-12-53-008Z-c89e2fad6599"
     },
     {
       "path": "snippets/media/queue.mdx",
