@@ -167,6 +167,22 @@
       "status": "active",
       "subject": "Plans and Pricing identity: ink card with three white tier bars beside an aqua sleeve",
       "version": 1
+    },
+    {
+      "file": "assets/brand/brand-requests.svg",
+      "grammar": [
+        "sleeve-trio",
+        "icon-glyph"
+      ],
+      "id": "brand-requests",
+      "kind": "section",
+      "placements": [
+        "help/beat-requests/index"
+      ],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "status": "active",
+      "subject": "Beat Requests identity: sleeve trio with a white target on the front indigo sleeve",
+      "version": 1
     }
   ],
   "format": "SVG only, transparent background, no baked page background. One file serves dark and light themes. PNG exports are generated previews only and are never committed as source.",

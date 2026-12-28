@@ -8,6 +8,15 @@ Companion to BRAND-ASSETS.md §"The imagery system". One entry per reviewed page
 - Registered imagery only: 10 brand graphics, 3 photos, 36 screenshot figures (79 pages reference figures). Zero raw/external/video imagery on any page.
 - `assets/screenshots/` (33 PNGs incl. `release-review/`) is NOT page imagery: it is input to the screenshot review tooling (`audit/screenshots.json`, `scripts/review-contract.mjs`). Do not delete it as "orphaned", and never place those files on pages; page figures come only from the media catalog system.
 
+## Founder-directed evolution (Dec 28, 2026, 16:00 EST)
+
+The founder directed a richer visual presence: "every page and guide must feel alive and delightful, no walls of text and dead UI. Focus the use of imagery in the index pages and use graphics assets globally to complement the mintlify components beautifully." Applied as follows:
+
+- **Index/landing pages:** the §2.2 either/or ceiling is relaxed — a section landing may open with its brand graphic even when a screenshot figure appears later on the page, provided the figure is not in the opening screen and R1 spacing (a full section of text/structure between them) holds. Tabbed figures (R7) count as later-page visuals for this test, not as opening competition.
+- **Leaf task pages:** restraint unchanged — screenshots lead, graphics stay on landings (A12 stands), photos only under the §2.3 length/break test.
+- **Unchanged:** no graphics inside Frames/cards/columns/tabs/callouts (A6), no two visuals doing the same job (A2), no graphic plus photo on one page (R8), no decorative visual in a final section (R4), brand grammar and photo taste standard.
+- New section-identity graphics are authorised for permanent nav sections that lack one, where a composition clearly distinct from every existing asset exists (§6.1 otherwise unchanged).
+
 ## Reviewed pages — verdicts
 
 | Page | State | Rule | Date |
@@ -19,6 +28,7 @@ Companion to BRAND-ASSETS.md §"The imagery system". One entry per reviewed page
 | `help/index` | Three figures, one per Tab, each with its own text and card. The standing tabbed-figure pattern. | R7 | 2026-12-28 |
 | `help/uploading/index` | Photo-led landing (synth detail), no figure. Standing example of a photo opening. Do not add a figure to its opening. | R3 | 2026-12-28 |
 | `help/earnings/index` | Graphic at opening + finances figure after a full section. The standing graphic+figure exception. | §2.2 exception, R6 | 2026-12-28 |
+| `help/beat-requests/index` | New brand-requests graphic at the opening; the requests figure sits inside the second Tab, a full Tabs block and two sections later. Best Practices prose pair converted to two side-by-side cards. | Evolution 2026-12-28, R1, R7 | 2026-12-28 |
 | `help/getting-started/quick-start-guides/producer-guide` | Dashboard figure at opening, vinyl-needle photo at a late section break with two sections after it. Model task-guide case. | §2.3, R4 | 2026-12-28 |
 
 ## Class decisions (no edit, do not re-propose per page)
