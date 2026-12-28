@@ -8,6 +8,16 @@ Companion to BRAND-ASSETS.md §"The imagery system". One entry per reviewed page
 - Registered imagery only: 10 brand graphics, 3 photos, 36 screenshot figures (79 pages reference figures). Zero raw/external/video imagery on any page.
 - `assets/screenshots/` (33 PNGs incl. `release-review/`) is NOT page imagery: it is input to the screenshot review tooling (`audit/screenshots.json`, `scripts/review-contract.mjs`). Do not delete it as "orphaned", and never place those files on pages; page figures come only from the media catalog system.
 
+## Founder-directed evolution (Dec 28, 2026, 17:32 EST) — decoration pass
+
+The founder directed the site to feel "less technical and more vibrant" through branding visual elements, with decoration done "properly" — high quality, scalable, maintained. Applied as follows (rules written into BRAND-ASSETS.md §Decoration):
+
+- **Decoration is now a layer with a job (Warm)**, delivered by a fixed kit: 11 spot graphics + 1 waveform band, hand-authored in the grammar, registered in the inventory. Guide (leaf) pages may now carry the fitting kit spot — the former A12 leaf ban and the L5 "no visual" default are superseded for pages where a kit element honestly matches the subject.
+- **Still binding:** one job per visual; no two visuals doing the same job; figure-led openings still win (spot moves to a later break or is omitted); no decoration in a final section; nothing inside Frames/cards/columns/tabs/callouts; legal pages and API reference stay plain; QA gate and registration discipline unchanged.
+- **Colour coding** is now a written convention: section accent families via the kit, callout colours keep fixed semantics site-wide.
+- **Achievements exception (founder, same message):** the achievements guides may use the REAL app achievement artwork. 42 glass achievement WebPs (256px) copied from the app repo's `achievements-glass-v2` set into `assets/brand/achievements/`, registered with kind `achievement`. This exception covers achievement artwork only.
+- **Screenshots are out of scope** for this pass: the blocked captures wait for another time; nothing here attempts recapture.
+
 ## Founder-directed evolution (Dec 28, 2026, 16:00 EST)
 
 The founder directed a richer visual presence: "every page and guide must feel alive and delightful, no walls of text and dead UI. Focus the use of imagery in the index pages and use graphics assets globally to complement the mintlify components beautifully." Applied as follows:

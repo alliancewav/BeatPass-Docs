@@ -89,6 +89,51 @@ Placement is editorial, not decoration. Every graphic must earn its place:
 - [ ] Transparent background; file < 8 KB; no embedded raster, fonts, or scripts
 - [ ] Inventory entry added/updated; placements accurate
 - [ ] Alt text written at each placement
+## Decoration (founder direction, Dec 28, 2026, 17:32 EST)
+
+The founder's goal: "make the documentation site feel less technical and more vibrant by adding branding visual elements to it." Decoration is now a first-class layer with its own job — **Warm**: make a page feel like BeatPass before a word is read. This section supersedes the leaf-page graphic ban (former failure mode A12) and the "no visual" default for guide pages in the imagery system below, wherever a kit element honestly fits the page's subject. Everything else in the imagery system still binds: one job per visual, no two visuals doing the same job, no decoration in a page's final section, no graphics inside Frames, the QA gate, and the legal/reference zero-decoration rules (legal pages and API reference stay plain — precision is their warmth).
+
+### The decoration kit (the only decoration sources)
+
+Decoration comes only from this registered kit, so the site stays coherent and maintainable as it grows. Do not mint one-off decorations per page; if a subject is not covered, use the closest kit element or none.
+
+| Element | Subject family | Use on |
+|---|---|---|
+| `brand-spot-wave` | Music in general, getting started | General guides, Help home-adjacent pages |
+| `brand-spot-upload` | Uploading, publishing | Uploading guides |
+| `brand-spot-money` | Earnings, payouts, money | Earnings and money guides |
+| `brand-spot-license` | Licensing, certificates | Licensing and downloads guides |
+| `brand-spot-chart` | Analytics, insights | Analytics guides |
+| `brand-spot-social` | Community, messaging | Social features and messaging guides |
+| `brand-spot-settings` | Account, preferences | Account settings guides |
+| `brand-spot-card` | Plans, billing, payments | Plans & pricing and billing guides |
+| `brand-spot-target` | Beat requests, goals | Beat requests guides |
+| `brand-spot-star` | Progress, achievements, levels | Gamification guides |
+| `brand-spot-shield` | Trust, safety, verification | Trust, verification and safety guides |
+| `brand-band` | Site-wide rhythm | Index/listing openings and genuine section breaks on long guides; at most one per page |
+
+Section identity graphics (the `brand-<section>` set) still own section landings. Spots are the leaf-level companions in the same grammar — smaller (200×160), same gradients, same white marks, one soft shadow.
+
+### Placement rules for decoration
+
+- **Opening spot:** on a guide page with no opening screenshot figure, the fitting spot sits after the intro paragraph and before the first `##`, at `width="200"`, in the page flow (never in a Frame, card, column, tab or callout). One spot per page, maximum.
+- **Figure-led pages:** if the page opens with a screenshot figure, the spot moves to the first genuine section break after the second section, or is omitted. Decoration never competes with the opening screen.
+- **Band:** full content width, at an opening (index/listing pages) or a genuine section break. Never two bands on one page, never adjacent to a spot.
+- **Alt text is mandatory** and describes the decoration's subject (e.g. "Two fanned sleeves in BeatPass colours with an upload arrow").
+- Removing a spot must not remove information — decoration carries warmth, not instructions. Steps, warnings and screenshots still do their own jobs.
+
+### Colour coding (site-wide conventions)
+
+Colour is a wayfinding tool; keep it consistent so readers learn it once.
+
+- **Section accents** follow the kit: money = warm gold family, licensing = wax violet, analytics = ink blue, social = bubble pink/blue, settings = indigo/aqua, plans & billing = ink/aqua, requests = indigo/warm, progress = iridescent. A page's spot and its section graphic share the family.
+- **Callouts keep their semantic colours and never swap:** `Note` = neutral information, `Tip` = a good move or a saving (green), `Check` = done / success, `Warning` = amber, something is at risk (money, rights, access), `Caution` = red, irreversible or account-ending. One callout per idea; never stack two different-coloured callouts back to back.
+- **Cards and tabs** stay neutral; colour enters through their icons and the page's spot, not through tinted panels.
+
+### Achievement artwork (founder exception, Dec 28, 2026)
+
+For the achievements guides only, the founder authorised copying the **real achievement images from the web app** so readers meet the same artwork they see in the product. The 42 glass achievement images (256px WebP exports) live in `assets/brand/achievements/achievement-<slug>.webp`, registered in the inventory with kind `achievement` and provenance "real app asset, copied under founder exception Dec 28, 2026". Rules: use them only on gamification/achievements and directly related progress pages; present them at a consistent size (gallery 96px, inline strips 72px) with the achievement's name; never edit, recolour or composite them; if the app artwork changes, re-copy the export — do not redraw. This exception does not extend to any other app artwork: everything else on the docs site is still Muse-authored under the grammar, and the logo rule above is untouched.
+
 ## The imagery system (binding, Dec 28, 2026)
 
 How imagery is chosen, placed and audited across the whole site. This section is the standing ruleset the docs loop applies every cycle. It extends the grammar, photography and placement rules above; where it tightens them, this section governs.

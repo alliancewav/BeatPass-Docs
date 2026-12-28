@@ -235,6 +235,729 @@
       "status": "active",
       "subject": "Troubleshooting identity: ink card with white circular recovery arrows beside a warm sleeve",
       "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-wave.svg",
+      "grammar": [
+        "sleeve-trio",
+        "waveform-mark"
+      ],
+      "id": "brand-spot-wave",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, general/music: sleeve trio with a white waveform on the front indigo sleeve",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-upload.svg",
+      "grammar": [
+        "warm-sleeve",
+        "sky-sleeve",
+        "upload-glyph",
+        "coral-dot"
+      ],
+      "id": "brand-spot-upload",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, uploading/publishing: warm sleeve with a white upload arrow, mint-blue sleeve behind, coral dot",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-money.svg",
+      "grammar": [
+        "ink-card",
+        "waveform-mark",
+        "cover-disc"
+      ],
+      "id": "brand-spot-money",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, earnings/money: ink card with white waveform bars and a warm cover-gradient coin disc",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-license.svg",
+      "grammar": [
+        "wax-disc",
+        "cover-sleeve",
+        "seal-check"
+      ],
+      "id": "brand-spot-license",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, licensing: wax disc with groove rings and pale label beside a warm cover sleeve with a white seal-check badge",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-chart.svg",
+      "grammar": [
+        "ink-card",
+        "bar-chart",
+        "mint-sleeve"
+      ],
+      "id": "brand-spot-chart",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, analytics: ink card with four rising white bars beside a mint-blue sleeve",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-social.svg",
+      "grammar": [
+        "chat-bubbles",
+        "message-lines"
+      ],
+      "id": "brand-spot-social",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, social/messaging: pink chat bubble with white dots overlapping a blue bubble with white lines",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-settings.svg",
+      "grammar": [
+        "indigo-sleeve",
+        "aqua-sleeve",
+        "slider-glyph"
+      ],
+      "id": "brand-spot-settings",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, account/settings: indigo sleeve with three white slider rows beside an aqua sleeve",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-card.svg",
+      "grammar": [
+        "ink-card",
+        "card-glyph",
+        "aqua-sleeve"
+      ],
+      "id": "brand-spot-card",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, plans/billing: ink card with a white payment-card glyph beside an aqua sleeve",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-target.svg",
+      "grammar": [
+        "sleeve-trio",
+        "target-glyph"
+      ],
+      "id": "brand-spot-target",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, beat requests: sleeve trio with a white target on the front indigo sleeve",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-star.svg",
+      "grammar": [
+        "iridescent-disc",
+        "groove-rings",
+        "medal-ribbons"
+      ],
+      "id": "brand-spot-star",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, progress/achievements: iridescent medal disc with a navy star on warm ribbons",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-spot-shield.svg",
+      "grammar": [
+        "indigo-sleeve",
+        "sky-sleeve",
+        "shield-glyph"
+      ],
+      "id": "brand-spot-shield",
+      "kind": "spot",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration spot, trust/safety: indigo sleeve with a white shield and indigo check beside a mint-blue sleeve",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-band.svg",
+      "grammar": [
+        "waveform-band",
+        "coral-dot"
+      ],
+      "id": "brand-band",
+      "kind": "band",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
+      "status": "active",
+      "subject": "Decoration band: wide gradient waveform strip (warm to pink to violet to blue to mint) with a coral beat dot, for index/listing openings and section breaks",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-beat_hunter.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-beat_hunter",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Beat Hunter (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-bridge_builder.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-bridge_builder",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Bridge Builder (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-chart_topper.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-chart_topper",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Chart Topper (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-collaboration_enthusiast.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-collaboration_enthusiast",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Collaboration Enthusiast (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-custom_king.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-custom_king",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Custom King (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-early_adopter.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-early_adopter",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Early Adopter (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-elite_producer.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-elite_producer",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Elite Producer (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-genre_master.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-genre_master",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Genre Master (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-genre_specialist.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-genre_specialist",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Genre Specialist (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-genre_virtuoso.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-genre_virtuoso",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Genre Virtuoso (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-legacy.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-legacy",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Legacy (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-legendary_producer.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-legendary_producer",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Legendary Producer (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-linked.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-linked",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Linked (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-lover_boy.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-lover_boy",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Lover Boy (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-metadata_architect.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-metadata_architect",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Metadata Architect (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-metadata_maven.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-metadata_maven",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Metadata Maven (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-metadata_whiz.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-metadata_whiz",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Metadata Whiz (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-model.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-model",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Model (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-network_spider.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-network_spider",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Network Spider (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-og.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-og",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: OG (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-opening_act.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-opening_act",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Opening Act (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-oracle.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-oracle",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Oracle (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-photogenic.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-photogenic",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Photogenic (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-pro_page_storefront.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-pro_page_storefront",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Pro Page Storefront (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-production_master.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-production_master",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Production Master (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-prolific_creator.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-prolific_creator",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Prolific Creator (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-quick_draw.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-quick_draw",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Quick Draw (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-request_champion.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-request_champion",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Request Champion (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-request_responder.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-request_responder",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Request Responder (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-rising.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-rising",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Rising (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-rising_star.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-rising_star",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Rising Star (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-rising_talent.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-rising_talent",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Rising Talent (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-santas_helper.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-santas_helper",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Santa's Helper (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-seasoned.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-seasoned",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Seasoned (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-shadow_regent.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-shadow_regent",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Shadow Regent (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-studio_legend.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-studio_legend",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Studio Legend (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-team_player.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-team_player",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Team Player (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-top_biller.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-top_biller",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Top Biller (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-track_excellence.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-track_excellence",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Track Excellence (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-track_producer.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-track_producer",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Track Producer (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-veteran.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-veteran",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Veteran (real app glass achievement image)",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/achievements/achievement-viral_hit.webp",
+      "grammar": [
+        "glass-achievement"
+      ],
+      "id": "achievement-viral_hit",
+      "kind": "achievement",
+      "placements": [],
+      "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
+      "status": "active",
+      "subject": "Achievement artwork: Viral Hit (real app glass achievement image)",
+      "version": 1
     }
   ],
   "format": "SVG only, transparent background, no baked page background. One file serves dark and light themes. PNG exports are generated previews only and are never committed as source.",
