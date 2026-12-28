@@ -22,6 +22,10 @@ Derived from the app's studio-art design language, re-authored for docs. A new d
 5. **One soft ground shadow only** (deep indigo, radial fade). No glows, no dotted grids, no neon, no photographic stock, no realistic vinyl.
 6. **Transparent background, always.** The page provides the surface. One file must look right on docs dark `#0A0A0A` and light `#FCFEFF`. Never bake a background into the asset; never ship dark/light twins of an illustration (twins are for screenshots only).
 
+## Imagery autonomy (founder delegation, Dec 28, 2026)
+
+The founder's instruction: "apply this level of tastefulness from now on for imagery so I dont have to approve everything for you, learn based on my output, always." Imagery selection, cropping, placement and QA within this standard are Muse's call — no per-photo or per-graphic approval round. The taste encoded in this file (deep-cut sourcing, dark-first, editorial over literal, no clichés, no corporate, no overused stock) is his taste, learned from his rejections and approvals on Dec 28, 2026; apply it as he would. Changes to the standard itself, and any imagery that falls outside it, still go to him. When his feedback on a specific image teaches something new, update this file in the same cycle.
+
 ## Photography (the third visual layer)
 
 Docs pages use three visual layers, each with one job: **screenshots** show the product, **brand graphics** carry section identity, **photographs** give the human, real-world context. A page gets a photograph only where a real scene genuinely helps the reader picture the work (making beats, recording, listening) — never as filler.
