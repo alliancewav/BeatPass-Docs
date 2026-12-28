@@ -39,17 +39,26 @@ Derived from the app's studio-art design language, re-authored for docs. A new d
 
 ## Placement rules (MDX)
 
-- Use the standard embed so every placement looks identical:
+Placement is editorial, not decoration. Every graphic must earn its place:
+
+- **One hero, one home.** The hero graphic belongs on the docs home only, large and borderless, above or beside the page's main heading. No other page gets a hero treatment.
+- **Section graphics belong on section landing pages that have no screenshot figures of their own** (Getting Started, Earnings, Contact Support, Developer overview, Release Notes). If a page already shows the product through figures or screenshots, a brand graphic there is noise — do not add one.
+- **Never inside cards, columns, tabs or callouts.** A graphic squeezed into a layout cell always looks wrong. Graphics sit in the page flow, full content width or centred at their natural size.
+- **No `<Frame>` around brand graphics.** Frames are for screenshots and media that need a border or caption. Brand art is borderless by design.
+- **One brand graphic per page, at the top**, before the first paragraph or immediately after the intro line. Nothing mid-article unless the page is a pure index.
+- Standard embed:
 
 ```mdx
-<Frame>
-  <img src="/assets/brand/brand-guides.svg" alt="Three fanned sleeves in BeatPass gradient colours with an open book on the front sleeve" />
-</Frame>
+<img src="/assets/brand/brand-guides.svg" alt="Three fanned sleeves in BeatPass gradient colours with an open book on the front sleeve" />
 ```
 
-- One brand graphic per page section at most. Graphics support the text; they never replace steps, warnings, or screenshots of the real UI.
-- Screenshots show the product; brand graphics set the section's tone. Never use a brand graphic where a reader needs to see the actual screen.
-- Section graphics sit at the top of the section they belong to, before the first paragraph or card group.
+- Graphics support the text; they never replace steps, warnings, or screenshots of the real UI. Never use a brand graphic where a reader needs to see the actual screen.
+
+## QA before commit (mandatory)
+
+- Render the asset at its intended display size on `#0A0A0A` and `#FCFEFF` and look at it. Check: nothing clipped, shadow subtle, marks legible, no stray elements.
+- After the commit deploys, open the live page and look at the graphic in context (spacing, size against the heading, neighbours). A placement that looks awkward live gets fixed or removed in the next commit — it does not stay because it was already shipped.
+- Record the check in the cycle report: page, graphic, both themes seen.
 
 ## Review checklist (before committing a new or changed asset)
 

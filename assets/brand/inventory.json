@@ -27,7 +27,7 @@
       "id": "brand-guides",
       "kind": "section",
       "placements": [
-        "help/index"
+        "help/getting-started/index"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
       "status": "active",
@@ -78,7 +78,7 @@
       "id": "brand-support",
       "kind": "section",
       "placements": [
-        "index"
+        "help/contact-support/index"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
       "status": "active",
