@@ -250,7 +250,14 @@
         "help/discovering-music/genres-and-tags",
         "help/discovering-music/producer-pages",
         "help/discovering-music/radio",
-        "help/discovering-music/search"
+        "help/discovering-music/search",
+        "help/getting-started/creating-account",
+        "help/getting-started/landing-page",
+        "help/getting-started/logging-in",
+        "help/getting-started/quick-start-guides/index",
+        "help/getting-started/understanding-roles",
+        "help/getting-started/why-beatpass",
+        "help/faq"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -314,7 +321,13 @@
         "help/downloads-and-licensing/faq",
         "help/downloads-and-licensing/releasing-music",
         "help/downloads-and-licensing/content-id-claims",
-        "help/downloads-and-licensing/exclusive-licenses/purchasing-exclusive"
+        "help/downloads-and-licensing/exclusive-licenses/purchasing-exclusive",
+        "help/licensing-for-producers/exclusive-licenses/license-configuration",
+        "help/licensing-for-producers/exclusive-licenses/license-presets",
+        "help/licensing-for-producers/exclusive-licenses/setting-prices",
+        "help/licensing-for-producers/non-exclusive-licenses",
+        "help/licensing-for-producers/when-beat-sells",
+        "help/licensing-for-producers/exclusive-licenses/index"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -352,7 +365,8 @@
       "placements": [
         "help/contact-support/feedback",
         "help/contact-support/getting-help",
-        "help/contact-support/reporting-issues"
+        "help/contact-support/reporting-issues",
+        "help/messaging/group-conversations"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -455,7 +469,10 @@
         "help/account-settings/two-factor-authentication",
         "help/account-settings/password/index",
         "help/account-settings/password/changing-password",
-        "help/account-settings/password/forgot-password"
+        "help/account-settings/password/forgot-password",
+        "help/getting-started/password-reset",
+        "help/getting-started/beatpass-trust-stack",
+        "help/messaging/moderation"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -470,7 +487,9 @@
       ],
       "id": "brand-band",
       "kind": "band",
-      "placements": [],
+      "placements": [
+        "help/glossary"
+      ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
       "subject": "Decoration band: wide gradient waveform strip (warm to pink to violet to blue to mint) with a coral beat dot, for index/listing openings and section breaks",
