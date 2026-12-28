@@ -528,7 +528,8 @@
       "id": "achievement-genre_master",
       "kind": "achievement",
       "placements": [
-        "help/gamification/achievements/catalog"
+        "help/gamification/achievements/catalog",
+        "help/gamification/progress-page"
       ],
       "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
       "status": "active",
@@ -799,7 +800,8 @@
       "id": "achievement-prolific_creator",
       "kind": "achievement",
       "placements": [
-        "help/gamification/achievements/catalog"
+        "help/gamification/achievements/catalog",
+        "help/gamification/progress-page"
       ],
       "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
       "status": "active",
@@ -829,7 +831,8 @@
       "id": "achievement-request_champion",
       "kind": "achievement",
       "placements": [
-        "help/gamification/achievements/catalog"
+        "help/gamification/achievements/catalog",
+        "help/gamification/progress-page"
       ],
       "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
       "status": "active",
@@ -874,7 +877,8 @@
       "id": "achievement-rising_star",
       "kind": "achievement",
       "placements": [
-        "help/gamification/achievements/catalog"
+        "help/gamification/achievements/catalog",
+        "help/gamification/progress-page"
       ],
       "provenance": "Real app asset, copied under founder exception Dec 28, 2026. Source: app repo resources/client/producer-dashboard/assets/achievements-glass-v2 (256px WebP export).",
       "status": "active",
