@@ -1,46 +1,65 @@
 import assert from 'node:assert/strict';
-import {readFileSync} from 'node:fs';
+import {existsSync, readFileSync} from 'node:fs';
 import {test} from 'node:test';
-import {updateNavigation} from './rebuild-navigation.mjs';
+import {
+  EXPECTED_HELP_GROUPS,
+  EXPECTED_TABS,
+  MIN_HELP_PAGES,
+  validateNavigation,
+  walkPages,
+} from './rebuild-navigation.mjs';
 
-const fixture = {
-  navigation: {tabs: [
-    {tab: 'Help Center', groups: [{group: 'Start Here', pages: [
-      'help/getting-started/quick-start-guides/index', 'help/new-maintainer-guide',
-      'help/earnings/stripe-connect/index', 'help/earnings/stripe-connect/setup-guide',
-    ]}]},
-    {tab: "What's New", groups: [{group: 'Current Releases', pages: ['release-notes/v4.0/4.2.1']}]},
-    {tab: 'API & Developers', groups: [{group: 'API Reference', pages: ['developers/api-reference/commerce']}]},
-  ]},
-  redirects: [{source: '/old-guide', destination: '/new-guide', permanent: true}],
-};
+const config = JSON.parse(readFileSync(new URL('../docs.json', import.meta.url), 'utf8'));
+const repoRoot = new URL('../', import.meta.url);
 
-test('preserves releases, developer navigation, redirects, and added Help pages', () => {
-  const result = updateNavigation(fixture);
-  assert.deepEqual(result.navigation.tabs.slice(1), fixture.navigation.tabs.slice(1));
-  assert.deepEqual(result.redirects, fixture.redirects);
-  assert(result.navigation.tabs[0].groups[0].pages.includes('help/new-maintainer-guide'));
-  assert(result.navigation.tabs[0].groups[0].pages.includes('help/getting-started/quick-start-guides/subscriber-guide'));
-  assert.equal(fixture.navigation.tabs[0].groups[0].pages[0], 'help/getting-started/quick-start-guides/index');
+function allNavPages(cfg) {
+  const pages = [];
+  for (const tab of cfg.navigation.tabs) {
+    for (const group of tab.groups) pages.push(...walkPages(group.pages, []));
+  }
+  return pages;
+}
+
+test('navigation keeps the three product tabs in order', () => {
+  assert.deepEqual(config.navigation.tabs.map((tab) => tab.tab), EXPECTED_TABS);
 });
 
-test('is idempotent and deduplicates a replaced subscriber entry', () => {
-  const input = structuredClone(fixture);
-  input.navigation.tabs[0].groups[0].pages.push('help/getting-started/quick-start-guides/subscriber-guide');
-  const result = updateNavigation(input);
-  assert.equal(result.navigation.tabs[0].groups[0].pages.filter((page) => page.endsWith('subscriber-guide')).length, 1);
-  assert.deepEqual(updateNavigation(result), result);
+test('the live navigation satisfies the structural contract', () => {
+  assert.deepEqual(validateNavigation(config), []);
 });
 
-test('refuses unexpected navigation shapes', () => {
-  assert.throws(() => updateNavigation({}), /Missing Help Center/);
-  assert.throws(() => updateNavigation({navigation: {tabs: [{tab: 'Help Center', groups: [{pages: [{}]}]}]}}), /Expected flat/);
+test('Help Center keeps its eight task-named groups', () => {
+  const help = config.navigation.tabs.find((tab) => tab.tab === 'Help Center');
+  assert.deepEqual(help.groups.map((group) => group.group), EXPECTED_HELP_GROUPS);
 });
 
-test('actual navigation retains the flat eight-group contract', () => {
-  const config = JSON.parse(readFileSync(new URL('../docs.json', import.meta.url), 'utf8'));
-  const groups = config.navigation.tabs.find((tab) => tab.tab === 'Help Center').groups;
-  assert.equal(groups.length, 8);
-  assert(groups.flatMap((group) => group.pages).length <= 160);
-  assert.deepEqual(updateNavigation(config), config);
+test('Help Center carries the expanded catalogue (floor, not a cap)', () => {
+  const help = config.navigation.tabs.find((tab) => tab.tab === 'Help Center');
+  const total = help.groups.reduce((sum, group) => sum + walkPages(group.pages, []).length, 0);
+  assert(total >= MIN_HELP_PAGES, `Help Center has ${total} pages, below the ${MIN_HELP_PAGES}-page floor`);
+});
+
+test('no page is listed twice anywhere in navigation', () => {
+  const pages = allNavPages(config);
+  assert.equal(new Set(pages).size, pages.length);
+});
+
+test('every navigation page exists as a document file', () => {
+  for (const page of allNavPages(config)) {
+    assert(existsSync(new URL(`${page}.mdx`, repoRoot)), `missing file for navigation page ${page}`);
+  }
+});
+
+test('validator rejects broken navigation shapes', () => {
+  assert(validateNavigation({}).length > 0);
+  assert(validateNavigation({navigation: {tabs: []}}).length > 0);
+  const duplicated = structuredClone(config);
+  duplicated.navigation.tabs[0].groups[0].pages.push(duplicated.navigation.tabs[0].groups[0].pages[0]);
+  assert(validateNavigation(duplicated).some((problem) => problem.includes('listed twice')));
+  const unnamed = structuredClone(config);
+  delete unnamed.navigation.tabs[0].groups[0].group;
+  assert(validateNavigation(unnamed).length > 0);
+  const shrunk = structuredClone(config);
+  shrunk.navigation.tabs[0].groups = shrunk.navigation.tabs[0].groups.slice(0, 2);
+  assert(validateNavigation(shrunk).length > 0);
 });
