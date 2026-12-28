@@ -970,5 +970,6 @@
       "display": "interactive",
       "proxy": false
     }
-  }
+  },
+  "version": 2
 }
