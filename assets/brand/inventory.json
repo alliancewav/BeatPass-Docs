@@ -424,7 +424,8 @@
         "help/account-settings/social-login",
         "help/account-settings/developer-api",
         "help/notifications/notification-settings/index",
-        "help/profiles/user-profiles/editing-profile"
+        "help/profiles/user-profiles/editing-profile",
+        "developers/webhooks"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -522,7 +523,8 @@
         "help/messaging/moderation",
         "help/producer-program/application-types/claim-existing-artist",
         "help/producer-program/application-types/get-verified",
-        "help/troubleshooting/account-access"
+        "help/troubleshooting/account-access",
+        "developers/auth"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -538,7 +540,8 @@
       "id": "brand-band",
       "kind": "band",
       "placements": [
-        "help/glossary"
+        "help/glossary",
+        "developers/quickstart"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
