@@ -13,14 +13,8 @@ package.json
 package-lock.json
 .vale.ini
 .nvmrc
-# Unused starter snippet; retained locally to preserve existing work.
-assets/snippets/
-
 # The guides use reviewed figures in assets/media/screenshots/.
-# Keep older captures and unused starter illustrations out of the site.
 assets/screenshots/
-assets/images/
-assets/credit-card.png
 
 .docs-runtime/
 
