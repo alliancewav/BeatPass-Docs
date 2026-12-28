@@ -143,9 +143,11 @@ For track listing, `per_page` defaults to 15 and is capped at 500. `from` and `t
 
 Synthetic, nonfunctional documentation fixtures only. Names, identifiers, URLs and counts are invented, not copied from accounts or a live response. Numeric IDs can coincide with real records; never send these fixtures to a live API.
 
-Length-aware example for a first page requested with `per_page=1`:
+All three forms, shown with `per_page=1` (the length-aware form on a first page; the simple form with one item displayed and another page available):
 
-```json
+<CodeGroup>
+
+```json Length-aware
 {
   "status": "success",
   "pagination": {
@@ -176,9 +178,7 @@ Length-aware example for a first page requested with `per_page=1`:
 }
 ```
 
-Simple example with one displayed item and another page available:
-
-```json
+```json Simple
 {
   "status": "success",
   "pagination": {
@@ -209,9 +209,7 @@ Simple example with one displayed item and another page available:
 }
 ```
 
-Empty length-aware example:
-
-```json
+```json Empty length-aware
 {
   "status": "success",
   "pagination": {
@@ -227,6 +225,8 @@ Empty length-aware example:
   }
 }
 ```
+
+</CodeGroup>
 
 An empty simple page uses `data: []`, null `from`/`to`, and null `next_page_url`; it still omits `total` and `last_page`. Neither track paginator form has a `links` object.
 
