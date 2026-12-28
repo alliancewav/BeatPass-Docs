@@ -5,7 +5,7 @@ Companion to BRAND-ASSETS.md §"The imagery system". One entry per reviewed page
 ## State of the site (Dec 28, 2026)
 
 - 308 content pages; 85 carry a visual, 223 carry none (by design for most: reference, legal, listings).
-- Registered imagery only: 6 brand graphics, 3 photos, 36 screenshot figures (79 pages reference figures). Zero raw/external/video imagery on any page.
+- Registered imagery only: 10 brand graphics, 3 photos, 36 screenshot figures (79 pages reference figures). Zero raw/external/video imagery on any page.
 - `assets/screenshots/` (33 PNGs incl. `release-review/`) is NOT page imagery: it is input to the screenshot review tooling (`audit/screenshots.json`, `scripts/review-contract.mjs`). Do not delete it as "orphaned", and never place those files on pages; page figures come only from the media catalog system.
 
 ## Reviewed pages — verdicts
@@ -35,9 +35,9 @@ Companion to BRAND-ASSETS.md §"The imagery system". One entry per reviewed page
 
 | Page | Action | Status |
 |---|---|---|
-| `help/licensing-for-producers/index` | New brand SVG (licensing: wax disc + cover sleeve, contract/check glyph) at top | queued |
-| `help/analytics/index` | New brand SVG (insights: ink card + waveform) at top | queued |
-| `help/producer-program/index` | New brand SVG (program: sleeve trio + star/check glyph) at top | queued |
-| `help/plans-and-pricing/index` | New brand SVG (plans: ink card + aqua sleeve) at top | queued |
+| `help/licensing-for-producers/index` | brand-licensing placed at top | done 2026-12-28 |
+| `help/analytics/index` | brand-analytics placed at top | done 2026-12-28 |
+| `help/producer-program/index` | brand-program placed at top | done 2026-12-28 |
+| `help/plans-and-pricing/index` | brand-plans placed at top | done 2026-12-28 |
 | `help/troubleshooting/index` | Identity graphic only if a composition clearly distinct from brand-support exists; otherwise stays bare by decision | open question |
 | `help/beat-requests/receiving-submissions` | One rest-point photo at the largest section break, only if a candidate passes the full taste screen; otherwise none, recorded | queued |

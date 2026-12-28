@@ -100,6 +100,73 @@
       "status": "active",
       "subject": "Changelog: waveform bars with coral beat dot",
       "version": 1
+    },
+    {
+      "file": "assets/brand/brand-licensing.svg",
+      "grammar": [
+        "wax-disc",
+        "cover-sleeve",
+        "seal-check"
+      ],
+      "id": "brand-licensing",
+      "kind": "section",
+      "placements": [
+        "help/licensing-for-producers/index"
+      ],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "status": "active",
+      "subject": "Licensing for Producers identity: wax disc with groove rings beside a warm cover sleeve carrying a white seal-check",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-analytics.svg",
+      "grammar": [
+        "ink-card",
+        "waveform-mark",
+        "mint-sleeve"
+      ],
+      "id": "brand-analytics",
+      "kind": "section",
+      "placements": [
+        "help/analytics/index"
+      ],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "status": "active",
+      "subject": "Analytics identity: ink card with rising white bars beside a mint sleeve",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-program.svg",
+      "grammar": [
+        "sleeve-trio",
+        "icon-glyph"
+      ],
+      "id": "brand-program",
+      "kind": "section",
+      "placements": [
+        "help/producer-program/index"
+      ],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "status": "active",
+      "subject": "Producer Program identity: sleeve trio with a white star on the front indigo sleeve",
+      "version": 1
+    },
+    {
+      "file": "assets/brand/brand-plans.svg",
+      "grammar": [
+        "ink-card",
+        "tier-bars",
+        "aqua-sleeve"
+      ],
+      "id": "brand-plans",
+      "kind": "section",
+      "placements": [
+        "help/plans-and-pricing/index"
+      ],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "status": "active",
+      "subject": "Plans and Pricing identity: ink card with three white tier bars beside an aqua sleeve",
+      "version": 1
     }
   ],
   "format": "SVG only, transparent background, no baked page background. One file serves dark and light themes. PNG exports are generated previews only and are never committed as source.",
