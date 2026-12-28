@@ -16,7 +16,7 @@ These routes describe price quotes, accepted exclusive terms, purchases, and lic
 <Info>
   **Base URL:** `https://open.beatpass.ca/api/v1`
 
-  **Authentication:** Most routes require an approved token and endpoint permission. Public UUID verification and checkout coupon validation are exceptions. Write and payment tests require a separately authorized isolated environment; the public host is production.
+  **Authentication:** Most routes require an approved developer token. Public UUID verification and checkout coupon validation are exceptions. Write and payment tests require a separately authorized isolated environment; the public host is production.
 </Info>
 
 ---
@@ -70,8 +70,6 @@ POST /api/v1/tracks/{track}/purchase/initiate
   The current 64-character hash returned by Calculate Price. Send the hash for the terms and quote the buyer accepted.
 </ParamField>
 
-The buyer and every recorded producer must have confirmed legal identities. Complete the identity steps shown in BeatPass; saving a public display name is not sufficient. The producer must sign the current exclusive offer before checkout is available. Names, rights, the accepted quote, and consent evidence are preserved with the purchase.
-
 If the rights, price, fee, total, or currency change, initiation returns `409` before creating a payment intent. Fetch a fresh quote, display it, and obtain acceptance again. Missing or invalid acceptance fields return `422`.
 
 **Response:**
@@ -88,10 +86,8 @@ The response returns `status: success`, `client_secret`, `purchase_id`, and `pri
 |-------|------|-------|
 | Track purchases not enabled | 403 | Purchases are unavailable |
 | Cannot purchase own track | 422 | Buyer owns the track |
-| Producer catalog restriction | 422 | Producer accounts cannot start new exclusive catalog purchases |
 | Already purchased | 422 | User already owns license |
 | Artist not set up for payments | 422 | Artist is not payout-ready |
-| Legal name or signed offer missing | 422 | Required party identity or current producer authorization is incomplete |
 | Acceptance missing or invalid | 422 | The request does not include explicit acceptance and a valid quote hash |
 | Accepted quote changed | 409 | Display a fresh quote and obtain acceptance again |
 
@@ -107,7 +103,7 @@ GET /api/v1/tracks/{track}/purchase/status
 
 **Response:**
 
-The response returns `status: success`, `has_purchased`, `can_purchase`, `can_start_checkout`, `requires_legal_name`, `reason`, `reason_code`, and `purchase_status` at the top level, without a `data` wrapper. `reason` is a human-readable eligibility message or `null`, not a fixed `already_purchased` code. `reason_code` is supplied for some restrictions and otherwise is `null`; `purchase_status` is the latest purchase status or `null`. `can_start_checkout` checks eligibility before the buyer-name gate; `requires_legal_name` indicates that gate. Treat eligibility as current state, not a reservation of the beat. Producer accounts cannot start new catalog purchases; existing purchase and valid-license records remain separate from new-purchase eligibility.
+The response returns `status: success`, `has_purchased`, `can_purchase`, `can_start_checkout`, `requires_legal_name`, `reason`, `reason_code`, and `purchase_status` at the top level, without a `data` wrapper. `reason` is a human-readable eligibility message or `null`, not a fixed `already_purchased` code. `reason_code` is supplied for some restrictions and otherwise is `null`; `purchase_status` is the latest purchase status or `null`. `can_start_checkout` reports whether checkout can start, and `requires_legal_name` reports whether a legal name is still needed first. Treat eligibility as current state, not a reservation of the beat.
 
 ---
 
@@ -216,18 +212,9 @@ POST /api/v1/verify-license/{uuid}
 <ParamField path="uuid" type="string" required>
   License certificate UUID.
 </ParamField>
-<ParamField body="g-recaptcha-response" type="string">
-  Supply a CAPTCHA response when the verification flow requires one. Keep it out of logs and shared examples.
-</ParamField>
-
-### Identity and Certificate Recovery
-
-If a certificate requires legal-name confirmation, direct the account holder to **My licenses** in BeatPass. Use the in-product confirmation flow; changing a public profile name does not complete certificate identity. Keep the original certificate and any separately issued replacement with their own records.
-
-
 ### User Licenses
 
-List license records for the authenticated user, including the history and identity state returned by the endpoint. An original grant, a replacement certificate, and current certificate usability are separate concepts; do not infer revocation from an identity or rendering issue.
+List license records for the authenticated user, including the history returned by the endpoint. An original grant, a replacement certificate, and current certificate usability are separate concepts.
 
 ```http
 GET /api/v1/user/licenses
