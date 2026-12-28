@@ -4022,21 +4022,21 @@
           "state": "populated",
           "requested_route": "/producer-dashboard/activity",
           "route": "/producer-dashboard/activity?visual-smoke=1",
-          "captured_at": "2026-12-25T07:57:36.562Z",
+          "captured_at": "2026-12-28T17:16:59.956Z",
           "source": {
             "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "49df068de886b834f123b3923aad399d3851936e9f63a8bf65fdb1e0c0bd62be",
+            "frontend_sha256": "3771c2b0799531e901e5c7c57ff571d67c7137d686b53060565008e6dcd261e5",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "da4f41a7ad0a564aeae4f2efda854bd05d876828e586e119a73b18fa47b9720a",
-            "harness_sha256": "38fe025b064ba6d867bd94650880b14407ae10a690e20a52befe6fa0d8533077",
+            "fixture_sha256": "7958c19ea9a0d9149b869bd547d70a7b8228973e0c3261f476a30740a92b7235",
+            "harness_sha256": "72c69314962956711c85e9d064e98f98ea958d7e2304049e9f240b5dcc5dc706",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "bfbeaea44e658e04a912b42adde540c63b2d66f8d29e78893341c10b5865c298"
+              "sha256": "b47875046213a567ae76258b0b939c81930b349d53401ec9eeb2dd754147719f"
             },
             "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
-            "frontend_frozen_at": "2026-12-25T07:56:40.011Z",
+            "frontend_frozen_at": "2026-12-28T17:16:09.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -4138,9 +4138,9 @@
             "capture_beyond_viewport": false
           },
           "image": {
-            "width": 780,
-            "height": 473,
-            "sha256": "19fd0ceb51bcb3dd4c1bc7665d84370e4df2f87a18efa79f77ed708cffd0afbb"
+            "width": 1560,
+            "height": 946,
+            "sha256": "b9e0231662a19ade21cfc3892647dd41b30015ffde67a99684f3843285608a8b"
           },
           "crop": {
             "reviewed": true,
@@ -4214,7 +4214,7 @@
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": null,
-                  "source_id": "18b498797b04674d2c2e495545da604284250b2b453227ab188133b627a4ae0d"
+                  "source_id": "5f739d016a18eb4c047dfc8ae9b41a3ffcf65bbced1ee1e4b091ca6576a7f263"
                 },
                 {
                   "loaded": true,
@@ -4293,8 +4293,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-12-25T08:14:47.588Z",
-            "visual_review": "Muse visually inspected all 56 staged PNGs (14 figures x desktop-light, desktop-dark, mobile-light, mobile-dark) at full size: each shows the intended scenario and state, the correct theme for its variant, mobile layouts fit the 390px viewport with no clipped controls, and all content is fixture demo data only (Pine Avenue, Nova Vale, Mira North, Mira Sol, Low Tide; masked a***@example.test; fixture certificate ID) - no real users, emails, or revenue figures appear in any variant. Editorial ledger re-reviewed for the 14 files changed since the last ledger pass (Stage 2 Tier 1/2 claim reviews, Muse-authored F1/F2 redactions, full re-reads of 3.1.3, v3.0 index and 4.2.1, changelog delta review plus sensitive-term scan); review-coverage passes on all 364 MDX files."
+            "reviewed_at": "2026-12-28T17:35:33.301Z",
+            "visual_review": "Reviewed all four variants: Recent downloads panel complete at every edge, disc artwork painted for all three demo tracks, correct light/dark themes, demo data only, desktop now 1560x946 (DSF 2), mobile 1170x2532"
           },
           "placement": "Beside Recent downloads and the available license action, not the full analytics report.",
           "caption": "Example with demo data. Recent downloads with example license actions.",
@@ -4309,21 +4309,21 @@
           "state": "recent-downloads",
           "requested_route": "/producer-dashboard/activity",
           "route": "/producer-dashboard/activity?visual-smoke=1",
-          "captured_at": "2026-12-25T08:00:59.044Z",
+          "captured_at": "2026-12-28T17:17:16.475Z",
           "source": {
             "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "49df068de886b834f123b3923aad399d3851936e9f63a8bf65fdb1e0c0bd62be",
+            "frontend_sha256": "3771c2b0799531e901e5c7c57ff571d67c7137d686b53060565008e6dcd261e5",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "da4f41a7ad0a564aeae4f2efda854bd05d876828e586e119a73b18fa47b9720a",
-            "harness_sha256": "38fe025b064ba6d867bd94650880b14407ae10a690e20a52befe6fa0d8533077",
+            "fixture_sha256": "7958c19ea9a0d9149b869bd547d70a7b8228973e0c3261f476a30740a92b7235",
+            "harness_sha256": "72c69314962956711c85e9d064e98f98ea958d7e2304049e9f240b5dcc5dc706",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "bfbeaea44e658e04a912b42adde540c63b2d66f8d29e78893341c10b5865c298"
+              "sha256": "b47875046213a567ae76258b0b939c81930b349d53401ec9eeb2dd754147719f"
             },
             "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
-            "frontend_frozen_at": "2026-12-25T07:56:40.011Z",
+            "frontend_frozen_at": "2026-12-28T17:16:09.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -4575,8 +4575,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-12-25T08:14:47.588Z",
-            "visual_review": "Muse visually inspected all 56 staged PNGs (14 figures x desktop-light, desktop-dark, mobile-light, mobile-dark) at full size: each shows the intended scenario and state, the correct theme for its variant, mobile layouts fit the 390px viewport with no clipped controls, and all content is fixture demo data only (Pine Avenue, Nova Vale, Mira North, Mira Sol, Low Tide; masked a***@example.test; fixture certificate ID) - no real users, emails, or revenue figures appear in any variant. Editorial ledger re-reviewed for the 14 files changed since the last ledger pass (Stage 2 Tier 1/2 claim reviews, Muse-authored F1/F2 redactions, full re-reads of 3.1.3, v3.0 index and 4.2.1, changelog delta review plus sensitive-term scan); review-coverage passes on all 364 MDX files."
+            "reviewed_at": "2026-12-28T17:35:33.301Z",
+            "visual_review": "Reviewed all four variants: Recent downloads panel complete at every edge, disc artwork painted for all three demo tracks, correct light/dark themes, demo data only, desktop now 1560x946 (DSF 2), mobile 1170x2532"
           },
           "placement": "Beside Recent downloads and the available license action, not the full analytics report.",
           "caption": "Example with demo data. Recent downloads with example license actions.",
@@ -4591,21 +4591,21 @@
           "state": "populated",
           "requested_route": "/producer-dashboard/activity",
           "route": "/producer-dashboard/activity?visual-smoke=1",
-          "captured_at": "2026-12-25T08:04:23.923Z",
+          "captured_at": "2026-12-28T17:17:31.060Z",
           "source": {
             "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "49df068de886b834f123b3923aad399d3851936e9f63a8bf65fdb1e0c0bd62be",
+            "frontend_sha256": "3771c2b0799531e901e5c7c57ff571d67c7137d686b53060565008e6dcd261e5",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "da4f41a7ad0a564aeae4f2efda854bd05d876828e586e119a73b18fa47b9720a",
-            "harness_sha256": "38fe025b064ba6d867bd94650880b14407ae10a690e20a52befe6fa0d8533077",
+            "fixture_sha256": "7958c19ea9a0d9149b869bd547d70a7b8228973e0c3261f476a30740a92b7235",
+            "harness_sha256": "72c69314962956711c85e9d064e98f98ea958d7e2304049e9f240b5dcc5dc706",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "bfbeaea44e658e04a912b42adde540c63b2d66f8d29e78893341c10b5865c298"
+              "sha256": "b47875046213a567ae76258b0b939c81930b349d53401ec9eeb2dd754147719f"
             },
             "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
-            "frontend_frozen_at": "2026-12-25T07:56:40.011Z",
+            "frontend_frozen_at": "2026-12-28T17:16:09.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -4707,9 +4707,9 @@
             "capture_beyond_viewport": false
           },
           "image": {
-            "width": 780,
-            "height": 473,
-            "sha256": "9ac2e16bdb4f9ef4228947d651a602a99a17ad15a69928fa2459667c1760d238"
+            "width": 1560,
+            "height": 946,
+            "sha256": "b7fce61c44a39e77e0e0f1d88ea37e3a97578ea7ecfde84ebd57a9599d36a5a9"
           },
           "crop": {
             "reviewed": true,
@@ -4783,7 +4783,7 @@
                   "filter": "none",
                   "opacity": "0",
                   "svg_text": null,
-                  "source_id": "1ff21c4f267dc20195d34d5c84b7c6ebd8cd2a2a8fd987791a7e6cb805a6c860"
+                  "source_id": "bc014120186dd1378188a415bc747e91480c025619666fae20773bb9cf72e12a"
                 },
                 {
                   "loaded": true,
@@ -4862,8 +4862,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-12-25T08:14:47.588Z",
-            "visual_review": "Muse visually inspected all 56 staged PNGs (14 figures x desktop-light, desktop-dark, mobile-light, mobile-dark) at full size: each shows the intended scenario and state, the correct theme for its variant, mobile layouts fit the 390px viewport with no clipped controls, and all content is fixture demo data only (Pine Avenue, Nova Vale, Mira North, Mira Sol, Low Tide; masked a***@example.test; fixture certificate ID) - no real users, emails, or revenue figures appear in any variant. Editorial ledger re-reviewed for the 14 files changed since the last ledger pass (Stage 2 Tier 1/2 claim reviews, Muse-authored F1/F2 redactions, full re-reads of 3.1.3, v3.0 index and 4.2.1, changelog delta review plus sensitive-term scan); review-coverage passes on all 364 MDX files."
+            "reviewed_at": "2026-12-28T17:35:33.301Z",
+            "visual_review": "Reviewed all four variants: Recent downloads panel complete at every edge, disc artwork painted for all three demo tracks, correct light/dark themes, demo data only, desktop now 1560x946 (DSF 2), mobile 1170x2532"
           },
           "placement": "Beside Recent downloads and the available license action, not the full analytics report.",
           "caption": "Example with demo data. Recent downloads with example license actions.",
@@ -4878,21 +4878,21 @@
           "state": "recent-downloads",
           "requested_route": "/producer-dashboard/activity",
           "route": "/producer-dashboard/activity?visual-smoke=1",
-          "captured_at": "2026-12-25T08:07:43.711Z",
+          "captured_at": "2026-12-28T17:17:46.719Z",
           "source": {
             "head": "2c358f18467d8d7d7b6db3c59be04739696b264a",
             "runtime_node_version": "v22.23.2",
             "role_contract_sha256": "e5ebccc979efc7aa6f8a5349e3101a8dd330470837b2c6f13918819ccfe63f5e",
-            "frontend_sha256": "49df068de886b834f123b3923aad399d3851936e9f63a8bf65fdb1e0c0bd62be",
+            "frontend_sha256": "3771c2b0799531e901e5c7c57ff571d67c7137d686b53060565008e6dcd261e5",
             "theme_sha256": "d0015738a78ed41c2514c25a84c9be0463ab7e3ef36ab26943b79298d9480e5d",
-            "fixture_sha256": "da4f41a7ad0a564aeae4f2efda854bd05d876828e586e119a73b18fa47b9720a",
-            "harness_sha256": "38fe025b064ba6d867bd94650880b14407ae10a690e20a52befe6fa0d8533077",
+            "fixture_sha256": "7958c19ea9a0d9149b869bd547d70a7b8228973e0c3261f476a30740a92b7235",
+            "harness_sha256": "72c69314962956711c85e9d064e98f98ea958d7e2304049e9f240b5dcc5dc706",
             "download_helper": {
               "path": "scripts/ci/browser-smoke/listening-dialog-assertions.mjs",
-              "sha256": "bfbeaea44e658e04a912b42adde540c63b2d66f8d29e78893341c10b5865c298"
+              "sha256": "b47875046213a567ae76258b0b939c81930b349d53401ec9eeb2dd754147719f"
             },
             "download_eligibility_sha256": "5134841a1c69030ab9e230e0c07739db8c12cded51d0394122fab2a8e3347dc6",
-            "frontend_frozen_at": "2026-12-25T07:56:40.011Z",
+            "frontend_frozen_at": "2026-12-28T17:16:09.364Z",
             "font_assets": [
               {
                 "family": "Roboto",
@@ -5144,8 +5144,8 @@
                 }
               ]
             },
-            "reviewed_at": "2026-12-25T08:14:47.588Z",
-            "visual_review": "Muse visually inspected all 56 staged PNGs (14 figures x desktop-light, desktop-dark, mobile-light, mobile-dark) at full size: each shows the intended scenario and state, the correct theme for its variant, mobile layouts fit the 390px viewport with no clipped controls, and all content is fixture demo data only (Pine Avenue, Nova Vale, Mira North, Mira Sol, Low Tide; masked a***@example.test; fixture certificate ID) - no real users, emails, or revenue figures appear in any variant. Editorial ledger re-reviewed for the 14 files changed since the last ledger pass (Stage 2 Tier 1/2 claim reviews, Muse-authored F1/F2 redactions, full re-reads of 3.1.3, v3.0 index and 4.2.1, changelog delta review plus sensitive-term scan); review-coverage passes on all 364 MDX files."
+            "reviewed_at": "2026-12-28T17:35:33.301Z",
+            "visual_review": "Reviewed all four variants: Recent downloads panel complete at every edge, disc artwork painted for all three demo tracks, correct light/dark themes, demo data only, desktop now 1560x946 (DSF 2), mobile 1170x2532"
           },
           "placement": "Beside Recent downloads and the available license action, not the full analytics report.",
           "caption": "Example with demo data. Recent downloads with example license actions.",
