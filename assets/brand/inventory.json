@@ -271,7 +271,8 @@
         "help/profiles/producer-profiles/index",
         "help/profiles/producer-profiles/profile-elements",
         "help/profiles/producer-profiles/youtube-videos",
-        "help/profiles/user-vs-producer-comparison"
+        "help/profiles/user-vs-producer-comparison",
+        "help/troubleshooting/playback-issues"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -288,7 +289,17 @@
       ],
       "id": "brand-spot-upload",
       "kind": "spot",
-      "placements": [],
+      "placements": [
+        "help/troubleshooting/upload-issues",
+        "help/uploading/audio-fingerprinting",
+        "help/uploading/cover-art/custom-art",
+        "help/uploading/cover-art/index",
+        "help/uploading/cover-art/templates",
+        "help/uploading/track-metadata/musical-attributes",
+        "help/uploading/collaborations",
+        "help/uploading/track-metadata/complete-metadata-xp",
+        "help/uploading/upload-page"
+      ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
       "subject": "Decoration spot, uploading/publishing: warm sleeve with a white upload arrow, mint-blue sleeve behind, coral dot",
@@ -386,7 +397,11 @@
         "help/contact-support/reporting-issues",
         "help/messaging/group-conversations",
         "help/notifications/notification-categories/index",
-        "help/notifications/notification-types"
+        "help/notifications/notification-types",
+        "help/social-features/comments",
+        "help/social-features/following-system",
+        "help/social-features/reposts",
+        "help/social-features/sharing-and-embeds"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -437,7 +452,9 @@
         "help/billing/managing-subscription/downgrading-plan",
         "help/billing/managing-subscription/upgrading-plan",
         "help/plans-and-pricing/choosing-a-plan",
-        "help/plans-and-pricing/plan-comparison"
+        "help/plans-and-pricing/plan-comparison",
+        "help/troubleshooting/payment-issues",
+        "help/troubleshooting/stripe-issues"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
@@ -504,7 +521,8 @@
         "help/getting-started/beatpass-trust-stack",
         "help/messaging/moderation",
         "help/producer-program/application-types/claim-existing-artist",
-        "help/producer-program/application-types/get-verified"
+        "help/producer-program/application-types/get-verified",
+        "help/troubleshooting/account-access"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
