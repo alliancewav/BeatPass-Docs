@@ -120,166 +120,246 @@
             "group": "Library & Community",
             "icon": "users",
             "pages": [
-              "help/library/index",
-              "help/library/your-tracks",
-              "help/library/your-collections",
-              "help/library/listening-history",
-              "help/library/beat-requests",
-              "help/library/licenses",
-              "help/library/lyrics",
-              "help/library/your-producers",
-              "help/playlists/index",
-              "help/playlists/creating-playlists",
-              "help/playlists/managing-tracks",
-              "help/playlists/collaborative-playlists",
-              "help/playlists/following-playlists",
-              "help/playlists/playlist-privacy",
-              "help/social-features/index",
-              "help/social-features/following-system",
-              "help/social-features/comments",
-              "help/social-features/reposts",
-              "help/social-features/sharing-and-embeds",
-              "help/messaging/index",
-              "help/messaging/direct-messages",
-              "help/messaging/group-conversations",
-              "help/messaging/managing-conversations",
-              "help/messaging/moderation",
-              "help/messaging/real-time-features",
-              "help/messaging/reporting-conversations",
-              "help/profiles/index",
-              "help/profiles/user-profiles/index",
-              "help/profiles/user-profiles/profile-visibility",
-              "help/profiles/producer-profiles/index",
-              "help/profiles/producer-profiles/profile-elements",
-              "help/profiles/producer-profiles/youtube-videos",
-              "help/profiles/user-vs-producer-comparison",
-              "help/gamification/index",
-              "help/gamification/xp-system/index",
-              "help/gamification/xp-system/earning-xp",
-              "help/gamification/xp-system/producer-levels",
-              "help/gamification/achievements/index",
-              "help/gamification/achievements/catalog",
-              "help/gamification/achievements/rarity-tiers",
-              "help/gamification/progress-page",
-              "help/gamification/leaderboards/index"
+              {
+                "group": "Your Library",
+                "pages": [
+                  "help/library/index",
+                  "help/library/your-tracks",
+                  "help/library/your-collections",
+                  "help/library/listening-history",
+                  "help/library/beat-requests",
+                  "help/library/licenses",
+                  "help/library/lyrics",
+                  "help/library/your-producers"
+                ]
+              },
+              {
+                "group": "Playlists",
+                "pages": [
+                  "help/playlists/index",
+                  "help/playlists/creating-playlists",
+                  "help/playlists/managing-tracks",
+                  "help/playlists/collaborative-playlists",
+                  "help/playlists/following-playlists",
+                  "help/playlists/playlist-privacy"
+                ]
+              },
+              {
+                "group": "Social Features",
+                "pages": [
+                  "help/social-features/index",
+                  "help/social-features/following-system",
+                  "help/social-features/comments",
+                  "help/social-features/reposts",
+                  "help/social-features/sharing-and-embeds"
+                ]
+              },
+              {
+                "group": "Messaging",
+                "pages": [
+                  "help/messaging/index",
+                  "help/messaging/direct-messages",
+                  "help/messaging/group-conversations",
+                  "help/messaging/managing-conversations",
+                  "help/messaging/moderation",
+                  "help/messaging/real-time-features",
+                  "help/messaging/reporting-conversations"
+                ]
+              },
+              {
+                "group": "Profiles",
+                "pages": [
+                  "help/profiles/index",
+                  "help/profiles/user-profiles/index",
+                  "help/profiles/user-profiles/profile-visibility",
+                  "help/profiles/producer-profiles/index",
+                  "help/profiles/producer-profiles/profile-elements",
+                  "help/profiles/producer-profiles/youtube-videos",
+                  "help/profiles/user-vs-producer-comparison"
+                ]
+              },
+              {
+                "group": "Progress & Achievements",
+                "pages": [
+                  "help/gamification/index",
+                  "help/gamification/xp-system/index",
+                  "help/gamification/xp-system/earning-xp",
+                  "help/gamification/xp-system/producer-levels",
+                  "help/gamification/achievements/index",
+                  "help/gamification/achievements/catalog",
+                  "help/gamification/achievements/rarity-tiers",
+                  "help/gamification/progress-page",
+                  "help/gamification/leaderboards/index"
+                ]
+              }
             ]
           },
           {
             "group": "Licensing & Plans",
             "icon": "file-contract",
             "pages": [
-              "help/downloads-and-licensing/index",
-              "help/downloads-and-licensing/how-downloads-work",
-              "help/downloads-and-licensing/beatpass-id",
-              "help/downloads-and-licensing/license-certificates",
-              "help/downloads-and-licensing/verifying-licenses",
-              "help/downloads-and-licensing/releasing-music",
-              "help/downloads-and-licensing/content-id-claims",
-              "help/downloads-and-licensing/exclusive-licenses/index",
-              "help/downloads-and-licensing/exclusive-licenses/what-is-exclusive",
-              "help/downloads-and-licensing/exclusive-licenses/purchasing-exclusive",
-              "help/downloads-and-licensing/faq",
-              "help/plans-and-pricing/index",
-              "help/plans-and-pricing/choosing-a-plan",
-              "help/plans-and-pricing/plan-comparison",
-              "help/billing/index",
-              "help/billing/subscription-overview",
-              "help/billing/managing-subscription/index",
-              "help/billing/managing-subscription/upgrading-plan",
-              "help/billing/managing-subscription/downgrading-plan",
-              "help/billing/managing-subscription/cancelling-subscription",
-              "help/billing/managing-subscription/resuming-subscription",
-              "help/billing/payment-methods/index",
-              "help/billing/invoices",
-              "help/billing/using-coupons",
-              "help/billing/platform-fee",
-              "help/billing/refund-policy",
-              "help/billing/faq"
+              {
+                "group": "Downloads & Licensing",
+                "pages": [
+                  "help/downloads-and-licensing/index",
+                  "help/downloads-and-licensing/how-downloads-work",
+                  "help/downloads-and-licensing/beatpass-id",
+                  "help/downloads-and-licensing/license-certificates",
+                  "help/downloads-and-licensing/verifying-licenses",
+                  "help/downloads-and-licensing/releasing-music",
+                  "help/downloads-and-licensing/content-id-claims",
+                  "help/downloads-and-licensing/exclusive-licenses/index",
+                  "help/downloads-and-licensing/exclusive-licenses/what-is-exclusive",
+                  "help/downloads-and-licensing/exclusive-licenses/purchasing-exclusive",
+                  "help/downloads-and-licensing/faq"
+                ]
+              },
+              {
+                "group": "Plans & Pricing",
+                "pages": [
+                  "help/plans-and-pricing/index",
+                  "help/plans-and-pricing/choosing-a-plan",
+                  "help/plans-and-pricing/plan-comparison"
+                ]
+              },
+              {
+                "group": "Billing",
+                "pages": [
+                  "help/billing/index",
+                  "help/billing/subscription-overview",
+                  "help/billing/managing-subscription/index",
+                  "help/billing/managing-subscription/upgrading-plan",
+                  "help/billing/managing-subscription/downgrading-plan",
+                  "help/billing/managing-subscription/cancelling-subscription",
+                  "help/billing/managing-subscription/resuming-subscription",
+                  "help/billing/payment-methods/index",
+                  "help/billing/invoices",
+                  "help/billing/using-coupons",
+                  "help/billing/platform-fee",
+                  "help/billing/refund-policy",
+                  "help/billing/faq"
+                ]
+              }
             ]
           },
           {
             "group": "Producer Setup",
             "icon": "sliders",
             "pages": [
-              "help/producer-program/index",
-              "help/producer-program/requirements",
-              "help/producer-program/application-process",
-              "help/producer-program/application-types/index",
-              "help/producer-program/application-types/become-producer",
-              "help/producer-program/application-types/claim-existing-artist",
-              "help/producer-program/application-types/get-verified",
-              "help/producer-program/after-approval",
-              "help/producer-program/benefits",
-              "help/producer-program/growing-on-beatpass",
-              "help/uploading/index",
-              "help/uploading/upload-page",
-              "help/uploading/track-metadata/index",
-              "help/uploading/track-metadata/basic-info",
-              "help/uploading/track-metadata/genres-and-tags",
-              "help/uploading/track-metadata/musical-attributes",
-              "help/uploading/track-metadata/complete-metadata-xp",
-              "help/uploading/cover-art/index",
-              "help/uploading/cover-art/custom-art",
-              "help/uploading/cover-art/templates",
-              "help/uploading/creating-albums",
-              "help/uploading/editing-content",
-              "help/uploading/collaborations",
-              "help/uploading/sample-safe",
-              "help/uploading/audio-fingerprinting",
-              "help/licensing-for-producers/index",
-              "help/licensing-for-producers/non-exclusive-licenses",
-              "help/licensing-for-producers/exclusive-licenses/index",
-              "help/licensing-for-producers/exclusive-licenses/license-configuration",
-              "help/licensing-for-producers/exclusive-licenses/license-presets",
-              "help/licensing-for-producers/exclusive-licenses/setting-prices",
-              "help/licensing-for-producers/license-certificates",
-              "help/licensing-for-producers/when-beat-sells"
+              {
+                "group": "Producer Program",
+                "pages": [
+                  "help/producer-program/index",
+                  "help/producer-program/requirements",
+                  "help/producer-program/application-process",
+                  "help/producer-program/application-types/index",
+                  "help/producer-program/application-types/become-producer",
+                  "help/producer-program/application-types/claim-existing-artist",
+                  "help/producer-program/application-types/get-verified",
+                  "help/producer-program/after-approval",
+                  "help/producer-program/benefits",
+                  "help/producer-program/growing-on-beatpass"
+                ]
+              },
+              {
+                "group": "Uploading",
+                "pages": [
+                  "help/uploading/index",
+                  "help/uploading/upload-page",
+                  "help/uploading/track-metadata/index",
+                  "help/uploading/track-metadata/basic-info",
+                  "help/uploading/track-metadata/genres-and-tags",
+                  "help/uploading/track-metadata/musical-attributes",
+                  "help/uploading/track-metadata/complete-metadata-xp",
+                  "help/uploading/cover-art/index",
+                  "help/uploading/cover-art/custom-art",
+                  "help/uploading/cover-art/templates",
+                  "help/uploading/creating-albums",
+                  "help/uploading/editing-content",
+                  "help/uploading/collaborations",
+                  "help/uploading/sample-safe",
+                  "help/uploading/audio-fingerprinting"
+                ]
+              },
+              {
+                "group": "Licensing for Producers",
+                "pages": [
+                  "help/licensing-for-producers/index",
+                  "help/licensing-for-producers/non-exclusive-licenses",
+                  "help/licensing-for-producers/exclusive-licenses/index",
+                  "help/licensing-for-producers/exclusive-licenses/license-configuration",
+                  "help/licensing-for-producers/exclusive-licenses/license-presets",
+                  "help/licensing-for-producers/exclusive-licenses/setting-prices",
+                  "help/licensing-for-producers/license-certificates",
+                  "help/licensing-for-producers/when-beat-sells"
+                ]
+              }
             ]
           },
           {
             "group": "Grow & Get Paid",
             "icon": "chart-line",
             "pages": [
-              "help/producer-dashboard/index",
-              "help/producer-dashboard/home",
-              "help/producer-dashboard/tracks",
-              "help/producer-dashboard/albums",
-              "help/producer-dashboard/activity",
-              "help/producer-dashboard/finances",
-              "help/producer-dashboard/progress",
-              "help/producer-dashboard/leaderboards",
-              "help/producer-dashboard/pro-page",
-              "help/analytics/index",
-              "help/analytics/getting-started",
-              "help/analytics/backstage-insights/index",
-              "help/analytics/backstage-insights/artist-insights",
-              "help/analytics/backstage-insights/track-insights",
-              "help/analytics/backstage-insights/album-insights",
-              "help/analytics/backstage-insights/engagement-metrics",
-              "help/analytics/backstage-insights/exporting-data",
-              "help/analytics/reference/metrics-glossary",
-              "help/analytics/reference/chart-types",
-              "help/analytics/reference/faq",
-              "help/earnings/index",
-              "help/earnings/viewing-finances",
-              "help/earnings/payout-eligibility",
-              "help/earnings/payout-schedule",
-              "help/licensing-for-producers/audio-recon",
-              "help/earnings/currencies-and-pricing",
-              "help/earnings/contribution-system/index",
-              "help/earnings/beatpay/index",
-              "help/earnings/stripe-connect/index",
-              "help/earnings/stripe-connect/setup-guide",
-              "help/earnings/stripe-connect/requirements",
-              "help/earnings/stripe-connect/regional-requirements",
-              "help/earnings/stripe-connect/accessing-stripe-dashboard",
-              "help/earnings/stripe-connect/unsupported-countries",
-              "help/earnings/tax-information",
-              "help/beat-requests/index",
-              "help/beat-requests/creating-requests",
-              "help/beat-requests/managing-requests",
-              "help/beat-requests/receiving-submissions",
-              "help/beat-requests/for-producers"
+              {
+                "group": "Producer Dashboard",
+                "pages": [
+                  "help/producer-dashboard/index",
+                  "help/producer-dashboard/home",
+                  "help/producer-dashboard/tracks",
+                  "help/producer-dashboard/albums",
+                  "help/producer-dashboard/activity",
+                  "help/producer-dashboard/finances",
+                  "help/producer-dashboard/progress",
+                  "help/producer-dashboard/leaderboards",
+                  "help/producer-dashboard/pro-page"
+                ]
+              },
+              {
+                "group": "Analytics",
+                "pages": [
+                  "help/analytics/index",
+                  "help/analytics/getting-started",
+                  "help/analytics/backstage-insights/index",
+                  "help/analytics/backstage-insights/artist-insights",
+                  "help/analytics/backstage-insights/track-insights",
+                  "help/analytics/backstage-insights/album-insights",
+                  "help/analytics/backstage-insights/engagement-metrics",
+                  "help/analytics/backstage-insights/exporting-data",
+                  "help/analytics/reference/metrics-glossary",
+                  "help/analytics/reference/chart-types",
+                  "help/analytics/reference/faq"
+                ]
+              },
+              {
+                "group": "Earnings & Payouts",
+                "pages": [
+                  "help/earnings/index",
+                  "help/earnings/viewing-finances",
+                  "help/earnings/payout-eligibility",
+                  "help/earnings/payout-schedule",
+                  "help/licensing-for-producers/audio-recon",
+                  "help/earnings/currencies-and-pricing",
+                  "help/earnings/contribution-system/index",
+                  "help/earnings/beatpay/index",
+                  "help/earnings/stripe-connect/index",
+                  "help/earnings/stripe-connect/setup-guide",
+                  "help/earnings/stripe-connect/requirements",
+                  "help/earnings/stripe-connect/regional-requirements",
+                  "help/earnings/stripe-connect/accessing-stripe-dashboard",
+                  "help/earnings/stripe-connect/unsupported-countries",
+                  "help/earnings/tax-information"
+                ]
+              },
+              {
+                "group": "Beat Requests",
+                "pages": [
+                  "help/beat-requests/index",
+                  "help/beat-requests/creating-requests",
+                  "help/beat-requests/managing-requests",
+                  "help/beat-requests/receiving-submissions",
+                  "help/beat-requests/for-producers"
+                ]
+              }
             ]
           },
           {
@@ -307,35 +387,50 @@
             "group": "Trust & Support",
             "icon": "shield-halved",
             "pages": [
-              "help/contact-support/index",
-              "help/contact-support/getting-help",
-              "help/contact-support/reporting-issues",
-              "help/contact-support/feedback",
-              "help/troubleshooting/index",
-              "help/troubleshooting/account-access",
-              "help/troubleshooting/playback-issues",
-              "help/troubleshooting/upload-issues",
-              "help/troubleshooting/download-issues",
-              "help/troubleshooting/payment-issues",
-              "help/troubleshooting/stripe-issues",
-              "help/legal/index",
-              "help/legal/terms-of-service",
-              "help/legal/privacy-policy",
-              "help/legal/copyright-and-dmca",
-              "help/legal/content-guidelines",
-              "help/legal/exclusive-license-agreement",
-              "help/legal/producer-upload-seller-agreement",
-              "help/legal/subscription-plan-terms",
-              "help/legal/custom-beat-request-terms",
-              "help/legal/ai-audio-human-made-content",
-              "help/legal/cookie-tracking-policy",
-              "help/legal/marketing-communications-consent",
-              "help/legal/non-dmca-rights-trust-report-policy",
-              "help/legal/privacy-governance",
-              "help/legal/license-terms/index",
-              "help/legal/license-terms/non-exclusive",
-              "help/legal/license-terms/exclusive",
-              "help/legal/license-terms/usage-rights"
+              {
+                "group": "Contact Support",
+                "pages": [
+                  "help/contact-support/index",
+                  "help/contact-support/getting-help",
+                  "help/contact-support/reporting-issues",
+                  "help/contact-support/feedback"
+                ]
+              },
+              {
+                "group": "Troubleshooting",
+                "pages": [
+                  "help/troubleshooting/index",
+                  "help/troubleshooting/account-access",
+                  "help/troubleshooting/playback-issues",
+                  "help/troubleshooting/upload-issues",
+                  "help/troubleshooting/download-issues",
+                  "help/troubleshooting/payment-issues",
+                  "help/troubleshooting/stripe-issues"
+                ]
+              },
+              {
+                "group": "Legal",
+                "pages": [
+                  "help/legal/index",
+                  "help/legal/terms-of-service",
+                  "help/legal/privacy-policy",
+                  "help/legal/copyright-and-dmca",
+                  "help/legal/content-guidelines",
+                  "help/legal/exclusive-license-agreement",
+                  "help/legal/producer-upload-seller-agreement",
+                  "help/legal/subscription-plan-terms",
+                  "help/legal/custom-beat-request-terms",
+                  "help/legal/ai-audio-human-made-content",
+                  "help/legal/cookie-tracking-policy",
+                  "help/legal/marketing-communications-consent",
+                  "help/legal/non-dmca-rights-trust-report-policy",
+                  "help/legal/privacy-governance",
+                  "help/legal/license-terms/index",
+                  "help/legal/license-terms/non-exclusive",
+                  "help/legal/license-terms/exclusive",
+                  "help/legal/license-terms/usage-rights"
+                ]
+              }
             ]
           }
         ]
