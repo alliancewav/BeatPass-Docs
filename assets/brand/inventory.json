@@ -244,7 +244,14 @@
       ],
       "id": "brand-spot-wave",
       "kind": "spot",
-      "placements": [],
+      "placements": [
+        "help/discovering-music/albums-and-collections",
+        "help/discovering-music/editorial-collections",
+        "help/discovering-music/genres-and-tags",
+        "help/discovering-music/producer-pages",
+        "help/discovering-music/radio",
+        "help/discovering-music/search"
+      ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
       "subject": "Decoration spot, general/music: sleeve trio with a white waveform on the front indigo sleeve",
@@ -324,7 +331,11 @@
       ],
       "id": "brand-spot-social",
       "kind": "spot",
-      "placements": [],
+      "placements": [
+        "help/contact-support/feedback",
+        "help/contact-support/getting-help",
+        "help/contact-support/reporting-issues"
+      ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
       "subject": "Decoration spot, social/messaging: pink chat bubble with white dots overlapping a blue bubble with white lines",
