@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380">
+  <defs>
+    <linearGradient id="warm" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc17d"/><stop offset="1" stop-color="#fa4364"/>
+    </linearGradient>
+    <linearGradient id="mintblue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#75f7dd"/><stop offset="1" stop-color="#2982ef"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7389fc"/><stop offset="1" stop-color="#412dab"/>
+    </linearGradient>
+    <linearGradient id="disc" x1="0" y1="0" x2="1" y2=".4">
+      <stop offset="0" stop-color="#efcaff"/><stop offset=".45" stop-color="#fbfaff"/><stop offset=".72" stop-color="#86e7ff"/><stop offset="1" stop-color="#9188f9"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#20205e" stop-opacity=".30"/><stop offset="1" stop-color="#292878" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="440" cy="338" rx="225" ry="17" fill="url(#shadow)"/>
+  <g transform="translate(330 172) rotate(-12)">
+    <rect x="-102" y="-102" width="204" height="204" rx="44" fill="url(#warm)"/>
+  </g>
+  <g transform="translate(548 164) rotate(12)">
+    <rect x="-102" y="-102" width="204" height="204" rx="44" fill="url(#mintblue)"/>
+  </g>
+  <g transform="translate(439 184)">
+    <rect x="-108" y="-108" width="216" height="216" rx="46" fill="url(#front)"/>
+    <g fill="#fff">
+      <rect x="-63" y="-9" width="12" height="18" rx="6"/>
+      <rect x="-42" y="-21" width="12" height="42" rx="6"/>
+      <rect x="-21" y="-40" width="12" height="80" rx="6"/>
+      <rect x="0" y="-27" width="12" height="54" rx="6"/>
+      <rect x="21" y="-14" width="12" height="28" rx="6"/>
+      <rect x="42" y="-31" width="12" height="62" rx="6"/>
+      <rect x="63" y="-11" width="12" height="22" rx="6"/>
+    </g>
+    <path d="M-46 66h38m14 0h18" stroke="white" stroke-opacity=".75" stroke-width="7" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(596 282)">
+    <circle r="58" fill="url(#disc)"/>
+    <circle r="43" fill="none" stroke="#fff" stroke-width="2.5"/>
+    <circle r="30" fill="none" stroke="#fff" stroke-width="1.5" opacity=".7"/>
+    <path d="M-17 7V-7 M-6 16V-16 M6 10V-12 M17 4V-4" stroke="#2930a3" stroke-linecap="round" stroke-width="7.5"/>
+  </g>
+  <path d="M252 30q0 21 21 21q-21 0-21 21q0-21-21-21q21 0 21-21" fill="#ff846b"/>
+  <circle cx="180" cy="300" r="7" fill="#fa596e"/>
+  <circle cx="150" cy="322" r="4.5" fill="#2982ef"/>
+</svg>

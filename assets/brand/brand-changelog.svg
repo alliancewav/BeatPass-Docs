@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 120">
+  <defs>
+    <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#21257a"/><stop offset=".6" stop-color="#4358ed"/><stop offset="1" stop-color="#63d7f0"/>
+    </linearGradient>
+    <linearGradient id="coral" x1="0" y1="0" x2="1" y2=".7">
+      <stop offset="0" stop-color="#ffbe82"/><stop offset="1" stop-color="#ff537d"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#ink)">
+    <rect x="6" y="53" width="7" height="14" rx="3.5" opacity=".55"/>
+    <rect x="19" y="50" width="7" height="20" rx="3.5" opacity=".58"/>
+    <rect x="32" y="46" width="7" height="28" rx="3.5" opacity=".62"/>
+    <rect x="45" y="42" width="7" height="36" rx="3.5" opacity=".67"/>
+    <rect x="58" y="40" width="7" height="40" rx="3.5" opacity=".71"/>
+    <rect x="71" y="43" width="7" height="34" rx="3.5" opacity=".74"/>
+    <rect x="84" y="48" width="7" height="24" rx="3.5" opacity=".77"/>
+    <rect x="97" y="44" width="7" height="32" rx="3.5" opacity=".79"/>
+    <rect x="110" y="38" width="7" height="44" rx="3.5" opacity=".81"/>
+    <rect x="123" y="42" width="7" height="36" rx="3.5" opacity=".83"/>
+    <rect x="136" y="47" width="7" height="26" rx="3.5" opacity=".85"/>
+    <rect x="149" y="51" width="7" height="18" rx="3.5" opacity=".86"/>
+    <rect x="162" y="49" width="7" height="22" rx="3.5" opacity=".87"/>
+    <rect x="175" y="45" width="7" height="30" rx="3.5" opacity=".88"/>
+    <rect x="188" y="41" width="7" height="38" rx="3.5" opacity=".9"/>
+    <rect x="201" y="37" width="7" height="46" rx="3.5" opacity=".92"/>
+    <rect x="214" y="34" width="7" height="52" rx="3.5" opacity=".94"/>
+    <rect x="227" y="32" width="7" height="56" rx="3.5" opacity=".96"/>
+    <rect x="253" y="32" width="7" height="56" rx="3.5" opacity=".96"/>
+    <rect x="266" y="34" width="7" height="52" rx="3.5" opacity=".94"/>
+    <rect x="279" y="37" width="7" height="46" rx="3.5" opacity=".92"/>
+    <rect x="292" y="41" width="7" height="38" rx="3.5" opacity=".9"/>
+    <rect x="305" y="45" width="7" height="30" rx="3.5" opacity=".88"/>
+    <rect x="318" y="49" width="7" height="22" rx="3.5" opacity=".87"/>
+    <rect x="331" y="51" width="7" height="18" rx="3.5" opacity=".86"/>
+    <rect x="344" y="47" width="7" height="26" rx="3.5" opacity=".85"/>
+    <rect x="357" y="42" width="7" height="36" rx="3.5" opacity=".83"/>
+    <rect x="370" y="38" width="7" height="44" rx="3.5" opacity=".81"/>
+    <rect x="383" y="44" width="7" height="32" rx="3.5" opacity=".79"/>
+    <rect x="396" y="48" width="7" height="24" rx="3.5" opacity=".77"/>
+    <rect x="409" y="43" width="7" height="34" rx="3.5" opacity=".74"/>
+    <rect x="422" y="40" width="7" height="40" rx="3.5" opacity=".71"/>
+    <rect x="435" y="42" width="7" height="36" rx="3.5" opacity=".67"/>
+    <rect x="448" y="46" width="7" height="28" rx="3.5" opacity=".62"/>
+    <rect x="461" y="50" width="7" height="20" rx="3.5" opacity=".58"/>
+    <rect x="474" y="53" width="7" height="14" rx="3.5" opacity=".55"/>
+  </g>
+  <circle cx="246" cy="60" r="17" fill="none" stroke="url(#coral)" stroke-width="3" opacity=".45"/>
+  <circle cx="246" cy="60" r="10" fill="url(#coral)"/>
+</svg>

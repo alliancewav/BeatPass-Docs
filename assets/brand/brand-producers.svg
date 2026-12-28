@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 210" fill="none">
+  <defs>
+    <linearGradient id="wax" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a1e78"/><stop offset=".32" stop-color="#6c75ff"/><stop offset=".49" stop-color="#8ff5ef"/><stop offset=".59" stop-color="#5261e9"/><stop offset=".82" stop-color="#242054"/><stop offset="1" stop-color="#d39cfc"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffc76c"/><stop offset=".38" stop-color="#fa596e"/><stop offset="1" stop-color="#7a29c6"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop offset="0" stop-color="#20205e" stop-opacity=".30"/><stop offset="1" stop-color="#292878" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <ellipse cx="140" cy="192" rx="105" ry="11" fill="url(#shadow)"/>
+  <g transform="rotate(-8 96 100)">
+    <circle cx="96" cy="100" r="68" fill="url(#wax)"/>
+    <circle cx="96" cy="100" r="40" stroke="white" stroke-opacity=".22"/>
+    <circle cx="96" cy="100" r="46" stroke="white" stroke-opacity=".22"/>
+    <circle cx="96" cy="100" r="52" stroke="white" stroke-opacity=".22"/>
+    <circle cx="96" cy="100" r="58" stroke="white" stroke-opacity=".22"/>
+    <circle cx="96" cy="100" r="64" stroke="white" stroke-opacity=".22"/>
+    <circle cx="96" cy="100" r="26" fill="#f5eefe"/>
+    <circle cx="96" cy="100" r="8.5" fill="#2a1e78"/>
+  </g>
+  <g transform="rotate(9 178 104)">
+    <rect x="118" y="44" width="120" height="120" rx="23" fill="url(#cover)"/>
+    <rect x="119.5" y="45.5" width="117" height="117" rx="21.5" stroke="white" stroke-opacity=".38"/>
+    <g stroke="white" stroke-width="6.5" stroke-linecap="round">
+      <path d="M140 96v13"/><path d="M152 88v29"/><path d="M164 78v49"/><path d="M176 90v25"/><path d="M188 83v39"/><path d="M200 95v15"/><path d="M212 99v7"/>
+    </g>
+    <path d="M142 138h29m9 0h10" stroke="white" stroke-opacity=".75" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>
