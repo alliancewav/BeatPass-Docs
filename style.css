@@ -146,6 +146,21 @@ html.dark .bp-media-dark.bp-media-desktop { display: block; }
 /* Consent notice and its reopen control, styled as native docs panels.
    Same equal-prominence consent choices as the app; scoped to this notice.
    --------------------------------------------------------------------------
+   Buttons and glass follow-up, Dec 28, 2026: the founder found the
+   Refuse/Accept styling off and asked for the app's Apple-style floating
+   language. Ground truth is the app's own cookie notice
+   (common/resources/client/ui/cookie-notice/): its two choices are EQUAL
+   flat pills by design (equal prominence is the app's consent pattern,
+   not a filled primary Accept) — rounded-full, min-height 44px, fill =
+   foreground 8%, border = foreground 14%, hover fill 13%; Cancel is the
+   plain default button on its own row. The notice panel is a paper panel
+   at the panel radius with 20px padding and a 480px max width. The app's
+   floating chrome (tab dock, mobile search pill, desktop nav) is glass:
+   a near-opaque paper floor with backdrop blur and saturation, plus
+   solid-paper fallbacks where blur is unsupported or reduced
+   transparency is preferred. The consent surfaces below adopt that
+   recipe at blur(20px) saturate(1.45) over translucent panel tones,
+   with the same fallbacks; the solid tones stay the base layer.
    Founder fix, Dec 28, 2026: the reopen control read as a black pill
    floating over the page, disconnected from the docs UI. Three causes:
    its surfaces were set to the page background colours themselves (pure
@@ -196,12 +211,49 @@ html.dark button.bp-consent-reopen {
   .bp-consent-notice,
   button.bp-consent-reopen { corner-shape: superellipse(1.4); }
 }
+/* Glass state, per the app's floating chrome: a translucent paper floor
+   plus backdrop blur and saturation. The solid tones above remain the
+   base layer, so engines without backdrop-filter keep the opaque panel
+   (the app's own @supports fallback), and reduced transparency below
+   restores the solid panel outright. */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .bp-consent-notice,
+  button.bp-consent-reopen {
+    --bp-consent-background: rgb(255 255 255 / 0.88);
+    -webkit-backdrop-filter: blur(20px) saturate(1.45);
+    backdrop-filter: blur(20px) saturate(1.45);
+  }
+  html.dark .bp-consent-notice,
+  html.dark button.bp-consent-reopen {
+    --bp-consent-background: rgb(38 38 38 / 0.85);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .bp-consent-notice,
+  button.bp-consent-reopen {
+    --bp-consent-background: #ffffff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  html.dark .bp-consent-notice,
+  html.dark button.bp-consent-reopen {
+    --bp-consent-background: #262626;
+  }
+}
 .bp-consent-notice {
-  width: min(32rem, calc(100% - 24px));
+  width: min(30rem, calc(100% - 24px));
   max-height: calc(100dvh - 24px);
   overflow-y: auto;
-  padding: 16px;
+  padding: 20px;
   overflow-wrap: anywhere;
+}
+/* The app notice arrives with a short fade-and-rise; mirror it. */
+@media (prefers-reduced-motion: no-preference) {
+  .bp-consent-notice { animation: bp-consent-arrive 180ms ease-out both; }
+}
+@keyframes bp-consent-arrive {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 .bp-consent-notice p { margin: 0 0 12px; }
 .bp-consent-notice a { text-decoration: underline; }
@@ -213,13 +265,40 @@ html.dark button.bp-consent-reopen {
 }
 .bp-consent-actions button {
   min-height: 44px;
-  padding: 8px 12px;
+  padding: 8px 16px;
   cursor: pointer;
-  border: 1px solid currentColor;
-  border-radius: var(--bp-radius-control);
+  font: inherit;
+  font-weight: 500;
+  border-radius: 9999px;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+/* The two choices, copied from the app's cookie notice: equal flat pills
+   with a foreground-tint fill (8%) and border (14%), deepening to 13%
+   on hover. Neither choice is filled with the primary colour; equal
+   prominence is the app's consent design. */
+.bp-consent-actions [data-choice] {
+  border: 1px solid color-mix(in srgb, var(--bp-consent-foreground) 14%, transparent);
+  background: color-mix(in srgb, var(--bp-consent-foreground) 8%, transparent);
+  color: var(--bp-consent-foreground);
+}
+.bp-consent-actions [data-choice]:hover {
+  background: color-mix(in srgb, var(--bp-consent-foreground) 13%, transparent);
+}
+/* Cancel is the quiet tertiary: no fill, no border, its own full row. */
+.bp-consent-actions [data-cancel] {
+  border: 1px solid transparent;
   background: transparent;
   color: inherit;
-  font: inherit;
+  font-weight: 400;
+}
+.bp-consent-actions [data-cancel]:hover {
+  background: color-mix(in srgb, var(--bp-consent-foreground) 8%, transparent);
+}
+@media (forced-colors: active) {
+  .bp-consent-actions [data-choice] { border-color: ButtonText; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bp-consent-actions button { transition: none; }
 }
 /* The reopen control: a slim, quiet panel chip, never a pill. Every
    property is set here so no platform button default can leak through. */
