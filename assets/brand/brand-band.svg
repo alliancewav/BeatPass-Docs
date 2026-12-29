@@ -54,5 +54,5 @@
     <rect x="689.4" y="20.5" width="7" height="31.0" rx="3.5"/>
     <rect x="705.2" y="21.6" width="7" height="28.8" rx="3.5"/>
   </g>
-  <circle cx="356" cy="8" r="5" fill="url(#coral)"/>
+  <circle cx="361" cy="36" r="5" fill="url(#coral)"/>
 </svg>
