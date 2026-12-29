@@ -84,6 +84,63 @@
   }
 }
 
+/* ==========================================================================
+   App glass for the platform chrome (Mintlify V2 hooks)
+   --------------------------------------------------------------------------
+   The app's floating chrome is glass: the desktop nav and player sit at
+   paper 0.58 (light) / 0.66 (dark) under blur(23px) saturate(145%); the
+   mobile tab dock keeps a paper/95 floor under saturate(1.7) blur(18px);
+   the mobile search pill is paper 0.87 under blur(20px). The rules below
+   map that recipe onto the docs' sticky header region and search
+   palette, using Mintlify V2's documented hooks ([data-layout-item],
+   [data-component-item]): V2 renders none of the V1 layout IDs, and its
+   built-in styles sit in cascade layers, so these unlayered rules win on
+   any element they match. If the platform paints one of these surfaces
+   on an inner wrapper instead, the matching rule is inert rather than
+   broken; both surfaces are flagged for the live-browser pass.
+   Page tones: #FCFEFF light, #0A0A0A dark (docs.json background.color).
+   ========================================================================== */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  /* The sticky header region (banner + navbar): the docs analogue of the
+     app's floating top chrome, at every width. */
+  [data-layout-item="header"] {
+    background-color: rgb(252 254 255 / 0.8);
+    -webkit-backdrop-filter: blur(20px) saturate(1.45);
+    backdrop-filter: blur(20px) saturate(1.45);
+  }
+  html.dark [data-layout-item="header"] {
+    background-color: rgb(10 10 10 / 0.72);
+  }
+  /* The search palette surface, at the app's overlay glass recipe
+     (paper 0.88 under blur(23px) saturate(145%)). */
+  [data-component-item="command-popup"] {
+    background-color: rgb(252 254 255 / 0.88);
+    -webkit-backdrop-filter: blur(23px) saturate(1.45);
+    backdrop-filter: blur(23px) saturate(1.45);
+  }
+  html.dark [data-component-item="command-popup"] {
+    background-color: rgb(10 10 10 / 0.82);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  [data-layout-item="header"],
+  [data-component-item="command-popup"] {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  [data-layout-item="header"] { background-color: #FCFEFF; }
+  html.dark [data-layout-item="header"] { background-color: #0A0A0A; }
+  [data-component-item="command-popup"] { background-color: #ffffff; }
+  html.dark [data-component-item="command-popup"] { background-color: #262626; }
+}
+
+/* The app's chrome actions are pills: its toolbar and player buttons sit
+   at a 999px radius. The navbar's primary CTA is the one docs chrome
+   action with a documented V2 hook; give it the same shape. */
+[data-layout-item="navbar-primary"] {
+  border-radius: 9999px;
+}
+
 /* Docs home hero (index.mdx): the hero is the framed studio photograph,
    not a brand graphic (founder hierarchy ruling, Dec 28, 2026: real stock
    imagery is the primary visual; brand graphics stay secondary). The photo
