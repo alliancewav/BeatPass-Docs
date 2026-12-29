@@ -8,36 +8,55 @@
    derives its entire corner scale from --mint-border-radius (stock: 6px),
    which left every docs corner visibly sharper than the app's.
 
-   App source values (open.beatpass.ca production theme, served :root vars):
-     --be-button-radius: 0.5rem  (8px)   buttons
-     --be-input-radius:  0.5rem  (8px)   inputs and fields
-     --be-panel-radius:  0.75rem (12px)  panels and cards
-   App concentric rules (Codex shape principle B.1.10; the app's
-   surfaces.css and workspace.css): an element nested in a panel takes the
-   panel radius minus the inset (--be-surface-inset, 4px); large group
-   containers floor at 20px with inner elements capped at 16px. The
-   studio-art brand tiles use 18px on a 76px tile.
+   App theme tokens (open.beatpass.ca shared theme):
+     --be-button-radius: 0.5rem  (8px)   generic buttons
+     --be-input-radius:  0.5rem  (8px)   base input token
+     --be-panel-radius:  0.75rem (12px)  routine panels and dialogs
+
+   The rendered app is layered, not a three-value ramp. Its component CSS
+   floors large surfaces above the panel token and derives inner radii by
+   subtracting the actual inset:
+     workspace groups       20px outer, rows at 16px (20px - 4px)
+     navigation panel       20px outer, links at 8px (20px - 12px)
+     toolbar frame          24px outer, inner chrome at 18px (24px - 6px)
+     player and queue       24px
+     tab dock               32px outer, current tab at 28px (32px - 4px)
+     sheets                 36px top corners
+     menus                  12px, or 20px for the account menu
+     input fields           12px field curve, despite the 8px base token
+     media grid cards       16px container, artwork at 12px or full round
+   Panel-scale app surfaces also use continuous corners in supporting
+   browsers: corner-shape: superellipse(1.4). Matching radius numbers with
+   plain circular arcs still reads sharper than the app, so the docs apply
+   the same corner shape to Mintlify's panel-scale surfaces below.
 
    Mapping onto Mintlify V2 tokens:
-     --mint-border-radius   8px   controls: buttons, the search field,
-                                  sidebar items, tabs, chips
-                                  (the app's button/input radius)
+     --mint-border-radius   8px   shared small-control token: buttons,
+                                  sidebar items, tabs and chips (the app's
+                                  generic button radius and its navigation
+                                  link radius). Mintlify uses this one
+                                  token for the search trigger too; the
+                                  app's separate 12px field curve and
+                                  pill-shaped header actions cannot be
+                                  split out without unsupported selectors.
      --corner-8            12px   the tab list container
                                   (tab radius + inset, concentric)
-     --corner-box-6        12px   standalone images, accordions, tables
-                                  (the app's panel radius)
-     --corner-box-8        12px   cards and step items (the app's panel
-                                  radius); Mintlify derives its inset
-                                  variant from this value (12px - 4px =
-                                  8px), which is the app's concentric rule
+     --corner-box-6        12px   standalone panels, accordions, tables
+                                  (the app's routine panel radius)
+     --corner-box-8        16px   cards and step items (the app's media
+                                  grid card container); Mintlify derives
+                                  its inset variant from this value
+                                  (16px - 4px = 12px), matching the app's
+                                  artwork radius inside a 16px card
      --corner-box-10       20px   frames and large media containers (the
                                   app's group curve); Mintlify derives the
                                   framed image radius as box-10 - 4px =
-                                  16px, the app's inner cap for groups
+                                  16px, the app's inner radius for groups
    ========================================================================== */
 :root {
   --bp-radius-control: 8px;
   --bp-radius-panel: 12px;
+  --bp-radius-card: 16px;
   --bp-radius-group: 20px;
   --bp-radius-inset: 4px;
 }
@@ -47,8 +66,22 @@
   --mint-border-radius: var(--bp-radius-control);
   --corner-8: var(--bp-radius-panel);
   --corner-box-6: var(--bp-radius-panel);
-  --corner-box-8: var(--bp-radius-panel);
+  --corner-box-8: var(--bp-radius-card);
   --corner-box-10: var(--bp-radius-group);
+}
+
+/* Continuous corners, mirroring the app's panel, menu and dialog surfaces.
+   corner-shape has no effect where an element has no border radius, and
+   browsers without support keep the circular arcs from the tokens above.
+   Images keep their own derived circular radii so framed photography stays
+   concentric inside the frame's continuous outer corner. */
+@supports (corner-shape: superellipse(1.4)) {
+  #content-area :where(div, section, article, figure, pre, table, a, button, input, textarea, select, ul, ol, li),
+  #sidebar :where(div, a, button, input, ul, ol, li),
+  #header :where(div, a, button, input),
+  [role="dialog"] :where(div, a, button, input, ul, ol, li) {
+    corner-shape: superellipse(1.4);
+  }
 }
 
 /* Docs home hero (index.mdx): the hero is the framed studio photograph,
