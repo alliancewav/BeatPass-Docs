@@ -352,6 +352,57 @@ html.dark .bp-media-dark.bp-media-desktop { display: block; }
   }
 }
 
+/* ==========================================================================
+   Motion system: the app's click feel (Dec 28, 2026)
+   --------------------------------------------------------------------------
+   App ground truth: shared buttons transition their colours over
+   150ms, with a 200ms duration on the shared button style
+   (common/resources/client/ui/buttons/get-shared-button-style.ts);
+   a press is acknowledged in about 65ms by the surface dipping to
+   opacity .84 while the button's ICON springs to scale .92 over
+   180ms on cubic-bezier(.2,.9,.32,1.18) — the surface itself
+   deliberately does not scale, so the hit rectangle never moves
+   (common/resources/client/ui/buttons/action-row.css). Place changes
+   use the dock/sheet morph: 320ms cubic-bezier(.22,.8,.26,1)
+   (resources/client/app.css --dock-ease; surfaces.css sheet rise).
+   The Codex dataset says the same in principles: a press registers in
+   ~100ms, transitions for changes of place stay within ~300ms, motion
+   only explains a real state change, and reduced motion is respected.
+   The rules below are written with :where() so they carry no
+   specificity of their own: where Mintlify already defines motion for
+   a component, the platform's wins; where it defines none, the app's
+   feel fills the gap instead of the browser's instant default.
+   ========================================================================== */
+:root {
+  --bp-duration-press: 65ms;
+  --bp-duration-quick: 150ms;
+  --bp-duration-standard: 200ms;
+  --bp-duration-morph: 320ms;
+  --bp-ease-morph: cubic-bezier(.22, .8, .26, 1);
+  --bp-ease-icon-spring: cubic-bezier(.2, .9, .32, 1.18);
+}
+@media (prefers-reduced-motion: no-preference) {
+  :where([data-layout-item="header"], [data-layout-item="sidebar"], [data-layout-item="content"], [data-layout-item="footer"], [role="dialog"]) :where(button, [data-component-item="button"], a[href], [role="tab"], input, select) {
+    transition: background-color var(--bp-duration-quick) ease, color var(--bp-duration-quick) ease, border-color var(--bp-duration-quick) ease, box-shadow var(--bp-duration-quick) ease, opacity var(--bp-duration-quick) ease;
+  }
+  :where([data-layout-item="header"], [data-layout-item="sidebar"], [data-layout-item="content"], [role="dialog"]) :where(button, [data-component-item="button"]):active:not(:disabled, [aria-disabled="true"], [aria-busy="true"]) {
+    opacity: 0.84;
+    transition-duration: var(--bp-duration-press);
+  }
+  :where([data-layout-item="header"], [data-layout-item="sidebar"], [data-layout-item="content"], [role="dialog"]) :where(button, [data-component-item="button"]) svg {
+    transition: scale 180ms var(--bp-ease-icon-spring);
+  }
+  :where([data-layout-item="header"], [data-layout-item="sidebar"], [data-layout-item="content"], [role="dialog"]) :where(button, [data-component-item="button"]):active:not(:disabled, [aria-disabled="true"]) svg {
+    scale: 0.92;
+    transition-duration: var(--bp-duration-press);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  :where([data-layout-item="header"], [data-layout-item="sidebar"], [data-layout-item="content"], [data-layout-item="footer"], [role="dialog"]) :where(button, [data-component-item="button"], a[href], [role="tab"], input, select) {
+    transition: none;
+  }
+}
+
 /* Consent notice and its reopen control, styled as native docs panels.
    Same equal-prominence consent choices as the app; scoped to this notice.
    --------------------------------------------------------------------------
@@ -479,7 +530,7 @@ html.dark button.bp-consent-reopen {
   font: inherit;
   font-weight: 500;
   border-radius: 9999px;
-  transition: background-color 120ms ease, border-color 120ms ease;
+  transition: background-color var(--bp-duration-quick) ease, border-color var(--bp-duration-quick) ease;
 }
 /* The two choices, copied from the app's cookie notice: equal flat pills
    with a foreground-tint fill (8%) and border (14%), deepening to 13%
@@ -522,7 +573,7 @@ button.bp-consent-reopen {
   text-align: center;
   white-space: nowrap;
   cursor: pointer;
-  transition: background-color 120ms ease, border-color 120ms ease;
+  transition: background-color var(--bp-duration-quick) ease, border-color var(--bp-duration-quick) ease;
 }
 button.bp-consent-reopen:hover {
   background: color-mix(in srgb, var(--bp-consent-foreground) 5%, var(--bp-consent-background));
