@@ -143,28 +143,50 @@ html.dark .bp-media-dark.bp-media-desktop { display: block; }
   }
 }
 
-/* Same equal-prominence consent choices as the app; scoped to this notice. */
+/* Consent notice and its reopen control, styled as native docs panels.
+   Same equal-prominence consent choices as the app; scoped to this notice.
+   --------------------------------------------------------------------------
+   Founder fix, Dec 28, 2026: the reopen control read as a black pill
+   floating over the page, disconnected from the docs UI. Three causes:
+   its surfaces were set to the page background colours themselves (pure
+   #0A0A0A black on dark, page-white on light) with no shadow, so it never
+   read as one of the site's panels; its border was a heavy 35% outline;
+   and as a bare <button> appended by script it picked up platform button
+   defaults (pill radius, dark fill) wherever its own thin declarations
+   lost the cascade. The rules below therefore declare every visual
+   property explicitly on a button-qualified selector, lift the surfaces
+   to the site's panel tones (white card on light, neutral lifted panel
+   on dark), use the concentric panel radius and the panel shadow, and
+   keep the control slimmer and quieter than the notice it reopens. */
 .bp-consent-notice,
-.bp-consent-reopen {
-  --bp-consent-background: #FCFEFF;
+button.bp-consent-reopen {
+  --bp-consent-background: #ffffff;
   --bp-consent-foreground: #171717;
+  --bp-consent-border: color-mix(in srgb, var(--bp-consent-foreground) 14%, transparent);
+  --bp-consent-shadow: 0 4px 16px rgb(23 23 23 / 0.08), 0 12px 32px rgb(23 23 23 / 0.08);
   position: fixed;
   z-index: 100;
   right: max(12px, env(safe-area-inset-right));
   bottom: max(12px, env(safe-area-inset-bottom));
   box-sizing: border-box;
-  border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+  border: 1px solid var(--bp-consent-border);
   border-radius: var(--bp-radius-panel);
   background: var(--bp-consent-background);
+  box-shadow: var(--bp-consent-shadow);
   color: var(--bp-consent-foreground);
   font: inherit;
   font-size: 14px;
   line-height: 1.5;
 }
 html.dark .bp-consent-notice,
-html.dark .bp-consent-reopen {
-  --bp-consent-background: #0A0A0A;
+html.dark button.bp-consent-reopen {
+  --bp-consent-background: #171717;
   --bp-consent-foreground: #f5f5f5;
+  --bp-consent-shadow: 0 4px 16px rgb(0 0 0 / 0.4), 0 12px 32px rgb(0 0 0 / 0.35);
+}
+@supports (corner-shape: superellipse(1.4)) {
+  .bp-consent-notice,
+  button.bp-consent-reopen { corner-shape: superellipse(1.4); }
 }
 .bp-consent-notice {
   width: min(32rem, calc(100% - 24px));
@@ -181,29 +203,51 @@ html.dark .bp-consent-reopen {
   gap: 8px;
   margin-top: 12px;
 }
-.bp-consent-actions button,
-.bp-consent-reopen {
+.bp-consent-actions button {
   min-height: 44px;
   padding: 8px 12px;
   cursor: pointer;
-}
-.bp-consent-actions button {
   border: 1px solid currentColor;
   border-radius: var(--bp-radius-control);
   background: transparent;
   color: inherit;
   font: inherit;
 }
+/* The reopen control: a slim, quiet panel chip, never a pill. Every
+   property is set here so no platform button default can leak through. */
+button.bp-consent-reopen {
+  appearance: none;
+  -webkit-appearance: none;
+  min-height: 40px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 120ms ease, border-color 120ms ease;
+}
+button.bp-consent-reopen:hover {
+  background: color-mix(in srgb, var(--bp-consent-foreground) 5%, var(--bp-consent-background));
+  border-color: color-mix(in srgb, var(--bp-consent-foreground) 28%, transparent);
+}
+@media (prefers-reduced-motion: reduce) {
+  button.bp-consent-reopen { transition: none; }
+}
 .bp-consent-actions [data-cancel] { grid-column: 1 / -1; }
 .bp-consent-notice :focus-visible,
-.bp-consent-reopen:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+button.bp-consent-reopen:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .bp-consent-notice[hidden],
-.bp-consent-reopen[hidden],
+button.bp-consent-reopen[hidden],
 .bp-consent-notice [hidden] { display: none; }
 @media (max-width: 48rem) {
   /* Keep both choices clear of Mintlify's fixed mobile branding control. */
   .bp-consent-notice {
     bottom: max(76px, env(safe-area-inset-bottom));
     max-height: calc(100dvh - 88px);
+  }
+  button.bp-consent-reopen {
+    bottom: max(76px, env(safe-area-inset-bottom));
   }
 }
