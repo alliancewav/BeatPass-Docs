@@ -795,6 +795,14 @@ html.dark button.bp-consent-reopen {
 .bp-consent-actions [data-choice]:hover {
   background: color-mix(in srgb, var(--bp-consent-foreground) 13%, transparent);
 }
+/* Pressed state (Dec 28, 2026): the consent choices were the only
+   controls in the system with no press feedback. They take the
+   motion system's press acknowledgement: the deepened tint lands on
+   the 65ms press duration while pressed. */
+.bp-consent-actions [data-choice]:active {
+  background: color-mix(in srgb, var(--bp-consent-foreground) 13%, transparent);
+  transition-duration: var(--bp-duration-press);
+}
 /* Cancel is the quiet tertiary: no fill, no border, its own full row. */
 .bp-consent-actions [data-cancel] {
   border: 1px solid transparent;
@@ -829,6 +837,10 @@ button.bp-consent-reopen {
 button.bp-consent-reopen:hover {
   background: color-mix(in srgb, var(--bp-consent-foreground) 5%, var(--bp-consent-background));
   border-color: color-mix(in srgb, var(--bp-consent-foreground) 28%, transparent);
+}
+button.bp-consent-reopen:active {
+  border-color: color-mix(in srgb, var(--bp-consent-foreground) 28%, transparent);
+  transition-duration: var(--bp-duration-press);
 }
 @media (prefers-reduced-motion: reduce) {
   button.bp-consent-reopen { transition: none; }
@@ -1146,7 +1158,9 @@ button.bp-back-to-top[hidden] {
   [data-component-item="context-menu-link-item"],
   [data-layout-item="theme-preference-menu-item"] {
     min-height: 44px;
-    padding: 10px 12px;
+    /* Axis correction (Dec 28, 2026): the app's ContextMenuButton is
+       12px block x 10px inline; the first pass had the axes swapped. */
+    padding: 12px 10px;
     gap: 12px;
     border-radius: var(--bp-radius-panel);
   }
