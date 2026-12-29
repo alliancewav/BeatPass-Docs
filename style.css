@@ -915,3 +915,98 @@ button.bp-consent-reopen[hidden],
     content: url("https://docs.beatpass.ca/assets/logo/mark-dark.svg");
   }
 }
+
+/* ==========================================================================
+   Desktop menus: the player context menu's language (Dec 28, 2026)
+   --------------------------------------------------------------------------
+   Founder directive: the desktop docs layout joins the design work,
+   matched to the web app's PLAYER CONTEXT MENU. App ground truth,
+   read from the player code: the context menu is the app's shared
+   Dialog in popover form (ContextDialogLayout, grouped) — a SOLID
+   paper surface (no glass) at the panel radius (12px) with the
+   superellipse corner shape and shadow-2xl; it anchors 2px from its
+   trigger with 16px viewport padding for shift/flip. Inside, the
+   grouped action list sits in an 8px gutter and its rows
+   (ContextMenuButton) are min-height 44px, padding 12px x 10px,
+   gap 12px, at the input radius, 14px text, hover bg-hover, pressed
+   bg-chip, colour changes over 100ms; group separators are hairlines
+   inset 12px with 4px of air. Sub-panels swap INSIDE the one surface
+   (AnimatePresence mode="wait"). Open/close motion is the app's
+   PopoverAnimation: opacity 0<->1 with a 5px rise, 125ms tween, both
+   directions, disabled under reduced motion.
+   Docs mapping (Mintlify's own menu factory, from the as-served
+   bundles): every desktop dropdown — header "More actions", the
+   language and tabs overflow menus, the context switcher, the page
+   actions ("Open in...") and the theme menu items — renders through
+   one shared popup, [data-component-item="menu-popup"] (the layout
+   hooks like more-menu-popup sit on the same element). The platform
+   already paints it solid at the 12px box radius with 6px anchor
+   offset; what it lacked was the app's row metrics, separator inset,
+   dialog shadow and popover motion. Those are applied below, scoped
+   to desktop widths: on small screens the platform turns menus into
+   bottom sheets with their own motion, which stays untouched.
+   Residues, honestly: the platform's 6px anchor offset is computed
+   by its positioning engine, so the visual gap is closed to the
+   app's 2px with a -4px margin on the popup (non-nested popups only;
+   the positioner math is untouched); item icons stay the platform's
+   16px (the app's grouped rows use its small icon size); submenus
+   open as a second surface, where the app swaps panels inside one —
+   the platform's menu structure cannot do the in-place swap from
+   CSS, so submenu popups simply receive the same treatment.
+   ========================================================================== */
+@media (min-width: 48rem) {
+  [data-component-item="menu-popup"],
+  [data-component-item="context-menu-popup"] {
+    padding: 8px;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  }
+  [data-component-item="menu-popup"]:not([data-nested])[data-side="bottom"],
+  [data-component-item="context-menu-popup"]:not([data-nested])[data-side="bottom"] { margin-top: -4px; }
+  [data-component-item="menu-popup"]:not([data-nested])[data-side="top"],
+  [data-component-item="context-menu-popup"]:not([data-nested])[data-side="top"] { margin-bottom: -4px; }
+  [data-component-item="menu-popup"]:not([data-nested])[data-side="inline-end"],
+  [data-component-item="context-menu-popup"]:not([data-nested])[data-side="inline-end"] { margin-inline-start: -4px; }
+  [data-component-item="menu-popup"]:not([data-nested])[data-side="inline-start"],
+  [data-component-item="context-menu-popup"]:not([data-nested])[data-side="inline-start"] { margin-inline-end: -4px; }
+  [data-component-item="menu-item"],
+  [data-component-item="menu-link-item"],
+  [data-component-item="menu-radio-item"],
+  [data-component-item="menu-checkbox-item"],
+  [data-component-item="context-menu-item"],
+  [data-component-item="context-menu-link-item"],
+  [data-layout-item="theme-preference-menu-item"] {
+    min-height: 44px;
+    padding: 10px 12px;
+    gap: 12px;
+    border-radius: var(--bp-radius-panel);
+  }
+  [data-component-item="menu-item"]:active,
+  [data-component-item="menu-link-item"]:active,
+  [data-component-item="menu-radio-item"]:active,
+  [data-component-item="menu-checkbox-item"]:active,
+  [data-component-item="context-menu-item"]:active,
+  [data-component-item="context-menu-link-item"]:active {
+    background-color: var(--surface-hover-base-strong);
+  }
+  [data-component-item="menu-separator"],
+  [data-component-item="context-menu-separator"] {
+    padding-block: 4px;
+  }
+  [data-component-item="menu-separator-line"],
+  [data-component-item="context-menu-separator-line"] {
+    margin-inline: 12px;
+  }
+}
+@media (min-width: 48rem) and (prefers-reduced-motion: no-preference) {
+  [data-component-item="menu-popup"],
+  [data-component-item="context-menu-popup"] {
+    transition: opacity 125ms ease, transform 125ms ease;
+  }
+  [data-component-item="menu-popup"][data-starting-style],
+  [data-component-item="menu-popup"][data-ending-style],
+  [data-component-item="context-menu-popup"][data-starting-style],
+  [data-component-item="context-menu-popup"][data-ending-style] {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+}
