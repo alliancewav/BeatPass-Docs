@@ -46,15 +46,15 @@ The BeatPass logo is a real brand asset: the blue gradient circle with the white
 
 ## Corner radius / concentric roundness (site-wide, Dec 28, 2026)
 
-The docs use the web app's radius language so moving between the app and the docs feels like one ecosystem. Source values are the app's production theme tokens, read live from open.beatpass.ca (`--be-button-radius: 8px`, `--be-input-radius: 8px`, `--be-panel-radius: 12px`) and the app's concentric rule (BeatPass UI Codex principle B.1.10): an element nested inside a container takes the container's radius minus the inset (4px); large group containers use a 20px curve with inner elements at 16px.
+The docs use the web app's radius language so moving between the app and the docs feels like one ecosystem. The app's theme tokens are only the base layer (`--be-button-radius: 8px`, `--be-input-radius: 8px`, `--be-panel-radius: 12px`). Its component CSS renders a layered system: workspace groups at 20px with rows at 16px, the navigation panel at 20px with links at 8px, the toolbar frame at 24px with inner chrome at 18px, player and queue panels at 24px, the tab dock at 32px with the current tab at 28px, sheets at 36px on their top corners, menus at 12px (20px for the account menu), input fields at a 12px field curve despite the 8px base token, and media grid cards at 16px with artwork at 12px or full round. Inner radii are derived by subtracting the actual inset, not by stepping down a generic scale. Panel-scale app surfaces also use continuous corners (`corner-shape: superellipse(1.4)`) where the browser supports them; matching the radius numbers with plain circular arcs still reads sharper than the app.
 
-Mintlify V2 derives its whole corner scale from one base token, `--mint-border-radius`. The docs set that base to the app's control radius and pin the box tokens to the app's panel and group values. Implementation: `style.css`, section "BeatPass concentric radius system" (the `--bp-radius-*` variables at the top of that section are the single source of truth).
+Mintlify V2 derives its corner scale from one base token, `--mint-border-radius`, plus its box tokens. The docs set the base to the app's shared small-control radius, pin standalone panels to the panel radius, cards to the app's media-card container radius, and frames to the group curve, and apply the app's superellipse corner shape to panel-scale surfaces under `@supports`. Implementation: `style.css`, section "BeatPass concentric radius system" (the `--bp-radius-*` variables at the top of that section are the single source of truth). Known Mintlify limits: its single base token also drives the search trigger, so the app's separate 12px field curve and pill-shaped header actions cannot be split out without unsupported selectors; Mintlify's borderless tab and step variants stay at 0 by design (rule below).
 
 | Docs token (style.css) | Value | App equivalent | Renders on |
 | --- | --- | --- | --- |
-| `--mint-border-radius` (base) | 8px | button / input radius | buttons, search field, sidebar items, chips, small controls |
-| `--corner-box-6` | 12px | panel radius | standalone images, accordions, tables |
-| `--corner-box-8` (`--card-radius`) | 12px | panel radius | cards, step items; an element inset inside derives to 8px |
+| `--mint-border-radius` (base) | 8px | generic button radius; navigation link radius | buttons, search trigger, sidebar items, chips, small controls |
+| `--corner-box-6` | 12px | panel radius | standalone panels, accordions, tables |
+| `--corner-box-8` (`--card-radius`) | 16px | media grid card container | cards, step items; an element inset inside derives to 12px, the app's artwork radius inside a 16px card |
 | `--corner-box-10` | 20px | group curve | frames; the framed image inside derives to 16px (20 − 4 inset) |
 | `--corner-8` | 12px | panel radius | tab list container |
 
@@ -62,7 +62,7 @@ Rules for the docs loop:
 
 - Never set ad-hoc radii in page MDX or per-component overrides; change the tokens in `style.css` only.
 - Tabs and steps render borderless in the V2 theme (underline tab bar, numbered rows), so their radius variables compute to 0 on those instances by design; the visible boxes are the tab panel and step content, which carry the card radius. Do not force radii onto the borderless variants.
-- If the app's theme radius values change, update this table and the `style.css` tokens in the same cycle.
+- If the app's theme tokens or component surface radii change, update this table and the `style.css` tokens in the same cycle.
 - The docs home hero is the framed studio photograph (visual hierarchy rule, below); its frame carries the `--corner-box-10` group radius above and there is no page-level hero override in CSS. The former `.bp-hero` measure for the brand-hero graphic was removed from `style.css` on Dec 28, 2026, with the graphic's hero placement.
 
 ## File rules
