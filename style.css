@@ -51,22 +51,13 @@
   --corner-box-10: var(--bp-radius-group);
 }
 
-/* Docs home hero (index.mdx): the brand-hero artwork is a wide 720x380
-   composition. Unconstrained it fills the wide-mode content column and
-   dwarfs the title block, so constrain it to a deliberate, centred measure
-   closer to the visual weight the app gives its studio-art illustrations. */
-.bp-hero {
-  max-width: 30rem;
-  margin-inline: auto;
-}
-.bp-hero img {
-  /* A definite width, not a percentage: Mintlify wraps content images in a
-     fit-content frame, so a percentage width collapses the artwork to the
-     SVG's 300px default instead of filling the hero measure. */
-  width: 30rem;
-  max-width: 100%;
-  height: auto;
-}
+/* Docs home hero (index.mdx): the hero is the framed studio photograph,
+   not a brand graphic (founder hierarchy ruling, Dec 28, 2026: real stock
+   imagery is the primary visual; brand graphics stay secondary). The photo
+   uses the standard Frame, whose radius comes from the --corner-box-10
+   group token above (20px outer, framed image derived at 16px), so it
+   needs no page-level override. The former .bp-hero measure for the
+   brand-hero graphic was removed with the graphic's hero placement. */
 
 /* Keep footer branding and appearance controls reachable at enlarged text sizes. */
 @media (max-width: 48rem) {
