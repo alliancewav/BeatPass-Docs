@@ -1176,12 +1176,24 @@
       "status": "active",
       "subject": "Achievement artwork: Viral Hit (real app glass achievement image)",
       "version": 1
+    },
+    {
+      "file": "assets/brand/achievements.json",
+      "id": "achievements-data",
+      "kind": "data",
+      "placements": [
+        "help/gamification/achievements/catalog"
+      ],
+      "provenance": "Canonical achievements wiki metadata, authored Dec 29, 2026 from the app's config/achievements.php (rarity, points) and achievement-copy.ts (names, descriptions), verified 42/42. Maintained through scripts/achievements-catalog.mjs; see BRAND-ASSETS.md, Achievement artwork section.",
+      "status": "active",
+      "subject": "Canonical per-achievement metadata (name, description, group, kind, counts, rarity tier, XP, artwork, anchor, table summary) — the single edit point for the Achievement Catalog's structured data",
+      "version": 1
     }
   ],
   "format": "SVG only, transparent background, no baked page background. One file serves dark and light themes. PNG exports are generated previews only and are never committed as source.",
   "naming": "brand-<subject>.svg, lowercase kebab-case. One asset per subject. No version suffixes in filenames; history lives in git.",
   "owner": "Muse (docs owner, founder grant Dec 25, 2026)",
   "purpose": "Single source of truth for every brand graphic on docs.beatpass.ca. Bulk actions (rename, move, re-export, audit, delete) must be driven from this file, never from ad-hoc file searches. If a file exists in assets/brand/ without an entry here, it is unregistered and must be registered or removed in the same commit that touches it.",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "version": 1
 }
