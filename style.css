@@ -423,9 +423,13 @@ button.bp-consent-reopen[hidden],
    ========================================================================== */
 @media (min-width: 48rem) {
   #header img[src*="assets/logo/light.svg"],
+  [data-layout-item="navbar"] img[src*="assets/logo/light.svg"],
   #header img[src*="assets/logo/dark.svg"],
+  [data-layout-item="navbar"] img[src*="assets/logo/dark.svg"],
   #sidebar img[src*="assets/logo/light.svg"],
-  #sidebar img[src*="assets/logo/dark.svg"] {
+  [data-layout-item="sidebar"] img[src*="assets/logo/light.svg"],
+  #sidebar img[src*="assets/logo/dark.svg"],
+  [data-layout-item="sidebar"] img[src*="assets/logo/dark.svg"] {
     height: 2rem;
   }
 }
