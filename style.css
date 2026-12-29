@@ -432,6 +432,44 @@ button.bp-consent-reopen[hidden],
   }
 }
 
+/* Mobile: the reopen control becomes an icon-only button (founder
+   directive, Dec 28, 2026: the text chip is distracting on a phone).
+   It takes the app's round-action form: a 44px circle with the glass
+   panel treatment it already carries above, and a shield glyph drawn
+   in currentColor through a mask, so it follows the theme foreground
+   in both themes. The button's text is collapsed with font-size: 0,
+   NOT removed: the text content stays in the accessibility tree, so
+   the control's accessible name remains "Privacy preferences".
+   Desktop keeps the text chip from the rules above. */
+@media (max-width: 48rem) {
+  button.bp-consent-reopen {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    min-height: 44px;
+    padding: 0;
+    border-radius: 9999px;
+    font-size: 0;
+    line-height: 0;
+  }
+  button.bp-consent-reopen::before {
+    content: "";
+    width: 22px;
+    height: 22px;
+    background: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5 20 5.5v6c0 5.2-3.4 8.9-8 11-4.6-2.1-8-5.8-8-11v-6L12 2.5Z'/%3E%3C/svg%3E") center / contain no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2.5 20 5.5v6c0 5.2-3.4 8.9-8 11-4.6-2.1-8-5.8-8-11v-6L12 2.5Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+}
+@supports (corner-shape: superellipse(1.4)) {
+  /* The icon button is a circle, not a panel: keep it a true circle
+     where the panel superellipse rule above would otherwise apply. */
+  @media (max-width: 48rem) {
+    button.bp-consent-reopen { corner-shape: round; }
+  }
+}
+
 /* ==========================================================================
    Site logo: new BeatPass identity (founder-directed, Dec 28, 2026)
    --------------------------------------------------------------------------
