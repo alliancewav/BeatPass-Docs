@@ -283,6 +283,73 @@
   }
 }
 
+/* ==========================================================================
+   Mobile: the header floats (founder directive, Dec 28, 2026)
+   --------------------------------------------------------------------------
+   The founder asked for the app's floating FORM, not just its glass
+   material: at mobile widths the bar now detaches from the viewport
+   edges. The header element takes a top offset and side insets (it
+   keeps the platform's position: sticky, so it still pins on scroll,
+   floating over the page), a full hairline border, and the 32px
+   radius of the app's floating page navigation, over the dock glass
+   from the section above. Structural notes:
+   - The navbar row's own bottom border would draw a straight chord
+     across the floating bar's rounded bottom corners, so it is
+     neutralised at mobile widths; the header's border frames the
+     float instead. (The tabs row is hidden at phone widths; where it
+     shows, its top border stays as the internal row divider.)
+   - Anchor clearance: the platform scrolls targets to
+     var(--header-height) + 1rem. The 10px top offset spends 10px of
+     that 1rem, leaving 6px, so anchored headings still clear the bar.
+   - The phone-nav sheet (mounted inside the header while the menu is
+     open, absolute at top-full) hangs below the bar as its own
+     floating card: an 8px gap, a 24px radius, the same dock glass and
+     shadow. Its platform height (100dvh - 100%) assumed the bar sits
+     at the viewport top, so it is shortened by the float offset plus
+     the gap to keep its footer on screen.
+   Desktop is untouched: every rule here is inside the 48rem query.
+   ========================================================================== */
+@media (max-width: 48rem) {
+  header[data-layout-item="header"] {
+    --bp-float-top: 10px;
+    --bp-float-gap: 8px;
+    top: var(--bp-float-top);
+    margin: var(--bp-float-top) 10px 0;
+    border: 1px solid rgb(23 23 23 / 0.09);
+    border-radius: 32px;
+  }
+  html.dark header[data-layout-item="header"] {
+    border-color: rgb(245 245 245 / 0.09);
+  }
+  header[data-layout-item="header"] [data-layout-item="navbar"] {
+    border-bottom-color: transparent;
+  }
+  header[data-layout-item="header"] [data-layout-item="phone-nav"] {
+    margin-top: var(--bp-float-gap);
+    height: calc(100dvh - 100% - var(--bp-float-top) - var(--bp-float-gap));
+    border: 1px solid rgb(23 23 23 / 0.09);
+    border-radius: 24px;
+    background-color: rgb(252 254 255 / 0.95);
+    -webkit-backdrop-filter: saturate(1.7) blur(18px);
+    backdrop-filter: saturate(1.7) blur(18px);
+    box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 5px 22px rgb(0 0 0 / 0.14);
+  }
+  html.dark header[data-layout-item="header"] [data-layout-item="phone-nav"] {
+    border-color: rgb(245 245 245 / 0.09);
+    background-color: rgb(10 10 10 / 0.95);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  @media (max-width: 48rem) {
+    header[data-layout-item="header"] [data-layout-item="phone-nav"] {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      background-color: #FCFEFF;
+    }
+    html.dark header[data-layout-item="header"] [data-layout-item="phone-nav"] { background-color: #0A0A0A; }
+  }
+}
+
 /* The app's chrome actions are pills: its toolbar and player buttons sit
    at a 999px radius. The navbar's primary CTA is the one docs chrome
    action with a documented V2 hook; give it the same shape. */
