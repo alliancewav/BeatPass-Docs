@@ -102,20 +102,35 @@
    palette, using Mintlify V2's documented hooks ([data-layout-item],
    [data-component-item]): V2 renders none of the V1 layout IDs, and its
    built-in styles sit in cascade layers, so these unlayered rules win on
-   any element they match. If the platform paints one of these surfaces
-   on an inner wrapper instead, the matching rule is inert rather than
-   broken; both surfaces are flagged for the live-browser pass.
+   any element they match.
+   Diagnosis (Dec 28, 2026, from the rendered markup, the platform
+   stylesheet and the search-modal bundle): the sticky bar is painted by
+   the <header data-layout-item="header"> element itself, through its
+   bg-surface-main-surface-0 utility (background-color:
+   var(--surface-main-surface-0), in @layer utilities). No child paints
+   the bar: the navbar and tabs children carry only borders, and the
+   other bg-* classes inside the header belong to small controls. The
+   header rules below are therefore anchored to that exact element with
+   element-qualified specificity (header[data-layout-item="header"]),
+   which beats the single-class utility under any layer or order
+   assumption. (The first live check of the plainer selectors also ran
+   while the Mintlify deploy was still rolling out: the custom CSS the
+   origin served changed between two fetches minutes apart.)
    Page tones: #FCFEFF light, #0A0A0A dark (docs.json background.color).
    ========================================================================== */
 @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
   /* The sticky header region (banner + navbar): the docs analogue of the
-     app's floating top chrome, at every width. */
-  [data-layout-item="header"] {
+     app's floating top chrome, at every width. The glass sits on the
+     <header> element itself: it is the element that paints the bar (see
+     the diagnosis above), so the translucent tone and the backdrop
+     filter are declared on it directly, replacing the opaque
+     surface-main-surface-0 utility colour. */
+  header[data-layout-item="header"] {
     background-color: rgb(252 254 255 / 0.8);
     -webkit-backdrop-filter: blur(20px) saturate(1.45);
     backdrop-filter: blur(20px) saturate(1.45);
   }
-  html.dark [data-layout-item="header"] {
+  html.dark header[data-layout-item="header"] {
     background-color: rgb(10 10 10 / 0.72);
   }
   /* The search palette surface, at the app's overlay glass recipe
@@ -130,13 +145,13 @@
   }
 }
 @media (prefers-reduced-transparency: reduce) {
-  [data-layout-item="header"],
+  header[data-layout-item="header"],
   [data-component-item="command-popup"] {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
-  [data-layout-item="header"] { background-color: #FCFEFF; }
-  html.dark [data-layout-item="header"] { background-color: #0A0A0A; }
+  header[data-layout-item="header"] { background-color: #FCFEFF; }
+  html.dark header[data-layout-item="header"] { background-color: #0A0A0A; }
   [data-component-item="command-popup"] { background-color: #ffffff; }
   html.dark [data-component-item="command-popup"] { background-color: #262626; }
 }
