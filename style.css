@@ -290,6 +290,39 @@
   border-radius: 9999px;
 }
 
+/* ==========================================================================
+   Mobile menu motion: the phone nav arrives like the app's menus
+   --------------------------------------------------------------------------
+   Diagnosis (Dec 28, 2026, from the platform's index bundle and theme
+   slots): below 47rem the hamburger ([data-layout-item=
+   "phone-nav-trigger"]) toggles a panel that React mounts INSIDE the
+   header, only while open: <div id="phone-nav"
+   data-layout-item="phone-nav" class="absolute inset-x-0 top-full
+   h-[calc(100dvh-100%)] flex flex-col overflow-clip
+   bg-surface-main-surface-0">. The platform puts no transition on it,
+   so the menu snapped in. A CSS animation runs on mount, which covers
+   the OPEN: the panel fades and settles down from its anchor on the
+   app's motion tokens (opacity on the standard duration, travel on
+   the 320ms morph ease), the way the app's menus and sheets arrive.
+   The CLOSE cannot be smoothed from CSS: the platform unmounts the
+   panel the moment its state flips and exposes no closing hook or
+   ending-style attribute to transition against, so close stays
+   instant until the platform offers one. The tablet-width trigger
+   (47-63.875rem) opens a Base UI drawer, a different component with
+   its own motion machinery; it is not touched here. Reduced motion
+   gets no animation.
+   ========================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  [data-layout-item="phone-nav"] {
+    transform-origin: top center;
+    animation: bp-phone-nav-arrive var(--bp-duration-morph) var(--bp-ease-morph) both;
+  }
+}
+@keyframes bp-phone-nav-arrive {
+  from { opacity: 0; transform: translateY(-10px) scale(0.995); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
 /* Docs home hero (index.mdx): the hero is the framed studio photograph,
    not a brand graphic (founder hierarchy ruling, Dec 28, 2026: real stock
    imagery is the primary visual; brand graphics stay secondary). The photo
