@@ -126,12 +126,14 @@
      filter are declared on it directly, replacing the opaque
      surface-main-surface-0 utility colour. */
   header[data-layout-item="header"] {
-    background-color: rgb(252 254 255 / 0.8);
-    -webkit-backdrop-filter: blur(20px) saturate(1.45);
-    backdrop-filter: blur(20px) saturate(1.45);
+    /* The app's frosted chrome recipe, exact (Dec 28, 2026): paper
+       0.58 light / 0.66 dark under blur(23px) saturate(145%). */
+    background-color: rgb(252 254 255 / 0.58);
+    -webkit-backdrop-filter: blur(23px) saturate(1.45);
+    backdrop-filter: blur(23px) saturate(1.45);
   }
   html.dark header[data-layout-item="header"] {
-    background-color: rgb(10 10 10 / 0.72);
+    background-color: rgb(10 10 10 / 0.66);
   }
   /* The search palette surface, at the app's overlay glass recipe
      (paper 0.88 under blur(23px) saturate(145%)). Diagnosis (Dec 28,
@@ -152,7 +154,8 @@
     backdrop-filter: blur(23px) saturate(1.45);
   }
   html.dark [data-component-item="command-viewport"] [data-component-item="command-popup"] {
-    background-color: rgb(10 10 10 / 0.82);
+    /* The app's overlay glass token is 0.88 in BOTH themes. */
+    background-color: rgb(10 10 10 / 0.88);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
@@ -203,15 +206,19 @@
     backdrop-filter: blur(23px) saturate(1.45) !important;
   }
   html.dark [data-component-item="command-popup"] {
-    background-color: rgb(10 10 10 / 0.82) !important;
+    background-color: rgb(10 10 10 / 0.88) !important;
   }
+  /* The app's search pill recipe, exact: paper 0.87 in both themes
+     under blur(20px) with NO saturation step (the app's search control
+     declares blur only). The docs paper tones stand in for the app's
+     paper token in each theme. */
   [data-component-item="button"][data-layout-item="search-entry"] {
-    background-color: rgb(255 255 255 / 0.88);
-    -webkit-backdrop-filter: blur(20px) saturate(1.45);
-    backdrop-filter: blur(20px) saturate(1.45);
+    background-color: rgb(252 254 255 / 0.87);
+    -webkit-backdrop-filter: blur(20px);
+    backdrop-filter: blur(20px);
   }
   html.dark [data-component-item="button"][data-layout-item="search-entry"] {
-    background-color: rgb(38 38 38 / 0.85);
+    background-color: rgb(10 10 10 / 0.87);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
@@ -302,7 +309,7 @@
       backdrop-filter: blur(20px);
     }
     html.dark [data-component-item="button"][data-layout-item="search-entry"] {
-      background-color: rgb(38 38 38 / 0.87);
+      background-color: rgb(10 10 10 / 0.87);
     }
   }
 }
@@ -639,9 +646,12 @@ html.dark .bp-media-dark.bp-media-desktop { display: block; }
    floating chrome (tab dock, mobile search pill, desktop nav) is glass:
    a near-opaque paper floor with backdrop blur and saturation, plus
    solid-paper fallbacks where blur is unsupported or reduced
-   transparency is preferred. The consent surfaces below adopt that
-   recipe at blur(20px) saturate(1.45) over translucent panel tones,
-   with the same fallbacks; the solid tones stay the base layer.
+   transparency is preferred. The app's cookie notice itself is SOLID
+   paper; the docs consent keeps glass by design decision, so it takes
+   the app's frosted chrome recipe exactly (Dec 28, 2026): paper 0.58
+   light / 0.66 dark under blur(23px) saturate(145%), over the docs'
+   own panel tones (the dark tone stays the lifted #262626), with the
+   same fallbacks; the solid tones stay the base layer.
    Founder fix, Dec 28, 2026: the reopen control read as a black pill
    floating over the page, disconnected from the docs UI. Three causes:
    its surfaces were set to the page background colours themselves (pure
@@ -700,13 +710,13 @@ html.dark button.bp-consent-reopen {
 @supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
   .bp-consent-notice,
   button.bp-consent-reopen {
-    --bp-consent-background: rgb(255 255 255 / 0.88);
-    -webkit-backdrop-filter: blur(20px) saturate(1.45);
-    backdrop-filter: blur(20px) saturate(1.45);
+    --bp-consent-background: rgb(255 255 255 / 0.58);
+    -webkit-backdrop-filter: blur(23px) saturate(1.45);
+    backdrop-filter: blur(23px) saturate(1.45);
   }
   html.dark .bp-consent-notice,
   html.dark button.bp-consent-reopen {
-    --bp-consent-background: rgb(38 38 38 / 0.85);
+    --bp-consent-background: rgb(38 38 38 / 0.66);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
