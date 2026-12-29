@@ -10,12 +10,10 @@
       ],
       "id": "brand-hero",
       "kind": "hero",
-      "placements": [
-        "index"
-      ],
-      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "placements": [],
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo. Removed from the docs home Dec 28, 2026 under the founder's visual hierarchy ruling (the home hero is the studio-corner photograph; brand graphics stay secondary to stock imagery, and a page never carries a graphic and a photo). Retained unplaced in the library; any future use is at secondary, section scale only, never as a hero over photography.",
       "status": "active",
-      "subject": "Docs home hero: sleeve trio with waveform front, iridescent disc, coral spark",
+      "subject": "Sleeve trio with waveform front, iridescent disc, coral spark (former docs home hero, unplaced since Dec 28, 2026)",
       "version": 1
     },
     {

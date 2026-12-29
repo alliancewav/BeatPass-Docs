@@ -63,7 +63,7 @@ Rules for the docs loop:
 - Never set ad-hoc radii in page MDX or per-component overrides; change the tokens in `style.css` only.
 - Tabs and steps render borderless in the V2 theme (underline tab bar, numbered rows), so their radius variables compute to 0 on those instances by design; the visible boxes are the tab panel and step content, which carry the card radius. Do not force radii onto the borderless variants.
 - If the app's theme radius values change, update this table and the `style.css` tokens in the same cycle.
-- The docs home hero is constrained by the `.bp-hero` measure in the same file (30rem, centred; the image carries a definite 30rem width because Mintlify's fit-content image frame collapses percentage widths to the SVG default 300px).
+- The docs home hero is the framed studio photograph (visual hierarchy rule, below); its frame carries the `--corner-box-10` group radius above and there is no page-level hero override in CSS. The former `.bp-hero` measure for the brand-hero graphic was removed from `style.css` on Dec 28, 2026, with the graphic's hero placement.
 
 ## File rules
 
@@ -84,7 +84,7 @@ Rules for the docs loop:
 
 Placement is editorial, not decoration. Every graphic must earn its place:
 
-- **One hero, one home.** The hero graphic belongs on the docs home only, large and borderless, above or beside the page's main heading. No other page gets a hero treatment.
+- **Photography leads, graphics support (founder ruling, Dec 28, 2026).** On the home page, the hero image is the actual imagery — the studio-corner stock photograph, framed at the opening — not a graphics asset. Brand graphics must remain secondary to stock imagery: they are supporting, section-scale visuals, and they never take the hero position from a photograph, on the home page or anywhere else. The `brand-hero` graphic is therefore not placed on the home page at all (a page never carries a graphic and a photo; see imagery system R8). No page gets a graphic hero treatment.
 - **Section graphics belong on section landing pages that have no screenshot figures of their own** (Getting Started, Earnings, Contact Support, Developer overview, Release Notes). If a page already shows the product through figures or screenshots, a brand graphic there is noise — do not add one.
 - **Never inside cards, columns, tabs or callouts.** A graphic squeezed into a layout cell always looks wrong. Graphics sit in the page flow, full content width or centred at their natural size.
 - **No `<Frame>` around brand graphics.** Frames are for screenshots and media that need a border or caption. Brand art is borderless by design.
@@ -176,17 +176,18 @@ Rules that follow from the jobs:
 - **L2. A screenshot is never decoration.** If the reader does not need to recognise the screen to complete the task, there is no figure. Conversely, a step that names a screen the reader must find gets a figure if one exists in the catalog; if none exists, that is a capture-queue item, not a reason to substitute a photo or graphic.
 - **L3. A brand graphic never instructs.** It carries no information the reader needs. Removing it must not make the page harder to follow, only less recognisable.
 - **L4. A photo never instructs and never identifies a section.** It sets a scene at a structural moment. A photo that could be swapped for any other moody studio shot without changing the page is filler and fails (see failure mode A1).
+- **L6. Hierarchy: photography outranks graphics (founder ruling, Dec 28, 2026).** Real stock imagery is the primary visual layer; brand graphics are secondary and supporting. On the home page the hero is the photograph, full stop. A brand graphic never occupies a hero position, never sits above a photo, and never shares a page with one (R8). Graphics lead only on pages that carry no photography (section landings, support, developer overview).
 - **L5. No visual is the correct answer when:** the page is reference/API (lookup density wins), policy/legal (tone and precision win), a short page (< ~40 lines) that already ends in a clear action, a page whose opening is a screenshot figure and whose length is under ~120 lines, or any page where the only candidate visual would repeat a job already done on that page.
 
 ## 2. Page archetypes: allowed layers, counts, placement, bans
 
 Archetype is decided by path first, then by page shape. A page has exactly one archetype.
 
-### 2.1 Root landing (`index.mdx`) — the only hero page
-- Allowed: 1 brand hero + 1 photo. Max visuals: **2**.
-- Placement: hero at the opening (before or beside the main heading, borderless, large); photo as a single immersive band after the destination cards and before the first how-to section.
-- Banned: screenshot figures (the home orients, it does not instruct), a second graphic, a second photo, any visual inside the cards/tabs.
-- Current state: compliant (hero line 10, photo band line 26), but the two visuals sit 16 lines apart with only a card grid between them — the tightest spacing allowed anywhere on the site; do not tighten further, and do not add anything visual above the fold beyond these two.
+### 2.1 Root landing (`index.mdx`) — the only hero page, and the hero is the photograph
+- Allowed: 1 photo (the hero). Max visuals: **1**.
+- Placement: the photo, framed with its credit caption, at the opening after the intro paragraph, at full content width — the primary visual weight of the first screen. The destination cards follow it; the quick-start Steps, audience Tabs and support card keep their order after that.
+- Banned: brand graphics anywhere on this page (hierarchy rule L6: graphics stay secondary to stock imagery, and R8 bars a graphic and a photo on one page), screenshot figures (the home orients, it does not instruct), a second photo, any visual inside the cards/tabs.
+- Current state: compliant. The studio-corner photo became the hero on Dec 28, 2026, under the founder's hierarchy ruling; the brand-hero graphic's hero placement (earlier the same day: centred 30rem measure, photo demoted to a mid-page band) was removed entirely, because any on-page placement for the graphic either competed with the photo or broke R8.
 
 ### 2.2 Section landing (any `*/index.mdx` that heads a nav group: Help home, Getting Started, Earnings, Uploading, Analytics, Legal, Troubleshooting, Producer Program, etc.)
 - Allowed: **either** 1 brand graphic (opening identity) **or** the section's screenshot figures, and in one defined exception both (below). Max visuals: **1 non-screenshot visual**; screenshot figures per §2.4 rhythm rules.
@@ -232,7 +233,7 @@ Measured in rendered reading order, not source imports.
 
 - **R1. Minimum text between visuals:** at least one full prose paragraph **and** one structural element (a `##` section, a Steps block, or ~25 source lines) between any two visuals. Two visuals separated only by a heading, a card grid, or a caption fail.
 - **R2. No adjacent figures:** two screenshot figures may never render within the same step sequence without the step text that each one instructs between them. Reviewed Dec 28, 2026: no live violation exists. The closest case, `help/uploading/upload-page`, places its two declaration figures in separate Tabs of one Tabs block, which is the R7 parallel pattern, not stacking; `help/downloads-and-licensing/how-downloads-work` separates its two figures by a paragraph and a section heading, one per section. The rule stands as the test for future edits.
-- **R3. Opening rule:** a page gets **one** opening visual at most — the first visual element in the first screen. It is, by archetype: hero (root), brand graphic (landing/support/developer overview), screenshot figure (figure-led task guide), or nothing (reference, legal, listing, release entries). A photo is an opening visual only on a page with no figure and no graphic (standing example: `help/uploading/index`).
+- **R3. Opening rule:** a page gets **one** opening visual at most — the first visual element in the first screen. It is, by archetype: photo hero (root landing), brand graphic (landing/support/developer overview), screenshot figure (figure-led task guide), or nothing (reference, legal, listing, release entries). A photo is an opening visual only on a page with no figure and no graphic (standing examples: the root landing's hero photo; `help/uploading/index`).
 - **R4. Closing rule:** no visual in the final section of a page unless it instructs the final step. Pages end on text, a next-step card, or the NeedHelp section — never on decoration. (Photos at a *late* section break are allowed under §2.3 only when at least one full section follows them; producer-guide complies, its photo is followed by two sections.)
 - **R5. Figure-led pages:** if a page's opening is a screenshot figure, no graphic or photo may appear in the first two sections. A photo may join later only under §2.3's length test and only at a section break.
 - **R6. Graphic-led pages:** if a page opens with a brand graphic, the first screenshot figure must wait until after the first full section (the §2.2 exception test).
@@ -246,7 +247,7 @@ Measured in rendered reading order, not source imports.
 Ask in order; stop at the first yes.
 
 1. **Is a screen named that the reader must recognise or act on?** → Screenshot figure. Find it in `audit/media-catalog.json`. Exists → place beside the naming step. Missing → file a capture-queue item (workshop pipeline); place nothing meanwhile.
-2. **Is this page the opening door of a section** (root, landing, support, developer overview) **and does it carry no opening figure?** → Brand graphic for that section. Exists in inventory → place at top per §2. Only if the section has no asset → §6 production rules.
+2. **Is this page the opening door of a section** (landing, support, developer overview — the root landing is excluded; its opening visual is the hero photo, per L6) **and does it carry no opening figure?** → Brand graphic for that section. Exists in inventory → place at top per §2. Only if the section has no asset → §6 production rules.
 3. **Is the page a long task guide (> 120 lines or ≥ 4 sections) with a genuine section break where the reader's attention needs a rest, and no visual in the surrounding two sections?** → Photo, sourced per §6 taste rules, placed at that break in a Frame with credit.
 4. **None of the above?** → No visual. Record "reviewed, no visual warranted" in the cycle's imagery map so the page is not re-litigated next cycle.
 
@@ -257,7 +258,7 @@ Named failure modes. Each maps to a fix; if none applies, the visual is probably
 - **A2 Job collision.** Two visuals on one page do the same job (two identity graphics; a photo beside a figure both "showing the studio/product"). *Fix: keep the one whose job the page needs more; remove or relocate the other.*
 - **A3 Stacked visuals.** Two visuals with less than R1's minimum text between them (any two figures in one step sequence; a hero-then-photo with only cards between is the borderline form). *Fix: separate by a full section, move one to its step, or cut one.*
 - **A4 Opening competition.** A graphic or photo shares the first screen with a screenshot figure, so the reader cannot tell whether the page is about identity, atmosphere, or a task. *Fix: the figure wins on task pages, the graphic wins on landings; the loser moves past the second section or leaves.*
-- **A5 Two heroes.** Hero treatment (large, opening, borderless) anywhere except the root landing, or two large visuals on one page. *Fix: demote to section size or remove.*
+- **A5 Two heroes.** Hero treatment (large, opening) given to a brand graphic anywhere — the only hero on the site is the root landing's photograph — or two large visuals on one page. *Fix: demote to section size or remove.*
 - **A6 Framed graphic / borderless screenshot.** A brand graphic inside a `<Frame>`, card, column, tab or callout (boxed identity art always looks like a screenshot that failed to load); or a screenshot/photo without its Frame and caption. *Fix: re-embed in the layer's correct form.*
 - **A7 Tone clash.** The visual's register fights the page: bright daylight photo on a dark product page, playful graphic on a legal page, marketing photo inside API reference. *Fix: replace per §6 taste rules or remove; on legal/reference the answer is removal.*
 - **A8 Stock recognisability.** A photo a reader has seen as another site's hero, or a top-of-search Pexels result. *Fix: replace with a deep cut or remove; log the rejected id in the photo inventory as rejected so it is never re-picked.*
