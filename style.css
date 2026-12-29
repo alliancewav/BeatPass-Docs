@@ -251,3 +251,35 @@ button.bp-consent-reopen[hidden],
     bottom: max(76px, env(safe-area-inset-bottom));
   }
 }
+
+/* ==========================================================================
+   Site logo: new BeatPass identity (founder-directed, Dec 28, 2026)
+   --------------------------------------------------------------------------
+   Desktop keeps the full wide lockup from docs.json (assets/logo/light.svg
+   is the Obsidian lockup on the light theme, assets/logo/dark.svg the
+   White lockup on the dark theme). Mintlify has no mobile logo variant,
+   so below 48rem the logo images are swapped to the standalone mark with
+   the CSS content property, keeping the same theme pairing
+   (mark-light.svg = Obsidian mark for the light theme, mark-dark.svg =
+   White mark for the dark theme). The lockup is lifted to 2rem tall in
+   the header and sidebar on desktop so the wordmark stays legible; the
+   mark keeps the platform height, where its 787:524 shape reads clearly.
+   Logo artwork is the official brand package only: never redrawn or
+   recoloured (see assets/brand/BRAND-ASSETS.md).
+   ========================================================================== */
+@media (min-width: 48rem) {
+  #header img[src*="assets/logo/light.svg"],
+  #header img[src*="assets/logo/dark.svg"],
+  #sidebar img[src*="assets/logo/light.svg"],
+  #sidebar img[src*="assets/logo/dark.svg"] {
+    height: 2rem;
+  }
+}
+@media (max-width: 47.999rem) {
+  img[src*="assets/logo/light.svg"] {
+    content: url("https://docs.beatpass.ca/assets/logo/mark-light.svg");
+  }
+  img[src*="assets/logo/dark.svg"] {
+    content: url("https://docs.beatpass.ca/assets/logo/mark-dark.svg");
+  }
+}
