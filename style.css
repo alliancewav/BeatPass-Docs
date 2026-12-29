@@ -372,6 +372,29 @@
     border-color: rgb(245 245 245 / 0.09);
     background-color: rgb(10 10 10 / 0.95);
   }
+  /* Geometry lock while the phone menu is open (founder fix, Dec 28,
+     2026). Diagnosis, from the platform's as-served index bundle: the
+     panel itself is absolutely positioned inside the header and cannot
+     move the bar, but the open effect locks page scroll
+     (overflow: hidden + scrollbar-gutter on <html>) and, on
+     iOS/iPadOS only, rewrites the header's inline style to
+     position: fixed with inset-inline: 0. That inline rewrite drops
+     the float's top offset and side insets, so the bar visibly shifts
+     on iPhone/iPad the moment the menu opens. The lock below pins the
+     header's border box to exactly its closed-state geometry for as
+     long as the panel exists in the header (:has), on every engine:
+     for the platform's sticky header the top/left/right values act as
+     stick constraints the floated bar already satisfies, and for the
+     iOS fixed header the !important declarations outrank the inline
+     style the platform sets. The panel keeps its floating-card
+     treatment, its open animation, and its height compensation. */
+  header[data-layout-item="header"]:has([data-layout-item="phone-nav"]) {
+    top: var(--bp-float-top) !important;
+    left: 10px !important;
+    right: 10px !important;
+    margin-top: 0 !important;
+    margin-inline: 0 !important;
+  }
 }
 @media (prefers-reduced-transparency: reduce) {
   @media (max-width: 48rem) {
