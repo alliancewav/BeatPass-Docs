@@ -1194,3 +1194,212 @@ button.bp-back-to-top[hidden] {
     transform: translateY(5px);
   }
 }
+
+/* ==========================================================================
+   Achievements wiki: rarity colour system + entry plates (Dec 29, 2026).
+
+   The tier tokens are the web app's own owner-authorized rarity palette
+   (progress-achievements-section.tsx, rarityPalette): the docs chips wear
+   the exact app colours so a badge reads the same way in the app and in
+   the wiki. Chips follow the app's rendering: background at f0 alpha in
+   light / e6 in dark, border at b3, and the text label stays the
+   non-colour cue (the app's stated rationale). Measured contrast of chip
+   text on chip background, composited over the docs page tones
+   (#FCFEFF light / #0A0A0A dark): Common 9.53 / 10.25, Rare 7.22 / 8.50,
+   Epic 7.45 / 8.88, Legendary 6.42 / 9.62 (light / dark) — every pairing
+   clears 4.5:1. The --bp-tier-N-accent values are mid-tones derived from
+   the same four families (slate / blue / purple / orange); accents are
+   decoration only (plate tints, artwork shadows, chapter dots) and never
+   carry text. The system is recorded in BRAND-ASSETS.md, "Rarity colour
+   system". Markup comes from scripts/achievements-catalog.mjs; the
+   classes below are used by the Achievement Catalog, the Achievements
+   guide and the Rarity Tiers page only.
+   ========================================================================== */
+:root {
+  --bp-tier-1-bg: #f1f5f9f0;
+  --bp-tier-1-ink: #334155;
+  --bp-tier-1-border: #cbd5e1b3;
+  --bp-tier-1-accent: #64748b;
+  --bp-tier-2-bg: #dbeafef0;
+  --bp-tier-2-ink: #1e40af;
+  --bp-tier-2-border: #93c5fdb3;
+  --bp-tier-2-accent: #2563eb;
+  --bp-tier-3-bg: #f3e8fff0;
+  --bp-tier-3-ink: #6b21a8;
+  --bp-tier-3-border: #d8b4feb3;
+  --bp-tier-3-accent: #9333ea;
+  --bp-tier-4-bg: #ffedd5f0;
+  --bp-tier-4-ink: #9a3412;
+  --bp-tier-4-border: #fdba74b3;
+  --bp-tier-4-accent: #ea580c;
+  --bp-ach-surface: #ffffff;
+  --bp-ach-xp-ink: #171717;
+  --bp-ach-xp-border: rgb(23 23 23 / 0.22);
+  --bp-ach-xp-bg: rgb(23 23 23 / 0.04);
+}
+html.dark {
+  --bp-tier-1-bg: #1e293be6;
+  --bp-tier-1-ink: #cbd5e1;
+  --bp-tier-1-border: #475569b3;
+  --bp-tier-1-accent: #94a3b8;
+  --bp-tier-2-bg: #172554e6;
+  --bp-tier-2-ink: #93c5fd;
+  --bp-tier-2-border: #1d4ed8b3;
+  --bp-tier-2-accent: #60a5fa;
+  --bp-tier-3-bg: #3b0764e6;
+  --bp-tier-3-ink: #d8b4fe;
+  --bp-tier-3-border: #7e22ceb3;
+  --bp-tier-3-accent: #c084fc;
+  --bp-tier-4-bg: #431407e6;
+  --bp-tier-4-ink: #fdba74;
+  --bp-tier-4-border: #c2410cb3;
+  --bp-tier-4-accent: #fb923c;
+  --bp-ach-surface: #171717;
+  --bp-ach-xp-ink: #f5f5f5;
+  --bp-ach-xp-border: rgb(245 245 245 / 0.24);
+  --bp-ach-xp-bg: rgb(255 255 255 / 0.05);
+}
+/* Tier modifiers: one class sets the tier's tokens for the element and
+   everything inside it (chip, plate, thumbnail, chapter dot). */
+.bp-tier--1 { --tier-bg: var(--bp-tier-1-bg); --tier-ink: var(--bp-tier-1-ink); --tier-border: var(--bp-tier-1-border); --tier-accent: var(--bp-tier-1-accent); }
+.bp-tier--2 { --tier-bg: var(--bp-tier-2-bg); --tier-ink: var(--bp-tier-2-ink); --tier-border: var(--bp-tier-2-border); --tier-accent: var(--bp-tier-2-accent); }
+.bp-tier--3 { --tier-bg: var(--bp-tier-3-bg); --tier-ink: var(--bp-tier-3-ink); --tier-border: var(--bp-tier-3-border); --tier-accent: var(--bp-tier-3-accent); }
+.bp-tier--4 { --tier-bg: var(--bp-tier-4-bg); --tier-ink: var(--bp-tier-4-ink); --tier-border: var(--bp-tier-4-border); --tier-accent: var(--bp-tier-4-accent); }
+.bp-ach-hero--1, .bp-ach-thumb--1, .bp-dot--1 { --tier-accent: var(--bp-tier-1-accent); }
+.bp-ach-hero--2, .bp-ach-thumb--2, .bp-dot--2 { --tier-accent: var(--bp-tier-2-accent); }
+.bp-ach-hero--3, .bp-ach-thumb--3, .bp-dot--3 { --tier-accent: var(--bp-tier-3-accent); }
+.bp-ach-hero--4, .bp-ach-thumb--4, .bp-dot--4 { --tier-accent: var(--bp-tier-4-accent); }
+
+/* The rarity chip: the app's pill, diamond mark included. */
+.bp-tier {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border: 1px solid var(--tier-border);
+  border-radius: 9999px;
+  background: var(--tier-bg);
+  color: var(--tier-ink);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+.bp-tier::before {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 1.5px;
+  background: currentColor;
+  transform: rotate(45deg);
+}
+/* The XP chip: deliberately neutral, so the tier chip carries the colour. */
+.bp-ach-xp {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border: 1px solid var(--bp-ach-xp-border);
+  border-radius: 9999px;
+  background: var(--bp-ach-xp-bg);
+  color: var(--bp-ach-xp-ink);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.35;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+/* The entry plate: the artwork leads, on a tier-tinted panel in the
+   site's group radius (20px) with the superellipse corner shape. The
+   glass artwork keeps its transparency; its shadow follows the piece's
+   own silhouette in the tier accent instead of boxing it in. */
+.bp-ach-hero {
+  margin: 14px 0 24px;
+  padding: 30px 24px 24px;
+  text-align: center;
+  border: 1px solid color-mix(in srgb, var(--tier-accent) 32%, transparent);
+  border-radius: var(--bp-radius-group);
+  background:
+    radial-gradient(120% 130% at 50% 0%, color-mix(in srgb, var(--tier-accent) 17%, transparent), transparent 62%),
+    var(--bp-ach-surface);
+  box-shadow: 0 12px 32px -18px color-mix(in srgb, var(--tier-accent) 45%, transparent);
+}
+@supports (corner-shape: superellipse(1.4)) {
+  .bp-ach-hero { corner-shape: superellipse(1.4); }
+}
+.bp-ach-art {
+  width: 240px;
+  max-width: 72%;
+  height: auto;
+  filter: drop-shadow(0 18px 22px color-mix(in srgb, var(--tier-accent) 38%, transparent));
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bp-ach-art {
+    transition: transform var(--bp-duration-standard) ease, filter var(--bp-duration-standard) ease;
+  }
+  .bp-ach-hero:hover .bp-ach-art {
+    transform: translateY(-4px);
+    filter: drop-shadow(0 26px 30px color-mix(in srgb, var(--tier-accent) 55%, transparent));
+  }
+}
+.bp-ach-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Summary-table thumbnails: present, not postage stamps — same silhouette
+   shadow treatment in miniature. */
+.bp-ach-thumb {
+  width: 56px;
+  height: auto;
+  vertical-align: middle;
+  filter: drop-shadow(0 5px 9px color-mix(in srgb, var(--tier-accent) 40%, transparent));
+}
+
+/* Chapter bands: each achievement family opens with a designed threshold —
+   a gradient rule in the registered indigo → mint-blue stops, the family's
+   badge/XP count, and a dot for every rarity tier the family spans. */
+.bp-chapter {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 46px;
+  padding-top: 14px;
+}
+.bp-chapter::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, #7389fc, #2982ef 45%, rgb(41 130 239 / 0));
+}
+.bp-chapter-meta {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  opacity: 0.65;
+}
+.bp-chapter-dots {
+  display: inline-flex;
+  gap: 6px;
+}
+.bp-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 9999px;
+  background: var(--tier-accent);
+}
+.bp-chapter + h2 {
+  margin-top: 12px;
+}
