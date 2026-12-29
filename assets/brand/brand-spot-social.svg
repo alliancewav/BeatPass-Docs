@@ -13,13 +13,13 @@
   <ellipse cx="100" cy="146" rx="76" ry="8" fill="url(#shadow)"/>
   <g transform="translate(126 92) rotate(10)">
     <rect x="-40" y="-30" width="80" height="60" rx="17" fill="url(#blue)"/>
-    <path d="M14 28 L24 44 L30 27 Z" fill="#4a4ae0"/>
+    <path d="M14 28 L24 44 L30 27 Z" fill="#3685ff"/>
     <rect x="-24" y="-13" width="34" height="7" rx="3.5" fill="#ffffff"/>
     <rect x="-24" y="2" width="24" height="7" rx="3.5" fill="#ffffff" opacity=".7"/>
   </g>
   <g transform="translate(76 70) rotate(-10)">
     <rect x="-44" y="-33" width="88" height="66" rx="18" fill="url(#pink)"/>
-    <path d="M-16 30 L-26 47 L-7 31 Z" fill="#e0448f"/>
+    <path d="M-16 30 L-26 47 L-7 31 Z" fill="#ff5483"/>
     <circle cx="-17" cy="0" r="6" fill="#ffffff"/>
     <circle cx="0" cy="0" r="6" fill="#ffffff"/>
     <circle cx="17" cy="0" r="6" fill="#ffffff"/>
