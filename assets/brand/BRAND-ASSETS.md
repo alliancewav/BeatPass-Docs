@@ -67,6 +67,18 @@ Rules for the docs loop:
 - If the app's theme tokens or component surface radii change, update this table and the `style.css` tokens in the same cycle.
 - The docs home hero is the framed studio photograph (visual hierarchy rule, below); its frame carries the `--corner-box-10` group radius above and there is no page-level hero override in CSS. The former `.bp-hero` measure for the brand-hero graphic was removed from `style.css` on Dec 28, 2026, with the graphic's hero placement.
 
+## Glass and floating surfaces (site-wide, Dec 28, 2026)
+
+The app's floating chrome is glass, and the docs' floating surfaces now speak the same language. The app's recipes, from its component CSS: the desktop nav and player are frosted chrome at paper 0.58 (light) / 0.66 (dark) under `blur(23px) saturate(145%)`, with an inset top highlight and a soft drop shadow; the mobile tab dock keeps a paper/95 floor under `saturate(1.7) blur(18px)`; the mobile search pill is paper 0.87 under `blur(20px)`; overlay surfaces use a paper 0.88 token. Every app glass surface carries the same fallbacks: solid paper where backdrop-filter is unsupported, and solid paper with no filter under `prefers-reduced-transparency`. The docs apply the recipe in `style.css` to the surfaces the repo owns or can reach through Mintlify V2's documented hooks: the consent notice and its reopen chip (`blur(20px) saturate(1.45)` over translucent panel tones, solid base layer underneath), the sticky header region (`[data-layout-item="header"]`, page tone at 0.8 light / 0.72 dark under the same filter), and the search palette surface (`[data-component-item="command-popup"]` at the app's overlay recipe). The navbar primary CTA carries the app's pill shape (9999px), matching its chrome actions.
+
+The consent choices follow the app's own cookie notice exactly: Refuse and Accept are equal flat pills (foreground 8% fill, 14% border, 13% hover, 44px minimum height) and Cancel is a quiet borderless row. Equal prominence is the app's deliberate consent design; do not "fix" it into a primary-filled Accept. The docs have no player, so there is no docs analogue of the morphing bottom player bar; nothing player-shaped is to be invented for the docs.
+
+Rules for the docs loop:
+
+- Glass values live in `style.css` only (the consent section and the "App glass for the platform chrome" section). If the app's material values change, update both sections and this summary in the same cycle.
+- Theme version 2 renders `[data-layout-item]` / `[data-component-item]` hooks, not the V1 layout IDs (`#navbar`, `#sidebar`, `#content-area`, `#header`, `#footer`). Region rules in `style.css` carry both selector forms; new platform-chrome rules must use the V2 hooks. A V1-only selector on the V2 theme matches nothing.
+- Platform surfaces the repo CSS cannot reach stay platform-styled; document the gap here rather than forcing fragile selectors.
+
 ## File rules
 
 - **Format:** SVG source only. Small (target < 8 KB), hand-authored or generated as vector. PNGs are previews/exports, never the committed source for brand graphics.
