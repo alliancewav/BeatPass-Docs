@@ -294,12 +294,15 @@
       -webkit-backdrop-filter: saturate(1.7) blur(18px);
       backdrop-filter: saturate(1.7) blur(18px);
       border-bottom: 1px solid rgb(23 23 23 / 0.09);
-      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 5px 22px rgb(0 0 0 / 0.08);
+      /* Merged island (Dec 28, 2026): the header is the top half of the
+         merged unit, so it keeps only the inset top highlight; the
+         unit's single drop shadow lives on the page-bar below. */
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16);
     }
     html.dark header[data-layout-item="header"] {
       background-color: rgb(10 10 10 / 0.95);
       border-bottom-color: rgb(245 245 245 / 0.09);
-      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 5px 22px rgb(0 0 0 / 0.14);
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16);
     }
     [data-component-item="button"][data-layout-item="search-entry"] {
       border-radius: 9999px;
@@ -357,7 +360,12 @@
     top: var(--bp-float-top);
     margin: var(--bp-float-top) 10px 0;
     border: 1px solid rgb(23 23 23 / 0.09);
-    border-radius: 32px;
+    /* Merged island: the header is the top half of the unit it forms
+       with the page-bar, so its bottom corners square off and it
+       carries no bottom border; the page-bar's top border is the
+       single hairline divider between the rows. */
+    border-bottom: none;
+    border-radius: 32px 32px 0 0;
   }
   html.dark header[data-layout-item="header"] {
     border-color: rgb(245 245 245 / 0.09);
@@ -394,7 +402,10 @@
      stick constraints the floated bar already satisfies, and for the
      iOS fixed header the !important declarations outrank the inline
      style the platform sets. The panel keeps its floating-card
-     treatment, its open animation, and its height compensation. */
+     treatment, its open animation, and its height compensation.
+     Merged-geometry note (Dec 28, 2026): the page-bar merge below
+     does not change the header's closed-state border box, so the
+     lock's values stand as-is. */
   header[data-layout-item="header"]:has([data-layout-item="phone-nav"]) {
     top: var(--bp-float-top) !important;
     left: 10px !important;
@@ -415,7 +426,7 @@
 }
 
 /* ==========================================================================
-   Mobile: the "On this page" bar joins the floating stack (Dec 28, 2026)
+   Mobile: the "On this page" bar merges with the floating header (Dec 28, 2026)
    --------------------------------------------------------------------------
    Structure found (live server HTML + theme bundle): the second bar
    under the mobile top nav is NOT part of the header. It is a sibling
@@ -427,26 +438,35 @@
    old edge-to-edge header but reads as a stray bar now that the header
    floats: it has no side insets, no radius, and it sticks at the
    header's un-floated height.
-   Treatment: it is a separate element with its own sticky position, so
-   it cannot merge into the header; it takes the matching floating
-   treatment instead, so the pair reads as one deliberate stack — the
-   same 10px side insets as the header, an 8px gap below it (the
-   phone-nav card's gap), a full hairline border replacing the bottom
-   border, the phone-nav card's 24px radius, and the app dock glass
-   (paper/95 under saturate(1.7) blur(18px), inset highlight, dock
-   shadow). Its sticky top moves down by the float offset plus the gap
-   (header-height + 10px + 8px) so it docks directly under the floated
-   bar when scrolled. The platform's own scroll clearance already
-   reserves header-height + page-bar-height + 1rem for anchored
-   targets; the stack adds 8px, leaving 8px of that clearance.
-   The "On this page" function is untouched.
+   Treatment, first pass: it took the matching floating treatment as
+   a second card under the header. Founder follow-up (Dec 28, 2026):
+   merge the two into one unit. A DOM merge is impossible (separate
+   elements, separate sticky mechanics), so the join is visual: the
+   gap between them is gone, the header's bottom corners square off
+   (32px top / 0 bottom, no bottom border, no drop shadow of its own),
+   the page-bar's top corners square off in mirror (0 top / 24px
+   bottom) and its top border becomes the single hairline divider
+   between the rows, and the unit's one drop shadow (the dock shadow)
+   lives on the page-bar. The page-bar's sticky top is now
+   header-height + the float offset, so it docks flush under the
+   header's border box; with the 8px gap removed, the platform's
+   anchored-target clearance (header-height + page-bar-height + 1rem)
+   keeps its full 1rem. Residues, honestly: on pages where the
+   platform renders no page-bar, the header's squared bottom corners
+   read slightly unfinished; and because the two elements keep
+   separate sticky mechanics, the join converges during scroll and is
+   seamless at rest and when docked, rather than glued at every pixel.
+   The "On this page" function is untouched. The phone-nav sheet keeps
+   its anchor and 8px gap: it opens across the page-bar row, which is
+   inert while the menu is open and page scroll is locked.
    ========================================================================== */
 @media (max-width: 48rem) {
   [data-layout-item="page-bar"] {
-    top: calc(var(--header-height) + 18px);
-    margin: 8px 10px 0;
+    --bp-float-top: 10px;
+    top: calc(var(--header-height) + var(--bp-float-top));
+    margin: 0 10px;
     border: 1px solid rgb(23 23 23 / 0.09);
-    border-radius: 24px;
+    border-radius: 0 0 24px 24px;
   }
   html.dark [data-layout-item="page-bar"] {
     border-color: rgb(245 245 245 / 0.09);
