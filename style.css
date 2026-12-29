@@ -167,6 +167,122 @@
   html.dark [data-component-item="command-viewport"] [data-component-item="command-popup"] { background-color: #262626; }
 }
 
+/* ==========================================================================
+   Search glass escalation + the header's top row (Dec 28, 2026)
+   --------------------------------------------------------------------------
+   Palette diagnosis, from the live build: the search palette is NOT in
+   the server-rendered HTML at all. It is created at runtime by the
+   platform's search-modal bundle as a Base UI dialog in a portal:
+   Portal > [data-component-item="command-viewport"] (fixed container) >
+   [data-component-item="command-popup"], and the popup paints itself
+   with its bg-surface-main-surface-sunken-1 utility. The descendant
+   selector above is anatomically right, yet the live palette stayed
+   solid through two deploys, while the identically-built header rule
+   came through once its deploy finished rolling out (the origin served
+   two different custom-CSS versions minutes apart during that window).
+   With the anatomy confirmed and rollout timing accounted for, the
+   remaining variable is the cascade against the runtime-injected
+   platform styles, so the palette rule below is escalated: it targets
+   the popup attribute directly and carries !important on the two glass
+   properties, which no layer order or utility can outrank. The
+   reduced-transparency fallback is escalated to match.
+   Header top row: the live check saw the blur clearly in the tab row
+   but only faintly in the logo/search row. The rendered markup shows
+   why: the header element paints both rows, but the top row is mostly
+   covered by opaque controls, above all the search entry
+   (bg-surface-main-surface-2). In the app, the search control inside
+   glass chrome is itself translucent (the mobile search pill is
+   paper/.87 under blur(20px)). The search entry therefore gets the
+   app's translucent treatment at every width, which evens the header's
+   glass and starts the search language the mobile rules below finish.
+   ========================================================================== */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  [data-component-item="command-popup"] {
+    background-color: rgb(252 254 255 / 0.88) !important;
+    -webkit-backdrop-filter: blur(23px) saturate(1.45) !important;
+    backdrop-filter: blur(23px) saturate(1.45) !important;
+  }
+  html.dark [data-component-item="command-popup"] {
+    background-color: rgb(10 10 10 / 0.82) !important;
+  }
+  [data-component-item="button"][data-layout-item="search-entry"] {
+    background-color: rgb(255 255 255 / 0.88);
+    -webkit-backdrop-filter: blur(20px) saturate(1.45);
+    backdrop-filter: blur(20px) saturate(1.45);
+  }
+  html.dark [data-component-item="button"][data-layout-item="search-entry"] {
+    background-color: rgb(38 38 38 / 0.85);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  [data-component-item="command-popup"] {
+    background-color: #ffffff !important;
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  html.dark [data-component-item="command-popup"] { background-color: #262626 !important; }
+  [data-component-item="button"][data-layout-item="search-entry"] {
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+
+/* ==========================================================================
+   Mobile top chrome + search: the app player's language (Dec 28, 2026)
+   --------------------------------------------------------------------------
+   App ground truth (resources/client/app.css): the mobile tab dock and
+   player bar are pills (9999px) on a paper/95 floor under
+   saturate(1.7) blur(18px), with an inset top highlight
+   (inset 0 1px 0 white/.16) and a soft drop shadow
+   (0 5px 22px black/.14 dock, 0 6px 24px black/.14 player); the mobile
+   search control is a pill at paper/.87 under blur(20px) with
+   0 4px 18px black/.08, floating sticky with a small top offset.
+   The docs' mobile header cannot literally float: it is a full-width
+   sticky bar whose navbar and tabs rows are one grid, and lifting it
+   off the page edge would break the platform layout. What transfers
+   honestly is the material: at mobile widths the bar takes the dock's
+   near-opaque glass floor, saturation and blur, its hairline edge
+   (foreground .09, the app's --be-edge) and a softened shadow, and the
+   search entry becomes the app's pill. Desktop keeps the chrome glass
+   from the sections above.
+   ========================================================================== */
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  @media (max-width: 48rem) {
+    header[data-layout-item="header"] {
+      background-color: rgb(252 254 255 / 0.95);
+      -webkit-backdrop-filter: saturate(1.7) blur(18px);
+      backdrop-filter: saturate(1.7) blur(18px);
+      border-bottom: 1px solid rgb(23 23 23 / 0.09);
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 5px 22px rgb(0 0 0 / 0.08);
+    }
+    html.dark header[data-layout-item="header"] {
+      background-color: rgb(10 10 10 / 0.95);
+      border-bottom-color: rgb(245 245 245 / 0.09);
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 5px 22px rgb(0 0 0 / 0.14);
+    }
+    [data-component-item="button"][data-layout-item="search-entry"] {
+      border-radius: 9999px;
+      background-color: rgb(252 254 255 / 0.87);
+      box-shadow: 0 4px 18px rgb(0 0 0 / 0.08);
+      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(20px);
+    }
+    html.dark [data-component-item="button"][data-layout-item="search-entry"] {
+      background-color: rgb(38 38 38 / 0.87);
+    }
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  @media (max-width: 48rem) {
+    header[data-layout-item="header"] {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      box-shadow: none;
+    }
+    [data-component-item="button"][data-layout-item="search-entry"] { box-shadow: none; }
+  }
+}
+
 /* The app's chrome actions are pills: its toolbar and player buttons sit
    at a 999px radius. The navbar's primary CTA is the one docs chrome
    action with a documented V2 hook; give it the same shape. */
