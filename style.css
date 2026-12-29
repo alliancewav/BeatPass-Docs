@@ -1,6 +1,69 @@
 /* Mintlify owns shared styles; docs.json defines BeatPass colors and fonts.
    Contrast, keyboard focus, and reflow require rendered verification. */
 
+/* ==========================================================================
+   BeatPass concentric radius system
+   --------------------------------------------------------------------------
+   Why: the web app and the docs must read as one ecosystem. Mintlify V2
+   derives its entire corner scale from --mint-border-radius (stock: 6px),
+   which left every docs corner visibly sharper than the app's.
+
+   App source values (open.beatpass.ca production theme, served :root vars):
+     --be-button-radius: 0.5rem  (8px)   buttons
+     --be-input-radius:  0.5rem  (8px)   inputs and fields
+     --be-panel-radius:  0.75rem (12px)  panels and cards
+   App concentric rules (Codex shape principle B.1.10; the app's
+   surfaces.css and workspace.css): an element nested in a panel takes the
+   panel radius minus the inset (--be-surface-inset, 4px); large group
+   containers floor at 20px with inner elements capped at 16px. The
+   studio-art brand tiles use 18px on a 76px tile.
+
+   Mapping onto Mintlify V2 tokens:
+     --mint-border-radius   8px   controls: buttons, the search field,
+                                  sidebar items, tabs, chips
+                                  (the app's button/input radius)
+     --corner-8            12px   the tab list container
+                                  (tab radius + inset, concentric)
+     --corner-box-6        12px   standalone images, accordions, tables
+                                  (the app's panel radius)
+     --corner-box-8        12px   cards and step items (the app's panel
+                                  radius); Mintlify derives its inset
+                                  variant from this value (12px - 4px =
+                                  8px), which is the app's concentric rule
+     --corner-box-10       20px   frames and large media containers (the
+                                  app's group curve); Mintlify derives the
+                                  framed image radius as box-10 - 4px =
+                                  16px, the app's inner cap for groups
+   ========================================================================== */
+:root {
+  --bp-radius-control: 8px;
+  --bp-radius-panel: 12px;
+  --bp-radius-group: 20px;
+  --bp-radius-inset: 4px;
+}
+
+:root,
+[data-mentha-radius] {
+  --mint-border-radius: var(--bp-radius-control);
+  --corner-8: var(--bp-radius-panel);
+  --corner-box-6: var(--bp-radius-panel);
+  --corner-box-8: var(--bp-radius-panel);
+  --corner-box-10: var(--bp-radius-group);
+}
+
+/* Docs home hero (index.mdx): the brand-hero artwork is a wide 720x380
+   composition. Unconstrained it fills the wide-mode content column and
+   dwarfs the title block, so constrain it to a deliberate, centred measure
+   closer to the visual weight the app gives its studio-art illustrations. */
+.bp-hero {
+  max-width: 30rem;
+  margin-inline: auto;
+}
+.bp-hero img {
+  width: 100%;
+  height: auto;
+}
+
 /* Keep footer branding and appearance controls reachable at enlarged text sizes. */
 @media (max-width: 48rem) {
   #footer .flex.items-center.justify-between {
@@ -63,7 +126,7 @@ html.dark .bp-media-dark.bp-media-desktop { display: block; }
   bottom: max(12px, env(safe-area-inset-bottom));
   box-sizing: border-box;
   border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
-  border-radius: 8px;
+  border-radius: var(--bp-radius-panel);
   background: var(--bp-consent-background);
   color: var(--bp-consent-foreground);
   font: inherit;
@@ -98,7 +161,7 @@ html.dark .bp-consent-reopen {
 }
 .bp-consent-actions button {
   border: 1px solid currentColor;
-  border-radius: 6px;
+  border-radius: var(--bp-radius-control);
   background: transparent;
   color: inherit;
   font: inherit;
