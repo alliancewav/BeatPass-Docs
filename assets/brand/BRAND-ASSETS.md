@@ -44,6 +44,27 @@ Docs pages use three visual layers, each with one job: **screenshots** show the 
 
 The BeatPass logo is a real brand asset: the blue gradient circle with the white waveform-bars mark, exactly as the app ships it. It is never redrawn, simplified, re-created or replaced with an invented mark, in any context, including the favicon. The docs favicon is the real logo file, resized only (`favicon.png`, 256×256, from the app's 512×512 logo asset). If the logo artwork ever changes in the app, the docs favicon is re-exported from the new real asset the same way. (Correction recorded Dec 28, 2026: an earlier cleanup replaced the oversized original favicon with a hand-drawn substitute mark; the founder flagged it and the real mark was restored the same day.)
 
+## Corner radius / concentric roundness (site-wide, Dec 28, 2026)
+
+The docs use the web app's radius language so moving between the app and the docs feels like one ecosystem. Source values are the app's production theme tokens, read live from open.beatpass.ca (`--be-button-radius: 8px`, `--be-input-radius: 8px`, `--be-panel-radius: 12px`) and the app's concentric rule (BeatPass UI Codex principle B.1.10): an element nested inside a container takes the container's radius minus the inset (4px); large group containers use a 20px curve with inner elements at 16px.
+
+Mintlify V2 derives its whole corner scale from one base token, `--mint-border-radius`. The docs set that base to the app's control radius and pin the box tokens to the app's panel and group values. Implementation: `style.css`, section "BeatPass concentric radius system" (the `--bp-radius-*` variables at the top of that section are the single source of truth).
+
+| Docs token (style.css) | Value | App equivalent | Renders on |
+| --- | --- | --- | --- |
+| `--mint-border-radius` (base) | 8px | button / input radius | buttons, search field, sidebar items, chips, small controls |
+| `--corner-box-6` | 12px | panel radius | standalone images, accordions, tables |
+| `--corner-box-8` (`--card-radius`) | 12px | panel radius | cards, step items; an element inset inside derives to 8px |
+| `--corner-box-10` | 20px | group curve | frames; the framed image inside derives to 16px (20 − 4 inset) |
+| `--corner-8` | 12px | panel radius | tab list container |
+
+Rules for the docs loop:
+
+- Never set ad-hoc radii in page MDX or per-component overrides; change the tokens in `style.css` only.
+- Tabs and steps render borderless in the V2 theme (underline tab bar, numbered rows), so their radius variables compute to 0 on those instances by design; the visible boxes are the tab panel and step content, which carry the card radius. Do not force radii onto the borderless variants.
+- If the app's theme radius values change, update this table and the `style.css` tokens in the same cycle.
+- The docs home hero is constrained by the `.bp-hero` measure in the same file (30rem, centred; the image carries a definite 30rem width because Mintlify's fit-content image frame collapses percentage widths to the SVG default 300px).
+
 ## File rules
 
 - **Format:** SVG source only. Small (target < 8 KB), hand-authored or generated as vector. PNGs are previews/exports, never the committed source for brand graphics.
