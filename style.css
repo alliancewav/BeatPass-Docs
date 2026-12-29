@@ -74,11 +74,18 @@
    corner-shape has no effect where an element has no border radius, and
    browsers without support keep the circular arcs from the tokens above.
    Images keep their own derived circular radii so framed photography stays
-   concentric inside the frame's continuous outer corner. */
+   concentric inside the frame's continuous outer corner.
+   V2 note (Dec 28, 2026): theme version 2 renders [data-layout-item]
+   hooks rather than the V1 layout IDs, so the region rules in this file
+   carry both selector forms: the V1 IDs are kept for safety, and the V2
+   hooks are the ones that match the current theme's markup. */
 @supports (corner-shape: superellipse(1.4)) {
   #content-area :where(div, section, article, figure, pre, table, a, button, input, textarea, select, ul, ol, li),
+  [data-layout-item="content"] :where(div, section, article, figure, pre, table, a, button, input, textarea, select, ul, ol, li),
   #sidebar :where(div, a, button, input, ul, ol, li),
+  [data-layout-item="sidebar"] :where(div, a, button, input, ul, ol, li),
   #header :where(div, a, button, input),
+  [data-layout-item="header"] :where(div, a, button, input),
   [role="dialog"] :where(div, a, button, input, ul, ol, li) {
     corner-shape: superellipse(1.4);
   }
@@ -151,14 +158,16 @@
 
 /* Keep footer branding and appearance controls reachable at enlarged text sizes. */
 @media (max-width: 48rem) {
-  #footer .flex.items-center.justify-between {
+  #footer .flex.items-center.justify-between,
+  [data-layout-item="footer"] .flex.items-center.justify-between {
     flex-wrap: wrap;
     gap: 1rem;
   }
 }
 
 /* Mintlify's table-layout wrapper must shrink before its table scrolls locally. */
-#content-area div.table {
+#content-area div.table,
+[data-layout-item="content"] div.table {
   display: block;
   min-width: 0;
   max-width: 100%;
@@ -166,7 +175,8 @@
 }
 
 /* Long words and URLs must fit enlarged text without widening the page. */
-#content-area {
+#content-area,
+[data-layout-item="content"] {
   overflow-wrap: anywhere;
 }
 
