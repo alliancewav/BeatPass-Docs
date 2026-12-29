@@ -610,8 +610,6 @@ button.bp-consent-reopen[hidden],
    Desktop keeps the text chip from the rules above. */
 @media (max-width: 48rem) {
   button.bp-consent-reopen {
-    display: grid;
-    place-items: center;
     width: 44px;
     height: 44px;
     min-height: 44px;
@@ -620,8 +618,22 @@ button.bp-consent-reopen[hidden],
     font-size: 0;
     line-height: 0;
   }
+  /* Centring fix (founder, Dec 28, 2026): the glyph sat displaced in
+     the circle. The mask geometry was not the cause (the shield path
+     is centred in its viewBox: x span 4-20 of 24; y span 2.5-22.5, a
+     sub-pixel half-unit offset at this size). The cause was the
+     layout: the button was display:grid, which turns its text node
+     into a second grid item in its own row; place-items centres each
+     item within its row, but the two rows (22px glyph, 0px text) do
+     not centre as a unit, so the glyph rode roughly 5-11px above
+     centre. The glyph is now centred absolutely against the button's
+     padding box (the button is position:fixed, so inset: 0 +
+     margin: auto is exact), whatever the text node does. */
   button.bp-consent-reopen::before {
     content: "";
+    position: absolute;
+    inset: 0;
+    margin: auto;
     width: 22px;
     height: 22px;
     background: currentColor;
