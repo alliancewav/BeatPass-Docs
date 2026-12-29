@@ -134,26 +134,37 @@
     background-color: rgb(10 10 10 / 0.72);
   }
   /* The search palette surface, at the app's overlay glass recipe
-     (paper 0.88 under blur(23px) saturate(145%)). */
-  [data-component-item="command-popup"] {
+     (paper 0.88 under blur(23px) saturate(145%)). Diagnosis (Dec 28,
+     2026, from the platform's search-modal bundle): the popup element
+     paints itself, through its bg-surface-main-surface-sunken-1 utility
+     (background-color: var(--surface-main-surface-sunken-1), in @layer
+     utilities); the platform stylesheet carries no command-popup rules
+     of its own. Its parent, [data-component-item="command-viewport"],
+     is a fixed full-screen container with no background, and no child
+     covers the surface (command-content is transparent; the search
+     input keeps its own surface-1 field background by design). The
+     glass is therefore declared on the popup itself, anchored through
+     its viewport parent so the override beats the single-class utility
+     under any layer or order assumption. */
+  [data-component-item="command-viewport"] [data-component-item="command-popup"] {
     background-color: rgb(252 254 255 / 0.88);
     -webkit-backdrop-filter: blur(23px) saturate(1.45);
     backdrop-filter: blur(23px) saturate(1.45);
   }
-  html.dark [data-component-item="command-popup"] {
+  html.dark [data-component-item="command-viewport"] [data-component-item="command-popup"] {
     background-color: rgb(10 10 10 / 0.82);
   }
 }
 @media (prefers-reduced-transparency: reduce) {
   header[data-layout-item="header"],
-  [data-component-item="command-popup"] {
+  [data-component-item="command-viewport"] [data-component-item="command-popup"] {
     -webkit-backdrop-filter: none;
     backdrop-filter: none;
   }
   header[data-layout-item="header"] { background-color: #FCFEFF; }
   html.dark header[data-layout-item="header"] { background-color: #0A0A0A; }
-  [data-component-item="command-popup"] { background-color: #ffffff; }
-  html.dark [data-component-item="command-popup"] { background-color: #262626; }
+  [data-component-item="command-viewport"] [data-component-item="command-popup"] { background-color: #ffffff; }
+  html.dark [data-component-item="command-viewport"] [data-component-item="command-popup"] { background-color: #262626; }
 }
 
 /* The app's chrome actions are pills: its toolbar and player buttons sit
