@@ -384,6 +384,70 @@
   }
 }
 
+/* ==========================================================================
+   Mobile: the "On this page" bar joins the floating stack (Dec 28, 2026)
+   --------------------------------------------------------------------------
+   Structure found (live server HTML + theme bundle): the second bar
+   under the mobile top nav is NOT part of the header. It is a sibling
+   element rendered after it, [data-layout-item="page-bar"]: sticky at
+   top: var(--header-height), z-20, hidden at 47rem and up
+   (layout-s:hidden), holding only an empty spacer and the "On this
+   page" trigger. The platform paints it as a full-width opaque slab
+   (bg-surface-main-surface-0 with a bottom border), which matched the
+   old edge-to-edge header but reads as a stray bar now that the header
+   floats: it has no side insets, no radius, and it sticks at the
+   header's un-floated height.
+   Treatment: it is a separate element with its own sticky position, so
+   it cannot merge into the header; it takes the matching floating
+   treatment instead, so the pair reads as one deliberate stack — the
+   same 10px side insets as the header, an 8px gap below it (the
+   phone-nav card's gap), a full hairline border replacing the bottom
+   border, the phone-nav card's 24px radius, and the app dock glass
+   (paper/95 under saturate(1.7) blur(18px), inset highlight, dock
+   shadow). Its sticky top moves down by the float offset plus the gap
+   (header-height + 10px + 8px) so it docks directly under the floated
+   bar when scrolled. The platform's own scroll clearance already
+   reserves header-height + page-bar-height + 1rem for anchored
+   targets; the stack adds 8px, leaving 8px of that clearance.
+   The "On this page" function is untouched.
+   ========================================================================== */
+@media (max-width: 48rem) {
+  [data-layout-item="page-bar"] {
+    top: calc(var(--header-height) + 18px);
+    margin: 8px 10px 0;
+    border: 1px solid rgb(23 23 23 / 0.09);
+    border-radius: 24px;
+  }
+  html.dark [data-layout-item="page-bar"] {
+    border-color: rgb(245 245 245 / 0.09);
+  }
+}
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  @media (max-width: 48rem) {
+    [data-layout-item="page-bar"] {
+      background-color: rgb(252 254 255 / 0.95);
+      -webkit-backdrop-filter: saturate(1.7) blur(18px);
+      backdrop-filter: saturate(1.7) blur(18px);
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 5px 22px rgb(0 0 0 / 0.08);
+    }
+    html.dark [data-layout-item="page-bar"] {
+      background-color: rgb(10 10 10 / 0.95);
+      box-shadow: inset 0 1px 0 rgb(255 255 255 / 0.16), 0 5px 22px rgb(0 0 0 / 0.14);
+    }
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  @media (max-width: 48rem) {
+    [data-layout-item="page-bar"] {
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+      background-color: #FCFEFF;
+      box-shadow: none;
+    }
+    html.dark [data-layout-item="page-bar"] { background-color: #0A0A0A; }
+  }
+}
+
 /* The app's chrome actions are pills: its toolbar and player buttons sit
    at a 999px radius. The navbar's primary CTA is the one docs chrome
    action with a documented V2 hook; give it the same shape. */
