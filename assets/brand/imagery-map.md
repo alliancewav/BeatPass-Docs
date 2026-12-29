@@ -8,6 +8,15 @@ Companion to BRAND-ASSETS.md §"The imagery system". One entry per reviewed page
 - Registered imagery only: 10 brand graphics, 3 photos, 36 screenshot figures (79 pages reference figures). Zero raw/external/video imagery on any page.
 - `assets/screenshots/` (33 PNGs incl. `release-review/`) is NOT page imagery: it is input to the screenshot review tooling (`audit/screenshots.json`, `scripts/review-contract.mjs`). Do not delete it as "orphaned", and never place those files on pages; page figures come only from the media catalog system.
 
+## Founder-directed evolution (Dec 29, 2026, 10:20 EST) — achievements wiki + artwork taste ruling
+
+The founder directed that every achievement be documented like a game wiki, and ruled that the official artwork was thrown around with no thought or taste. Applied as follows (rules written into BRAND-ASSETS.md §Achievement artwork):
+
+- **The catalog is now a wiki:** a summary table (40px thumbnails) plus one full entry per achievement (144px artwork in its own entry only, the app's own description, a verified how-to-unlock, and group/kind/counts details). Entries are verified against the app's `config/achievements.php` definitions and `achievement-copy.ts` UI copy (42/42 identical); the verified data sheet lives in the goal workspace (`achievements-wiki/DATA-SHEET.md`).
+- **Artwork has two homes only:** its wiki entry and the summary table. The decorative strips on `help/gamification/achievements/index` (6 images, "A few favourites") and `help/gamification/progress-page` (4 images) were removed the same day; inventory placements for all 42 images now list the catalog only.
+- **Cross-links are text/cards, never artwork:** six feeder guides (beat requests for producers, collaborations, complete-metadata-xp, genres-and-tags, pro-page, profile-elements) gained Related cards or links into the wiki anchors.
+- **Loop integration:** achievement definitions (`config/achievements.php`, `achievement-copy.ts`) joined the docs loop's per-cycle diff alongside en.json, so a changed achievement updates its wiki entry in the same cycle.
+
 ## Founder-directed evolution (Dec 28, 2026, 17:32 EST) — decoration pass
 
 The founder directed the site to feel "less technical and more vibrant" through branding visual elements, with decoration done "properly" — high quality, scalable, maintained. Applied as follows (rules written into BRAND-ASSETS.md §Decoration):
@@ -31,6 +40,9 @@ The founder directed a richer visual presence: "every page and guide must feel a
 
 | Page | State | Rule | Date |
 |---|---|---|---|
+| `help/gamification/achievements/catalog` | The achievement wiki: summary table (40px thumbnails) + 42 full entries (144px artwork, one per achievement, inside its own entry only). Replaced the 42-card "Meet the artwork" gallery on Dec 29, 2026. | Founder ruling 2026-12-29 | 2026-12-29 |
+| `help/gamification/achievements/index` | No achievement artwork: the 6-image "A few favourites" strip was removed Dec 29, 2026. The gallery and goal screenshots stay — they depict the reader's own collection UI, one home each. | Founder ruling 2026-12-29 | 2026-12-29 |
+| `help/gamification/progress-page` | No achievement artwork: the 4-image strip was removed Dec 29, 2026; the page links the wiki in words. Progress figure unchanged. | Founder ruling 2026-12-29 | 2026-12-29 |
 | `index` (root) | Photo hero — the page's only visual, and its primary one. The studio-corner photo, framed with its credit caption, sits at the opening after the intro paragraph at full content width; destination cards, quick-start Steps, audience Tabs and the support card follow in that order. The brand-hero graphic was removed from the page Dec 28, 2026 under the founder's hierarchy ruling ("the hero image should be the actual imagery and not the graphics asset; graphics must remain secondary to the stock imagery"): any on-page placement for the graphic either competed with the photo or broke R8 (no graphic + photo on one page), so it now sits unplaced in the brand inventory. This supersedes the earlier same-day layout (graphic hero at a centred 30rem measure, photo as a mid-page band after the Steps). | §2.1, L6, R8 | 2026-12-28 |
 | `release-notes/index` | Brand banner at the opening: brand-changelog, three stacked release cards in indigo fading downward with one warm accent dot. Founder rejected the original waveform banner Dec 28, 2026 and chose this Release cards design from three prepared options; the waveform concept is retired for this page, do not re-propose it. | Founder ruling 2026-12-28 | 2026-12-28 |
 | `help/uploading/upload-page` | Two declaration figures in separate Tabs of one Tabs block = parallel, not stacked. Compliant; do not "unstack". | R7 | 2026-12-28 |
