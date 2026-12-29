@@ -31,7 +31,7 @@ The founder directed a richer visual presence: "every page and guide must feel a
 
 | Page | State | Rule | Date |
 |---|---|---|---|
-| `index` (root) | Hero + photo band. Maximum opening density for the site; any future above-fold visual must replace one of these. | §2.1, R1 watch | 2026-12-28 |
+| `index` (root) | Hero + photo band. Maximum opening density for the site; any future above-fold visual must replace one of these. Layout fixed Dec 28, 2026 (founder critique: hero rendered oversized and displaced, photo stacked awkwardly under the cards): the hero now sits under the intro paragraph at the centred 30rem `.bp-hero` measure (style.css), and the studio photo moved down to the section break after the quick-start Steps, before the audience tabs, where it reads as a mid-page band. | §2.1, R1 watch | 2026-12-28 |
 | `help/uploading/upload-page` | Two declaration figures in separate Tabs of one Tabs block = parallel, not stacked. Compliant; do not "unstack". | R7 | 2026-12-28 |
 | `help/downloads-and-licensing/how-downloads-work` | Track figure closes its section; Download figure opens its own section after a paragraph + heading. One figure per section. Compliant. | R1 | 2026-12-28 |
 | `help/analytics/backstage-insights/artist-insights` | Overview figure inside its Tab; Pro Page figure in its own section. Compliant. | R7, R1 | 2026-12-28 |
