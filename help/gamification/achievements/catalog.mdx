@@ -2,200 +2,599 @@
 audience: help
 title: "Achievement Catalog"
 sidebarTitle: "Full Catalog"
-description: "Browse the current BeatPass producer achievement collection by status and category."
+description: "Every BeatPass producer achievement with its official artwork and exactly how to unlock it."
 canonical: "https://docs.beatpass.ca/help/gamification/achievements/catalog"
 ---
 
-import AchievementGalleryFigure from "/snippets/media/achievement-gallery.mdx";
-
 import NeedHelp from "/snippets/sections/need-help.mdx";
 
-The live achievement collection appears in **Achievements** on the Producer Dashboard **Progress** page. BeatPass shows the complete current collection, including achievements you have not unlocked.
+Welcome to the achievement wiki. BeatPass has **42 producer achievements**, and every one of them lives on this page with its official artwork, the words the app itself uses for it, and exactly how to unlock it.
 
-## Meet the artwork
+Your own collection (what you have unlocked, what is left, and the goal you are chasing) lives in **Achievements** on the Producer Dashboard **Progress** page. This page is the reference behind it: what each badge asks of you, group by group.
 
-Every achievement has its own glass artwork, the same piece that lights up in the app when the badge unlocks. Here is the collection to look forward to:
+Two things worth knowing before you browse:
 
-<Columns cols={4}>
-  <Card title="Beat Hunter">
-    <img src="/assets/brand/achievements/achievement-beat_hunter.webp" alt="Beat Hunter achievement artwork" width="96" />
+- Some achievements compare you with other producers. Those say **Comparative standing** in their details, and they have no fixed finish line: your standing rises as you work, and can shift as other producers work too.
+- Each card in the app also shows a rarity label and, where it has one, an XP reward. [Rarity Tiers](/help/gamification/achievements/rarity-tiers) explains the labels; the [Achievements guide](/help/gamification/achievements) covers browsing, filtering, and choosing a goal.
+
+## The collection at a glance
+
+Tap any achievement name to jump to its full entry.
+
+| Artwork | Achievement | How to unlock | Group |
+| --- | --- | --- | --- |
+| <img src="/assets/brand/achievements/achievement-track_producer.webp" alt="" width="40" /> | [Track Producer](#track_producer) | Top 50% of producers by published tracks | Uploads |
+| <img src="/assets/brand/achievements/achievement-prolific_creator.webp" alt="" width="40" /> | [Prolific Creator](#prolific_creator) | Top 25% of producers by published tracks | Uploads |
+| <img src="/assets/brand/achievements/achievement-production_master.webp" alt="" width="40" /> | [Production Master](#production_master) | Top 10% of producers by published tracks | Uploads |
+| <img src="/assets/brand/achievements/achievement-studio_legend.webp" alt="" width="40" /> | [Studio Legend](#studio_legend) | Top 5% of producers by published tracks | Uploads |
+| <img src="/assets/brand/achievements/achievement-rising_star.webp" alt="" width="40" /> | [Rising Star](#rising_star) | A track in the top 25% by plays | Plays |
+| <img src="/assets/brand/achievements/achievement-chart_topper.webp" alt="" width="40" /> | [Chart Topper](#chart_topper) | A track in the top 10% by plays | Plays |
+| <img src="/assets/brand/achievements/achievement-viral_hit.webp" alt="" width="40" /> | [Viral Hit](#viral_hit) | A track in the top 5% by plays | Plays |
+| <img src="/assets/brand/achievements/achievement-metadata_whiz.webp" alt="" width="40" /> | [Metadata Whiz](#metadata_whiz) | 70% of your tracks fully detailed | Track details |
+| <img src="/assets/brand/achievements/achievement-metadata_maven.webp" alt="" width="40" /> | [Metadata Maven](#metadata_maven) | 80% of your tracks fully detailed | Track details |
+| <img src="/assets/brand/achievements/achievement-metadata_architect.webp" alt="" width="40" /> | [Metadata Architect](#metadata_architect) | 90% of your tracks fully detailed | Track details |
+| <img src="/assets/brand/achievements/achievement-photogenic.webp" alt="" width="40" /> | [Photogenic](#photogenic) | Add your first profile image | Producer profile |
+| <img src="/assets/brand/achievements/achievement-model.webp" alt="" width="40" /> | [Model](#model) | Add five profile images | Producer profile |
+| <img src="/assets/brand/achievements/achievement-linked.webp" alt="" width="40" /> | [Linked](#linked) | Add three profile links | Producer profile |
+| <img src="/assets/brand/achievements/achievement-oracle.webp" alt="" width="40" /> | [Oracle](#oracle) | Write your profile bio | Producer profile |
+| <img src="/assets/brand/achievements/achievement-genre_specialist.webp" alt="" width="40" /> | [Genre Specialist](#genre_specialist) | A track in the top 10% of its genre | Genres |
+| <img src="/assets/brand/achievements/achievement-genre_master.webp" alt="" width="40" /> | [Genre Master](#genre_master) | 3+ genres, top 20% for diversity | Genres |
+| <img src="/assets/brand/achievements/achievement-genre_virtuoso.webp" alt="" width="40" /> | [Genre Virtuoso](#genre_virtuoso) | 5+ genres, top 10% for diversity | Genres |
+| <img src="/assets/brand/achievements/achievement-collaboration_enthusiast.webp" alt="" width="40" /> | [Collaboration Enthusiast](#collaboration_enthusiast) | Release a track crediting another artist | Collaborations |
+| <img src="/assets/brand/achievements/achievement-team_player.webp" alt="" width="40" /> | [Team Player](#team_player) | 10 tracks crediting other artists | Collaborations |
+| <img src="/assets/brand/achievements/achievement-bridge_builder.webp" alt="" width="40" /> | [Bridge Builder](#bridge_builder) | 25 tracks crediting other artists | Collaborations |
+| <img src="/assets/brand/achievements/achievement-network_spider.webp" alt="" width="40" /> | [Network Spider](#network_spider) | 50 tracks crediting other artists | Collaborations |
+| <img src="/assets/brand/achievements/achievement-rising_talent.webp" alt="" width="40" /> | [Rising Talent](#rising_talent) | 5+ tracks, top 25% overall | Overall progress |
+| <img src="/assets/brand/achievements/achievement-elite_producer.webp" alt="" width="40" /> | [Elite Producer](#elite_producer) | 10+ tracks, top 15% overall | Overall progress |
+| <img src="/assets/brand/achievements/achievement-legendary_producer.webp" alt="" width="40" /> | [Legendary Producer](#legendary_producer) | 20+ tracks, top 5% overall | Overall progress |
+| <img src="/assets/brand/achievements/achievement-track_excellence.webp" alt="" width="40" /> | [Track Excellence](#track_excellence) | A track in the top 10% by overall score | Track quality |
+| <img src="/assets/brand/achievements/achievement-pro_page_storefront.webp" alt="" width="40" /> | [Producer Pro Page](#pro_page_storefront) | Run a Producer Pro Page | Milestones |
+| <img src="/assets/brand/achievements/achievement-early_adopter.webp" alt="" width="40" /> | [Early Adopter](#early_adopter) | One of the first 30 beta profiles | Milestones |
+| <img src="/assets/brand/achievements/achievement-rising.webp" alt="" width="40" /> | [Rising](#rising) | Profile active for 3 months | Milestones |
+| <img src="/assets/brand/achievements/achievement-seasoned.webp" alt="" width="40" /> | [Seasoned](#seasoned) | Profile active for 6 months | Milestones |
+| <img src="/assets/brand/achievements/achievement-og.webp" alt="" width="40" /> | [OG](#og) | Profile active for 1 year | Milestones |
+| <img src="/assets/brand/achievements/achievement-veteran.webp" alt="" width="40" /> | [Veteran](#veteran) | Profile active for 2 years | Milestones |
+| <img src="/assets/brand/achievements/achievement-legacy.webp" alt="" width="40" /> | [Legacy](#legacy) | Profile active for 3 years | Milestones |
+| <img src="/assets/brand/achievements/achievement-top_biller.webp" alt="" width="40" /> | [Top Biller](#top_biller) | Have the highest-earning track overall | Milestones |
+| <img src="/assets/brand/achievements/achievement-opening_act.webp" alt="" width="40" /> | [Opening Act](#opening_act) | Upload a track Dec 31 to Jan 2 | Seasonal |
+| <img src="/assets/brand/achievements/achievement-lover_boy.webp" alt="" width="40" /> | [Lover Boy](#lover_boy) | Upload a track Feb 13 to Feb 15 | Seasonal |
+| <img src="/assets/brand/achievements/achievement-shadow_regent.webp" alt="" width="40" /> | [Shadow Regent](#shadow_regent) | Upload a track Oct 30 to Nov 1 | Seasonal |
+| <img src="/assets/brand/achievements/achievement-santas_helper.webp" alt="" width="40" /> | [Santa's Helper](#santas_helper) | Upload a track Dec 23 to Dec 26 | Seasonal |
+| <img src="/assets/brand/achievements/achievement-request_responder.webp" alt="" width="40" /> | [Request Responder](#request_responder) | Submit to your first beat request | Beat requests |
+| <img src="/assets/brand/achievements/achievement-beat_hunter.webp" alt="" width="40" /> | [Beat Hunter](#beat_hunter) | Submit to 5 different beat requests | Beat requests |
+| <img src="/assets/brand/achievements/achievement-request_champion.webp" alt="" width="40" /> | [Request Champion](#request_champion) | Submit to 15 different beat requests | Beat requests |
+| <img src="/assets/brand/achievements/achievement-custom_king.webp" alt="" width="40" /> | [Custom King](#custom_king) | Submit to 50 different beat requests | Beat requests |
+| <img src="/assets/brand/achievements/achievement-quick_draw.webp" alt="" width="40" /> | [Quick Draw](#quick_draw) | Submit within 1 hour of a request posting | Beat requests |
+
+## Uploads
+
+Four badges, one ladder: the size of your catalog. BeatPass ranks every producer by published track count, so there is no fixed number to chase. Publish, and your standing climbs; the line can move as other producers publish too. New to publishing? Start with the [uploading guides](/help/uploading/index).
+
+<a id="track_producer"></a>
+### Track Producer
+
+<img src="/assets/brand/achievements/achievement-track_producer.webp" alt="Track Producer achievement artwork" width="144" />
+
+*Reach the top 50% of producers by published track count.*
+
+**How to unlock:** Keep publishing. When your published track count reaches the top 50% of producers, Track Producer unlocks on its own.
+
+**Group:** Uploads · **Kind:** Comparative standing · **Counts:** Your published track count, ranked against every producer
+
+<a id="prolific_creator"></a>
+### Prolific Creator
+
+<img src="/assets/brand/achievements/achievement-prolific_creator.webp" alt="Prolific Creator achievement artwork" width="144" />
+
+*Reach the top 25% of producers by published track count.*
+
+**How to unlock:** Keep publishing. When your published track count reaches the top 25% of producers, Prolific Creator unlocks on its own.
+
+**Group:** Uploads · **Kind:** Comparative standing · **Counts:** Your published track count, ranked against every producer
+
+<a id="production_master"></a>
+### Production Master
+
+<img src="/assets/brand/achievements/achievement-production_master.webp" alt="Production Master achievement artwork" width="144" />
+
+*Reach the top 10% of producers by published track count.*
+
+**How to unlock:** Keep publishing. When your published track count reaches the top 10% of producers, Production Master unlocks on its own.
+
+**Group:** Uploads · **Kind:** Comparative standing · **Counts:** Your published track count, ranked against every producer
+
+<a id="studio_legend"></a>
+### Studio Legend
+
+<img src="/assets/brand/achievements/achievement-studio_legend.webp" alt="Studio Legend achievement artwork" width="144" />
+
+*Reach the top 5% of producers by published track count.*
+
+**How to unlock:** Keep publishing. When your published track count reaches the top 5% of producers, Studio Legend unlocks on its own. These are the largest catalogs on BeatPass.
+
+**Group:** Uploads · **Kind:** Comparative standing · **Counts:** Your published track count, ranked against every producer
+
+## Plays
+
+These belong to a single track, not your whole catalog. BeatPass compares the play count of your most-played track with every track on the platform, so one song catching on can carry you up all three rungs.
+
+<a id="rising_star"></a>
+### Rising Star
+
+<img src="/assets/brand/achievements/achievement-rising_star.webp" alt="Rising Star achievement artwork" width="144" />
+
+*Have a track reach the top 25% by BeatPass play count.*
+
+**How to unlock:** Have one of your tracks reach the top 25% of all tracks on BeatPass by play count. Your single most-played track is the one that counts.
+
+**Group:** Plays · **Kind:** Comparative standing · **Counts:** Your most-played track, ranked against every track on BeatPass
+
+<a id="chart_topper"></a>
+### Chart Topper
+
+<img src="/assets/brand/achievements/achievement-chart_topper.webp" alt="Chart Topper achievement artwork" width="144" />
+
+*Have a track reach the top 10% by BeatPass play count.*
+
+**How to unlock:** Have one of your tracks reach the top 10% of all tracks on BeatPass by play count. Your single most-played track is the one that counts.
+
+**Group:** Plays · **Kind:** Comparative standing · **Counts:** Your most-played track, ranked against every track on BeatPass
+
+<a id="viral_hit"></a>
+### Viral Hit
+
+<img src="/assets/brand/achievements/achievement-viral_hit.webp" alt="Viral Hit achievement artwork" width="144" />
+
+*Have a track reach the top 5% by BeatPass play count.*
+
+**How to unlock:** Have one of your tracks reach the top 5% of all tracks on BeatPass by play count. Your single most-played track is the one that counts.
+
+**Group:** Plays · **Kind:** Comparative standing · **Counts:** Your most-played track, ranked against every track on BeatPass
+
+## Track details
+
+Metadata accuracy is the share of your tracks that are complete, and a track counts as complete when it has a BPM, a musical key, a scale, a description, and at least one tag. No plays and no luck involved: finished details, fully in your control. See [track metadata](/help/uploading/track-metadata) for the fields themselves.
+
+<a id="metadata_whiz"></a>
+### Metadata Whiz
+
+<img src="/assets/brand/achievements/achievement-metadata_whiz.webp" alt="Metadata Whiz achievement artwork" width="144" />
+
+*Reach at least 70% metadata accuracy.*
+
+**How to unlock:** Bring at least 70% of your tracks to complete: BPM, musical key, scale, a description, and at least one tag on each.
+
+**Group:** Track details · **Kind:** Fixed target · **Counts:** The share of your tracks with complete details
+
+<a id="metadata_maven"></a>
+### Metadata Maven
+
+<img src="/assets/brand/achievements/achievement-metadata_maven.webp" alt="Metadata Maven achievement artwork" width="144" />
+
+*Reach at least 80% metadata accuracy.*
+
+**How to unlock:** Bring at least 80% of your tracks to complete: BPM, musical key, scale, a description, and at least one tag on each.
+
+**Group:** Track details · **Kind:** Fixed target · **Counts:** The share of your tracks with complete details
+
+<a id="metadata_architect"></a>
+### Metadata Architect
+
+<img src="/assets/brand/achievements/achievement-metadata_architect.webp" alt="Metadata Architect achievement artwork" width="144" />
+
+*Reach at least 90% metadata accuracy.*
+
+**How to unlock:** Bring at least 90% of your tracks to complete: BPM, musical key, scale, a description, and at least one tag on each.
+
+**Group:** Track details · **Kind:** Fixed target · **Counts:** The share of your tracks with complete details
+
+**Good to know:** Accuracy is a share of your catalog, so a small, fully finished catalog beats a large unfinished one, and every track you complete moves the number.
+
+## Producer profile
+
+The friendliest badges in the collection. All four live on your public [producer profile](/help/profiles/producer-profiles/profile-elements), and most producers can earn them in one sitting.
+
+<a id="photogenic"></a>
+### Photogenic
+
+<img src="/assets/brand/achievements/achievement-photogenic.webp" alt="Photogenic achievement artwork" width="144" />
+
+*Add your first image to your producer profile.*
+
+**How to unlock:** Add your first image to your producer profile gallery.
+
+**Group:** Producer profile · **Kind:** Fixed target · **Counts:** Images in your profile gallery
+
+<a id="model"></a>
+### Model
+
+<img src="/assets/brand/achievements/achievement-model.webp" alt="Model achievement artwork" width="144" />
+
+*Add at least five images to your producer profile.*
+
+**How to unlock:** Add at least five images to your producer profile gallery.
+
+**Group:** Producer profile · **Kind:** Fixed target · **Counts:** Images in your profile gallery
+
+<a id="linked"></a>
+### Linked
+
+<img src="/assets/brand/achievements/achievement-linked.webp" alt="Linked achievement artwork" width="144" />
+
+*Add at least three links to your producer profile.*
+
+**How to unlock:** Add at least three links to your producer profile: your socials, your site, wherever fans can find more of you.
+
+**Group:** Producer profile · **Kind:** Fixed target · **Counts:** Links on your producer profile
+
+<a id="oracle"></a>
+### Oracle
+
+<img src="/assets/brand/achievements/achievement-oracle.webp" alt="Oracle achievement artwork" width="144" />
+
+*Complete your producer profile bio.*
+
+**How to unlock:** Write your producer profile bio. Any bio counts: tell people who you are and what you make.
+
+**Group:** Producer profile · **Kind:** Fixed target · **Counts:** Your profile bio
+
+## Genres
+
+Genres are counted across your whole catalog, from the genre tags on your tracks. Three badges here reward range, and one rewards a single standout. See [genres and tags](/help/uploading/track-metadata/genres-and-tags) for how tracks get their genres.
+
+<a id="genre_specialist"></a>
+### Genre Specialist
+
+<img src="/assets/brand/achievements/achievement-genre_specialist.webp" alt="Genre Specialist achievement artwork" width="144" />
+
+*Have a track reach the top 10% within its genre.*
+
+**How to unlock:** Have one of your tracks climb to the top 10% within its own genre.
+
+**Group:** Genres · **Kind:** Comparative standing · **Counts:** A track's standing inside its own genre
+
+<a id="genre_master"></a>
+### Genre Master
+
+<img src="/assets/brand/achievements/achievement-genre_master.webp" alt="Genre Master achievement artwork" width="144" />
+
+*Reach the top 20% for genre diversity with at least three genres.*
+
+**How to unlock:** Publish tracks in at least three different genres, and reach the top 20% for genre diversity: how widely your catalog spreads, compared with other producers.
+
+**Group:** Genres · **Kind:** Comparative standing · **Counts:** The genres across your catalog, and your diversity standing
+
+**Good to know:** Genres are counted across your whole catalog, so one track in a new genre is enough to widen the count.
+
+<a id="genre_virtuoso"></a>
+### Genre Virtuoso
+
+<img src="/assets/brand/achievements/achievement-genre_virtuoso.webp" alt="Genre Virtuoso achievement artwork" width="144" />
+
+*Reach the top 10% for genre diversity with at least five genres.*
+
+**How to unlock:** Publish tracks in at least five different genres, and reach the top 10% for genre diversity: how widely your catalog spreads, compared with other producers.
+
+**Group:** Genres · **Kind:** Comparative standing · **Counts:** The genres across your catalog, and your diversity standing
+
+**Good to know:** Genres are counted across your whole catalog, so one track in a new genre is enough to widen the count.
+
+## Collaborations
+
+A collaboration counts when one of your tracks credits more than one artist. Credit your collaborators on the track itself, and every shared track moves you one step up this ladder. See [collaborations](/help/uploading/collaborations) for how crediting works.
+
+<a id="collaboration_enthusiast"></a>
+### Collaboration Enthusiast
+
+<img src="/assets/brand/achievements/achievement-collaboration_enthusiast.webp" alt="Collaboration Enthusiast achievement artwork" width="144" />
+
+*Complete your first eligible collaboration.*
+
+**How to unlock:** Release a track that credits at least one other artist alongside you.
+
+**Group:** Collaborations · **Kind:** Fixed target · **Counts:** Your tracks that credit more than one artist
+
+<a id="team_player"></a>
+### Team Player
+
+<img src="/assets/brand/achievements/achievement-team_player.webp" alt="Team Player achievement artwork" width="144" />
+
+*Complete 10 eligible collaborations.*
+
+**How to unlock:** Release 10 tracks that each credit at least one other artist alongside you.
+
+**Group:** Collaborations · **Kind:** Fixed target · **Counts:** Your tracks that credit more than one artist
+
+<a id="bridge_builder"></a>
+### Bridge Builder
+
+<img src="/assets/brand/achievements/achievement-bridge_builder.webp" alt="Bridge Builder achievement artwork" width="144" />
+
+*Complete 25 eligible collaborations.*
+
+**How to unlock:** Release 25 tracks that each credit at least one other artist alongside you.
+
+**Group:** Collaborations · **Kind:** Fixed target · **Counts:** Your tracks that credit more than one artist
+
+<a id="network_spider"></a>
+### Network Spider
+
+<img src="/assets/brand/achievements/achievement-network_spider.webp" alt="Network Spider achievement artwork" width="144" />
+
+*Complete 50 eligible collaborations.*
+
+**How to unlock:** Release 50 tracks that each credit at least one other artist alongside you.
+
+**Group:** Collaborations · **Kind:** Fixed target · **Counts:** Your tracks that credit more than one artist
+
+## Overall progress
+
+These read your overall producer score, the same standing behind the [producer leaderboards](/help/gamification/leaderboards), so everything counts: uploads, plays, finished details, collaborations. Each rung also asks for a minimum catalog size before it can unlock.
+
+<a id="rising_talent"></a>
+### Rising Talent
+
+<img src="/assets/brand/achievements/achievement-rising_talent.webp" alt="Rising Talent achievement artwork" width="144" />
+
+*Reach the top 25% for overall performance with at least five tracks.*
+
+**How to unlock:** Reach the top 25% for overall performance, with at least five tracks published.
+
+**Group:** Overall progress · **Kind:** Comparative standing · **Counts:** Your overall producer score, ranked against every producer
+
+<a id="elite_producer"></a>
+### Elite Producer
+
+<img src="/assets/brand/achievements/achievement-elite_producer.webp" alt="Elite Producer achievement artwork" width="144" />
+
+*Reach the top 15% for overall performance with at least 10 tracks.*
+
+**How to unlock:** Reach the top 15% for overall performance, with at least 10 tracks published.
+
+**Group:** Overall progress · **Kind:** Comparative standing · **Counts:** Your overall producer score, ranked against every producer
+
+<a id="legendary_producer"></a>
+### Legendary Producer
+
+<img src="/assets/brand/achievements/achievement-legendary_producer.webp" alt="Legendary Producer achievement artwork" width="144" />
+
+*Reach the top 5% for overall performance with at least 20 tracks.*
+
+**How to unlock:** Reach the top 5% for overall performance, with at least 20 tracks published.
+
+**Group:** Overall progress · **Kind:** Comparative standing · **Counts:** Your overall producer score, ranked against every producer
+
+## Track quality
+
+One badge, judged on a single track's overall score. That score blends the track's plays (40%), how complete its details are (30%), and its contribution (30%).
+
+<a id="track_excellence"></a>
+### Track Excellence
+
+<img src="/assets/brand/achievements/achievement-track_excellence.webp" alt="Track Excellence achievement artwork" width="144" />
+
+*Have a track reach the top 10% by overall track score.*
+
+**How to unlock:** Have one track reach the top 10% of all tracks by overall track score, the blend of plays, complete details, and contribution described above.
+
+**Group:** Track quality · **Kind:** Comparative standing · **Counts:** Your best track's overall score, ranked against every track
+
+## Milestones
+
+Milestones mark time and standing: how long your producer profile has been around, whether you run a Pro Page, and one crown for the highest-earning track on BeatPass. Most of them arrive on their own. You just have to keep being here.
+
+<a id="pro_page_storefront"></a>
+### Producer Pro Page
+
+<img src="/assets/brand/achievements/achievement-pro_page_storefront.webp" alt="Producer Pro Page achievement artwork" width="144" />
+
+*Your professional BeatPass storefront is ready.*
+
+**How to unlock:** Run a [Producer Pro Page](/help/producer-dashboard/pro-page). When your Pro Page is active, this unlocks to mark that your storefront is ready.
+
+**Group:** Milestones · **Kind:** Fixed target · **Counts:** An active Pro Page on your producer profile
+
+<a id="early_adopter"></a>
+### Early Adopter
+
+<img src="/assets/brand/achievements/achievement-early_adopter.webp" alt="Early Adopter achievement artwork" width="144" />
+
+*Be among the first 30 producer profiles created during the BeatPass beta.*
+
+**How to unlock:** This one belongs to history: it marks the first 30 producer profiles created during the BeatPass beta, so it cannot be earned by a new profile today. If you spot it in a producer's collection, you are looking at one of the originals.
+
+**Group:** Milestones · **Kind:** Closed, historical · **Counts:** When your producer profile was created
+
+<a id="rising"></a>
+### Rising
+
+<img src="/assets/brand/achievements/achievement-rising.webp" alt="Rising achievement artwork" width="144" />
+
+*Keep your producer profile active for at least three months.*
+
+**How to unlock:** Keep your producer profile active for at least three months. Time does the work: this unlocks by itself when your profile reaches three months.
+
+**Group:** Milestones · **Kind:** Fixed target · **Counts:** The age of your producer profile
+
+<a id="seasoned"></a>
+### Seasoned
+
+<img src="/assets/brand/achievements/achievement-seasoned.webp" alt="Seasoned achievement artwork" width="144" />
+
+*Keep your producer profile active for at least six months.*
+
+**How to unlock:** Keep your producer profile active for at least six months. Time does the work: this unlocks by itself when your profile reaches six months.
+
+**Group:** Milestones · **Kind:** Fixed target · **Counts:** The age of your producer profile
+
+<a id="og"></a>
+### OG
+
+<img src="/assets/brand/achievements/achievement-og.webp" alt="OG achievement artwork" width="144" />
+
+*Keep your producer profile active for at least one year.*
+
+**How to unlock:** Keep your producer profile active for at least one year. Time does the work: this unlocks by itself on the anniversary.
+
+**Group:** Milestones · **Kind:** Fixed target · **Counts:** The age of your producer profile
+
+<a id="veteran"></a>
+### Veteran
+
+<img src="/assets/brand/achievements/achievement-veteran.webp" alt="Veteran achievement artwork" width="144" />
+
+*Keep your producer profile active for at least two years.*
+
+**How to unlock:** Keep your producer profile active for at least two years. Time does the work: this unlocks by itself when your profile reaches two years.
+
+**Group:** Milestones · **Kind:** Fixed target · **Counts:** The age of your producer profile
+
+<a id="legacy"></a>
+### Legacy
+
+<img src="/assets/brand/achievements/achievement-legacy.webp" alt="Legacy achievement artwork" width="144" />
+
+*Keep your producer profile active for at least three years.*
+
+**How to unlock:** Keep your producer profile active for at least three years. Time does the work: this unlocks by itself when your profile reaches three years.
+
+**Group:** Milestones · **Kind:** Fixed target · **Counts:** The age of your producer profile
+
+<a id="top_biller"></a>
+### Top Biller
+
+<img src="/assets/brand/achievements/achievement-top_biller.webp" alt="Top Biller achievement artwork" width="144" />
+
+*Have the highest-earning track overall.*
+
+**How to unlock:** Have the highest-earning track on BeatPass. Only one producer can hold this at a time: it belongs to whoever's top track out-earns every other track on the platform.
+
+**Group:** Milestones · **Kind:** Comparative standing, the #1 spot · **Counts:** Your highest-earning track, against every track on BeatPass
+
+## Seasonal
+
+Four short windows a year, each asking for a single upload. The upload date is what counts, so a track you made months ago still earns its badge if you release it inside the window.
+
+<a id="opening_act"></a>
+### Opening Act
+
+<img src="/assets/brand/achievements/achievement-opening_act.webp" alt="Opening Act achievement artwork" width="144" />
+
+*Upload a track from December 31 through January 2.*
+
+**How to unlock:** Upload a track from December 31 through January 2, the New Year window.
+
+**Group:** Seasonal · **Kind:** Season window · **Counts:** A track uploaded inside the window
+
+<a id="lover_boy"></a>
+### Lover Boy
+
+<img src="/assets/brand/achievements/achievement-lover_boy.webp" alt="Lover Boy achievement artwork" width="144" />
+
+*Upload a track from February 13 through February 15.*
+
+**How to unlock:** Upload a track from February 13 through February 15, the Valentine's window.
+
+**Group:** Seasonal · **Kind:** Season window · **Counts:** A track uploaded inside the window
+
+<a id="shadow_regent"></a>
+### Shadow Regent
+
+<img src="/assets/brand/achievements/achievement-shadow_regent.webp" alt="Shadow Regent achievement artwork" width="144" />
+
+*Upload a track from October 30 through November 1.*
+
+**How to unlock:** Upload a track from October 30 through November 1, the Halloween window.
+
+**Group:** Seasonal · **Kind:** Season window · **Counts:** A track uploaded inside the window
+
+<a id="santas_helper"></a>
+### Santa's Helper
+
+<img src="/assets/brand/achievements/achievement-santas_helper.webp" alt="Santa's Helper achievement artwork" width="144" />
+
+*Upload a track from December 23 through December 26.*
+
+**How to unlock:** Upload a track from December 23 through December 26, the Christmas window.
+
+**Group:** Seasonal · **Kind:** Season window · **Counts:** A track uploaded inside the window
+
+## Beat requests
+
+Beat requests are custom briefs from buyers hunting for a specific sound. These five reward showing up for them: four for how many different requests you answer, and one for pure speed. See [Beat Requests for Producers](/help/beat-requests/for-producers) for how submitting works.
+
+<a id="request_responder"></a>
+### Request Responder
+
+<img src="/assets/brand/achievements/achievement-request_responder.webp" alt="Request Responder achievement artwork" width="144" />
+
+*Submit your first track to a custom beat request.*
+
+**How to unlock:** Submit a track to a custom beat request for the first time.
+
+**Group:** Beat requests · **Kind:** Fixed target · **Counts:** Beat requests you have submitted a track to
+
+<a id="beat_hunter"></a>
+### Beat Hunter
+
+<img src="/assets/brand/achievements/achievement-beat_hunter.webp" alt="Beat Hunter achievement artwork" width="144" />
+
+*Submit tracks to five different custom beat requests.*
+
+**How to unlock:** Submit tracks to five different custom beat requests. Each one has to be a different request.
+
+**Group:** Beat requests · **Kind:** Fixed target · **Counts:** Beat requests you have submitted a track to
+
+<a id="request_champion"></a>
+### Request Champion
+
+<img src="/assets/brand/achievements/achievement-request_champion.webp" alt="Request Champion achievement artwork" width="144" />
+
+*Submit tracks to 15 different custom beat requests.*
+
+**How to unlock:** Submit tracks to 15 different custom beat requests. Each one has to be a different request.
+
+**Group:** Beat requests · **Kind:** Fixed target · **Counts:** Beat requests you have submitted a track to
+
+<a id="custom_king"></a>
+### Custom King
+
+<img src="/assets/brand/achievements/achievement-custom_king.webp" alt="Custom King achievement artwork" width="144" />
+
+*Submit tracks to 50 different custom beat requests.*
+
+**How to unlock:** Submit tracks to 50 different custom beat requests. Each one has to be a different request.
+
+**Group:** Beat requests · **Kind:** Fixed target · **Counts:** Beat requests you have submitted a track to
+
+<a id="quick_draw"></a>
+### Quick Draw
+
+<img src="/assets/brand/achievements/achievement-quick_draw.webp" alt="Quick Draw achievement artwork" width="144" />
+
+*Submit a track within one hour after a beat request is posted.*
+
+**How to unlock:** Answer a brand-new request fast: get your track submitted within one hour of the request being posted.
+
+**Group:** Beat requests · **Kind:** Fixed target · **Counts:** How quickly you answer a new request
+
+**Good to know:** The clock starts when the request is posted, not when you spot it, so fresh requests are the only chance at this one.
+
+## Keep exploring
+
+<Columns cols={2}>
+  <Card title="Achievements" href="/help/gamification/achievements" icon="trophy">
+    Browse your own collection, filter it, and choose your next goal.
   </Card>
-  <Card title="Bridge Builder">
-    <img src="/assets/brand/achievements/achievement-bridge_builder.webp" alt="Bridge Builder achievement artwork" width="96" />
+  <Card title="Rarity Tiers" href="/help/gamification/achievements/rarity-tiers" icon="star">
+    Understand the four rarity labels on each card.
   </Card>
-  <Card title="Chart Topper">
-    <img src="/assets/brand/achievements/achievement-chart_topper.webp" alt="Chart Topper achievement artwork" width="96" />
+  <Card title="Progress Page" href="/help/gamification/progress-page" icon="chart-line">
+    See how achievements sit alongside your level and XP.
   </Card>
-  <Card title="Collaboration Enthusiast">
-    <img src="/assets/brand/achievements/achievement-collaboration_enthusiast.webp" alt="Collaboration Enthusiast achievement artwork" width="96" />
-  </Card>
-  <Card title="Custom King">
-    <img src="/assets/brand/achievements/achievement-custom_king.webp" alt="Custom King achievement artwork" width="96" />
-  </Card>
-  <Card title="Early Adopter">
-    <img src="/assets/brand/achievements/achievement-early_adopter.webp" alt="Early Adopter achievement artwork" width="96" />
-  </Card>
-  <Card title="Elite Producer">
-    <img src="/assets/brand/achievements/achievement-elite_producer.webp" alt="Elite Producer achievement artwork" width="96" />
-  </Card>
-  <Card title="Genre Master">
-    <img src="/assets/brand/achievements/achievement-genre_master.webp" alt="Genre Master achievement artwork" width="96" />
-  </Card>
-  <Card title="Genre Specialist">
-    <img src="/assets/brand/achievements/achievement-genre_specialist.webp" alt="Genre Specialist achievement artwork" width="96" />
-  </Card>
-  <Card title="Genre Virtuoso">
-    <img src="/assets/brand/achievements/achievement-genre_virtuoso.webp" alt="Genre Virtuoso achievement artwork" width="96" />
-  </Card>
-  <Card title="Legacy">
-    <img src="/assets/brand/achievements/achievement-legacy.webp" alt="Legacy achievement artwork" width="96" />
-  </Card>
-  <Card title="Legendary Producer">
-    <img src="/assets/brand/achievements/achievement-legendary_producer.webp" alt="Legendary Producer achievement artwork" width="96" />
-  </Card>
-  <Card title="Linked">
-    <img src="/assets/brand/achievements/achievement-linked.webp" alt="Linked achievement artwork" width="96" />
-  </Card>
-  <Card title="Lover Boy">
-    <img src="/assets/brand/achievements/achievement-lover_boy.webp" alt="Lover Boy achievement artwork" width="96" />
-  </Card>
-  <Card title="Metadata Architect">
-    <img src="/assets/brand/achievements/achievement-metadata_architect.webp" alt="Metadata Architect achievement artwork" width="96" />
-  </Card>
-  <Card title="Metadata Maven">
-    <img src="/assets/brand/achievements/achievement-metadata_maven.webp" alt="Metadata Maven achievement artwork" width="96" />
-  </Card>
-  <Card title="Metadata Whiz">
-    <img src="/assets/brand/achievements/achievement-metadata_whiz.webp" alt="Metadata Whiz achievement artwork" width="96" />
-  </Card>
-  <Card title="Model">
-    <img src="/assets/brand/achievements/achievement-model.webp" alt="Model achievement artwork" width="96" />
-  </Card>
-  <Card title="Network Spider">
-    <img src="/assets/brand/achievements/achievement-network_spider.webp" alt="Network Spider achievement artwork" width="96" />
-  </Card>
-  <Card title="OG">
-    <img src="/assets/brand/achievements/achievement-og.webp" alt="OG achievement artwork" width="96" />
-  </Card>
-  <Card title="Opening Act">
-    <img src="/assets/brand/achievements/achievement-opening_act.webp" alt="Opening Act achievement artwork" width="96" />
-  </Card>
-  <Card title="Oracle">
-    <img src="/assets/brand/achievements/achievement-oracle.webp" alt="Oracle achievement artwork" width="96" />
-  </Card>
-  <Card title="Photogenic">
-    <img src="/assets/brand/achievements/achievement-photogenic.webp" alt="Photogenic achievement artwork" width="96" />
-  </Card>
-  <Card title="Production Master">
-    <img src="/assets/brand/achievements/achievement-production_master.webp" alt="Production Master achievement artwork" width="96" />
-  </Card>
-  <Card title="Prolific Creator">
-    <img src="/assets/brand/achievements/achievement-prolific_creator.webp" alt="Prolific Creator achievement artwork" width="96" />
-  </Card>
-  <Card title="Pro Page Storefront">
-    <img src="/assets/brand/achievements/achievement-pro_page_storefront.webp" alt="Pro Page Storefront achievement artwork" width="96" />
-  </Card>
-  <Card title="Quick Draw">
-    <img src="/assets/brand/achievements/achievement-quick_draw.webp" alt="Quick Draw achievement artwork" width="96" />
-  </Card>
-  <Card title="Request Champion">
-    <img src="/assets/brand/achievements/achievement-request_champion.webp" alt="Request Champion achievement artwork" width="96" />
-  </Card>
-  <Card title="Request Responder">
-    <img src="/assets/brand/achievements/achievement-request_responder.webp" alt="Request Responder achievement artwork" width="96" />
-  </Card>
-  <Card title="Rising">
-    <img src="/assets/brand/achievements/achievement-rising.webp" alt="Rising achievement artwork" width="96" />
-  </Card>
-  <Card title="Rising Star">
-    <img src="/assets/brand/achievements/achievement-rising_star.webp" alt="Rising Star achievement artwork" width="96" />
-  </Card>
-  <Card title="Rising Talent">
-    <img src="/assets/brand/achievements/achievement-rising_talent.webp" alt="Rising Talent achievement artwork" width="96" />
-  </Card>
-  <Card title="Santa's Helper">
-    <img src="/assets/brand/achievements/achievement-santas_helper.webp" alt="Santa's Helper achievement artwork" width="96" />
-  </Card>
-  <Card title="Seasoned">
-    <img src="/assets/brand/achievements/achievement-seasoned.webp" alt="Seasoned achievement artwork" width="96" />
-  </Card>
-  <Card title="Shadow Regent">
-    <img src="/assets/brand/achievements/achievement-shadow_regent.webp" alt="Shadow Regent achievement artwork" width="96" />
-  </Card>
-  <Card title="Studio Legend">
-    <img src="/assets/brand/achievements/achievement-studio_legend.webp" alt="Studio Legend achievement artwork" width="96" />
-  </Card>
-  <Card title="Team Player">
-    <img src="/assets/brand/achievements/achievement-team_player.webp" alt="Team Player achievement artwork" width="96" />
-  </Card>
-  <Card title="Top Biller">
-    <img src="/assets/brand/achievements/achievement-top_biller.webp" alt="Top Biller achievement artwork" width="96" />
-  </Card>
-  <Card title="Track Excellence">
-    <img src="/assets/brand/achievements/achievement-track_excellence.webp" alt="Track Excellence achievement artwork" width="96" />
-  </Card>
-  <Card title="Track Producer">
-    <img src="/assets/brand/achievements/achievement-track_producer.webp" alt="Track Producer achievement artwork" width="96" />
-  </Card>
-  <Card title="Veteran">
-    <img src="/assets/brand/achievements/achievement-veteran.webp" alt="Veteran achievement artwork" width="96" />
-  </Card>
-  <Card title="Viral Hit">
-    <img src="/assets/brand/achievements/achievement-viral_hit.webp" alt="Viral Hit achievement artwork" width="96" />
+  <Card title="Earning XP" href="/help/gamification/xp-system/earning-xp" icon="bolt">
+    Review the XP each kind of activity awards.
   </Card>
 </Columns>
-
-## Browse by status
-
-<AchievementGalleryFigure />
-
-Use the buttons below search and category to choose:
-
-- **Not unlocked**: achievements not yet recorded as unlocked for your account
-- **Unlocked**: Achievements already recorded for your account
-- **All**: The complete collection
-
-**All** is selected on a fresh visit. Your **Unlocked** collection scrolls horizontally; **Explore achievements** shows uncollected goals below it. Saved links can reopen filters or an achievement detail.
-
-## Browse by category
-
-Use **Search achievements** to search names and requirements. Open **Category** and choose a category to narrow the collection. Current categories can cover:
-
-- Uploads and track milestones
-- Plays and track performance
-- Track details and profile completion
-- Genres and collaboration
-- Overall producer progress and track quality
-- Seasonal activity and beat requests
-
-The exact category labels available depend on the current collection.
-
-An available goal may be seasonal, historical, or subject to account-age requirements. Open it and read its requirement before choosing it as your next goal.
-
-## Read an achievement
-
-Each achievement shows:
-
-- Name and requirement
-- **Not unlocked** or **Unlocked** status
-- **Common**, **Rare**, **Epic**, or **Legendary** rarity
-- Potential XP when an uncollected goal has a reward, or recorded XP when unlocked
-- Unlock date when available
-
-<Note>
-  Open a card for its full requirement and category. Some goals compare your activity with other producers, so there is no individual percent-complete bar.
-</Note>
-
-## Pagination
-
-Uncollected goals appear six per page. Use **Previous** and **Next** below them. Your unlocked collection scrolls separately with **Previous achievement** and **Next achievement** when needed. Use **Clear filters** to return to the full collection.
-
-Open a card to browse details with **Previous achievement** and **Next achievement**. Scroll to read the requirement and producer examples; use **Choose this goal** at the bottom when offered to keep that achievement above the collection.
-
-You can also start with **Choose a goal** when it appears. Your chosen card offers **View goal**, **Change goal** when another is available, and **Remove goal**. Changing opens another achievement to review before you choose it. This choice does not unlock anything or add XP. **Early Adopter** explains its historical requirement instead of offering goal selection.
-
-A recorded 0 XP award says **No XP bonus**. Missing historical reward information stays **Unlocked** without a number.
-
-The live collection can change as BeatPass adds or updates achievements. The **Progress** page is the current reference for names, requirements, rarity, and rewards.
 
 <NeedHelp />
