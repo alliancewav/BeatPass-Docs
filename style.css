@@ -60,7 +60,11 @@
   margin-inline: auto;
 }
 .bp-hero img {
-  width: 100%;
+  /* A definite width, not a percentage: Mintlify wraps content images in a
+     fit-content frame, so a percentage width collapses the artwork to the
+     SVG's 300px default instead of filling the hero measure. */
+  width: 30rem;
+  max-width: 100%;
   height: auto;
 }
 
