@@ -228,6 +228,40 @@
 }
 
 /* ==========================================================================
+   Search palette: the scroll area was the painted surface (final
+   diagnosis, Dec 28, 2026)
+   --------------------------------------------------------------------------
+   The popup glass above was verified present in the served CSS, in
+   its escalated !important form, yet repeated live checks (including
+   one after a hard refresh) showed the palette completely solid in
+   both themes. The search-modal bundle settles it: the popup's main
+   child, the results scroll area ([data-component-item=
+   "command-scroll-area"], a fixed-height scroll region), paints
+   itself with bg-surface-main-surface-0, the OPAQUE page surface,
+   and covers nearly the whole popup interior. (The input row keeps
+   its own surface-1 field background, by design.) The popup's glass
+   only ever showed in its 4px padding ring, which is why the palette
+   read solid: the earlier "no child covers the surface" note was
+   wrong about this child (command-content is transparent, but its
+   scroll-area parent is not). Fix: the scroll area's background is
+   removed, escalated like the popup rule, so the popup's glass
+   becomes the palette's one surface, the app's single-surface
+   overlay recipe. The scroll area keeps its rounded inset shape and
+   its after:shadow-weak ring, so the results card still reads as a
+   card. The fallbacks restore the opaque surface-0 tones.
+   ========================================================================== */
+[data-component-item="command-popup"] [data-component-item="command-scroll-area"] {
+  background-color: transparent !important;
+}
+@media (prefers-reduced-transparency: reduce) {
+  [data-component-item="command-popup"] [data-component-item="command-scroll-area"] { background-color: #FCFEFF !important; }
+  html.dark [data-component-item="command-popup"] [data-component-item="command-scroll-area"] { background-color: #0A0A0A !important; }
+}
+@media (forced-colors: active) {
+  [data-component-item="command-popup"] [data-component-item="command-scroll-area"] { background-color: Canvas !important; }
+}
+
+/* ==========================================================================
    Mobile top chrome + search: the app player's language (Dec 28, 2026)
    --------------------------------------------------------------------------
    App ground truth (resources/client/app.css): the mobile tab dock and
