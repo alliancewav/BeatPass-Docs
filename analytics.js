@@ -77,15 +77,49 @@
   const error = notice.querySelector("[role=alert]");
   const cancel = notice.querySelector("[data-cancel]");
 
+  /* Floating cluster (additive, Dec 28, 2026): one glass unit holding
+     the reopen control and a back-to-top button. The reopen element is
+     re-homed into the cluster, never rebuilt: same element, same
+     accessible name, same click behaviour. The cluster hides while the
+     notice is open (the notice occupies the same corner) and whenever
+     both of its controls are hidden. */
+  const cluster = document.createElement("div");
+  cluster.className = "bp-floating-cluster";
+  const clusterDivider = document.createElement("span");
+  clusterDivider.className = "bp-cluster-divider";
+  clusterDivider.setAttribute("aria-hidden", "true");
+  clusterDivider.hidden = true;
+  const backToTop = document.createElement("button");
+  backToTop.type = "button";
+  backToTop.className = "bp-back-to-top";
+  backToTop.setAttribute("aria-label", "Back to top");
+  backToTop.hidden = true;
+
+  function renderCluster() {
+    backToTop.hidden = !(window.scrollY > 600);
+    clusterDivider.hidden = reopen.hidden || backToTop.hidden;
+    cluster.hidden = !notice.hidden || (reopen.hidden && backToTop.hidden);
+    if (!cluster.isConnected) document.body.appendChild(cluster);
+    if (typeof cluster.appendChild === "function" &&
+        (reopen.parentNode !== cluster || clusterDivider.parentNode !== cluster || backToTop.parentNode !== cluster ||
+         reopen.nextSibling !== clusterDivider || clusterDivider.nextSibling !== backToTop)) {
+      cluster.appendChild(reopen);
+      cluster.appendChild(clusterDivider);
+      cluster.appendChild(backToTop);
+    }
+  }
+
   function renderNotice() {
     const visible = currentConsent === null || preferencesOpen || saveFailed;
     notice.hidden = !visible;
     reopen.hidden = visible;
     error.hidden = !saveFailed;
     cancel.hidden = !preferencesOpen || currentConsent === null || saveFailed;
-    // Reattach if a host navigation replaces the body content.
+    // Reattach if a host navigation replaces the body content. The
+    // reopen control now reattaches into its cluster, not the body.
     if (!notice.isConnected) document.body.appendChild(notice);
-    if (!reopen.isConnected) document.body.appendChild(reopen);
+    if (!reopen.isConnected) cluster.appendChild?.(reopen);
+    renderCluster();
   }
 
   function syncConsent() {
@@ -136,6 +170,16 @@
     renderNotice();
     notice.querySelector("[data-choice=denied]").focus();
   });
+  backToTop.addEventListener("click", () => {
+    const reduceMotion = typeof window.matchMedia === "function" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: reduceMotion ? "auto" : "smooth" });
+  });
+  let scrollFrame = 0;
+  window.addEventListener("scroll", () => {
+    if (typeof window.requestAnimationFrame !== "function") { renderCluster(); return; }
+    if (scrollFrame) return;
+    scrollFrame = window.requestAnimationFrame(() => { scrollFrame = 0; renderCluster(); });
+  }, { passive: true });
 
   if (stored !== "granted") clearAnalyticsCookies();
   syncConsent();

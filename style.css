@@ -835,7 +835,9 @@ button.bp-consent-reopen:hover {
 }
 .bp-consent-actions [data-cancel] { grid-column: 1 / -1; }
 .bp-consent-notice :focus-visible,
-button.bp-consent-reopen:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.bp-floating-cluster :focus-visible,
+button.bp-consent-reopen:focus-visible,
+button.bp-back-to-top:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 .bp-consent-notice[hidden],
 button.bp-consent-reopen[hidden],
 .bp-consent-notice [hidden] { display: none; }
@@ -898,6 +900,154 @@ button.bp-consent-reopen[hidden],
   @media (max-width: 48rem) {
     button.bp-consent-reopen { corner-shape: round; }
   }
+}
+
+/* ==========================================================================
+   Floating cluster: back-to-top + privacy in one unit (Dec 28, 2026)
+   --------------------------------------------------------------------------
+   Founder directive: a back-to-top control with the privacy button
+   integrated with it beautifully. analytics.js now builds ONE glass
+   pill, .bp-floating-cluster, anchored bottom-right (lifted on mobile
+   to clear Mintlify's fixed branding, exactly where the chip sat),
+   and re-homes the existing button.bp-consent-reopen into it — the
+   same element, accessible name and behaviour, never rebuilt. The
+   cluster is the single glass surface (the app's frosted chrome
+   recipe, the same values the consent surfaces carry, with the same
+   solid base layer and reduced-transparency restore); inside it the
+   reopen control sheds its own fixed positioning, border, shadow and
+   background. Its position becomes relative (not static) for one
+   reason: the mobile shield glyph is centred absolutely against the
+   button's padding box, and that centring must keep working inside
+   the cluster. Desktop keeps the reopen text label; mobile keeps the
+   44px icon-only circle form as a borderless 44px hit area.
+   The back-to-top button is a 44px circle with a chevron glyph in
+   currentColor (the shield's mask technique, centred absolutely per
+   the Dec 28, 2026 centring fix). The script shows it only past
+   600px of scroll: the hidden state fades it out on the morph token
+   and collapses its width so the pill shrinks to the privacy control
+   alone; a 1px hairline divider sits between the two controls and
+   hides with the chevron. The script also hides the whole cluster
+   while the consent notice is open (the notice occupies this corner;
+   the reopen control is hidden then anyway). The notice panel itself
+   is untouched. Reduced motion removes the show/hide transition and
+   the script scrolls instantly.
+   ========================================================================== */
+.bp-floating-cluster {
+  --bp-cluster-background: #ffffff;
+  --bp-cluster-foreground: #171717;
+  --bp-cluster-border: color-mix(in srgb, var(--bp-cluster-foreground) 14%, transparent);
+  --bp-cluster-shadow: 0 4px 16px rgb(23 23 23 / 0.08), 0 12px 32px rgb(23 23 23 / 0.08);
+  position: fixed;
+  z-index: 100;
+  right: max(12px, env(safe-area-inset-right));
+  bottom: max(12px, env(safe-area-inset-bottom));
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border: 1px solid var(--bp-cluster-border);
+  border-radius: 9999px;
+  background: var(--bp-cluster-background);
+  box-shadow: var(--bp-cluster-shadow);
+  color: var(--bp-cluster-foreground);
+  font: inherit;
+}
+html.dark .bp-floating-cluster {
+  --bp-cluster-background: #262626;
+  --bp-cluster-foreground: #f5f5f5;
+  --bp-cluster-border: color-mix(in srgb, var(--bp-cluster-foreground) 24%, transparent);
+  --bp-cluster-shadow: inset 0 1px 0 rgb(255 255 255 / 0.07), 0 4px 16px rgb(0 0 0 / 0.55), 0 12px 32px rgb(0 0 0 / 0.5);
+}
+@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
+  .bp-floating-cluster {
+    --bp-cluster-background: rgb(255 255 255 / 0.58);
+    -webkit-backdrop-filter: blur(23px) saturate(1.45);
+    backdrop-filter: blur(23px) saturate(1.45);
+  }
+  html.dark .bp-floating-cluster { --bp-cluster-background: rgb(38 38 38 / 0.66); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .bp-floating-cluster {
+    --bp-cluster-background: #ffffff;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+  html.dark .bp-floating-cluster { --bp-cluster-background: #262626; }
+}
+.bp-floating-cluster[hidden] { display: none; }
+@media (max-width: 48rem) {
+  /* Keep the cluster clear of Mintlify's fixed mobile branding control. */
+  .bp-floating-cluster { bottom: max(76px, env(safe-area-inset-bottom)); }
+}
+/* The reopen control inside its cluster: no surface of its own. */
+.bp-floating-cluster button.bp-consent-reopen {
+  position: relative;
+  z-index: auto;
+  right: auto;
+  bottom: auto;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.bp-floating-cluster button.bp-consent-reopen:hover {
+  background: color-mix(in srgb, currentColor 5%, transparent);
+  border-color: transparent;
+}
+.bp-cluster-divider {
+  flex: none;
+  width: 1px;
+  height: 24px;
+  background: color-mix(in srgb, currentColor 14%, transparent);
+}
+.bp-cluster-divider[hidden] { display: none; }
+button.bp-back-to-top {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  flex: none;
+  width: 44px;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  border: none;
+  border-radius: 9999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  transition: opacity var(--bp-duration-morph) var(--bp-ease-morph), transform var(--bp-duration-morph) var(--bp-ease-morph), width var(--bp-duration-morph) var(--bp-ease-morph), min-width var(--bp-duration-morph) var(--bp-ease-morph), background-color var(--bp-duration-quick) ease;
+}
+button.bp-back-to-top::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  width: 20px;
+  height: 20px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 7 19 14l-1.6 1.6L12 10.2l-5.4 5.4L5 14Z'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 7 19 14l-1.6 1.6L12 10.2l-5.4 5.4L5 14Z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+button.bp-back-to-top:hover {
+  background: color-mix(in srgb, currentColor 5%, transparent);
+}
+button.bp-back-to-top[hidden] {
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(6px);
+  pointer-events: none;
+  width: 0;
+  min-width: 0;
+  margin-left: -4px;
+}
+@media (forced-colors: active) {
+  button.bp-back-to-top { border: 1px solid ButtonText; }
+}
+@media (prefers-reduced-motion: reduce) {
+  button.bp-back-to-top { transition: none; }
 }
 
 /* ==========================================================================
