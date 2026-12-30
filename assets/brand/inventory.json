@@ -212,10 +212,10 @@
       "placements": [
         "help/gamification/index"
       ],
-      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo.",
+      "provenance": "Muse original, hand-authored SVG, Dec 28, 2026. Not copied from the app repo. V2 (Dec 29, 2026): composition rebalanced — object group centred in the canvas (was +21.8 units right of centre), shadow centred under the group (was offset −21.8 units), disc–sleeve overlap 13.7 → 31.7 units, shadow bottom margin 6 → 17 units; same subject, shapes and gradients.",
       "status": "active",
       "subject": "Progress and Achievements identity: iridescent medal disc with a navy star and warm ribbons beside a mint-blue sleeve",
-      "version": 1
+      "version": 2
     },
     {
       "file": "assets/brand/brand-troubleshooting.svg",
