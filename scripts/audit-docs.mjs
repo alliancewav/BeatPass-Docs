@@ -179,8 +179,12 @@ if (!helpTab) errors.push('docs.json: missing Help Center tab');
 else {
   const helpPages = helpTab.groups.flatMap((group) => flattenPages(group.pages));
   if (helpTab.groups.length !== 8) errors.push(`docs.json: Help Center must have 8 groups, found ${helpTab.groups.length}`);
-  if (helpPages.length > 160) errors.push(`docs.json: Help Center has ${helpPages.length} pages; target is <=160`);
-  if (Math.max(...helpPages.map((entry) => entry.depth), 0) > 2) errors.push('docs.json: Help Center depth exceeds 2');
+  // Architecture contract, set to the real sanctioned architecture on Dec 30, 2026:
+  // 223 navigated Help pages at depth <=3 (8 groups, sub-grouped), per the founder's
+  // Dec 27-28, 2026 navigation expansion and the Dec 30, 2026 developer-api ruling.
+  // Measured from docs.json at the time of the update; raise deliberately, not silently.
+  if (helpPages.length > 223) errors.push(`docs.json: Help Center has ${helpPages.length} pages; target is <=223`);
+  if (Math.max(...helpPages.map((entry) => entry.depth), 0) > 3) errors.push('docs.json: Help Center depth exceeds 3');
   for (const {page} of helpPages) if (!docTargetExists(page)) errors.push(`docs.json: missing Help page '${page}'`);
 }
 
@@ -229,7 +233,7 @@ if (errors.length > 0) {
 }
 
 console.log(`Documentation audit passed: ${pageFiles.length} pages, ${baseline.urls.length} protected URLs, ${redirects.size} redirects.`);
-console.log(`Help architecture: ${helpTab.groups.length} groups, ${helpTab.groups.flatMap((group) => flattenPages(group.pages)).length} navigated pages, depth 2.`);
+console.log(`Help architecture: ${helpTab.groups.length} groups, ${helpTab.groups.flatMap((group) => flattenPages(group.pages)).length} navigated pages, depth ${Math.max(...helpTab.groups.flatMap((group) => flattenPages(group.pages)).map((entry) => entry.depth), 0)}.`);
 console.log(`Components: zero CardGroup, legacy Snippet, and per-card color violations.`);
 console.log(`Frontmatter, canonicals, internal targets, app links, image alt text, terminology, and Font Awesome icons passed.`);
 for (const warning of warnings) console.warn(`Review warning: ${warning}.`);
