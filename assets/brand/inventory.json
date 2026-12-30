@@ -478,7 +478,8 @@
         "help/library/beat-requests",
         "help/producer-program/application-process",
         "help/producer-program/application-types/index",
-        "help/producer-program/requirements"
+        "help/producer-program/requirements",
+        "help/gamification/progress-page"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
