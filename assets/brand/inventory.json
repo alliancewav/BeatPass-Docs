@@ -496,7 +496,8 @@
       "kind": "spot",
       "placements": [
         "help/producer-program/benefits",
-        "help/gamification/xp-system/earning-xp"
+        "help/gamification/xp-system/earning-xp",
+        "help/gamification/xp-system/index"
       ],
       "provenance": "Muse original, hand-authored SVG, Dec 28, 2026 (decoration kit). Not copied from the app repo.",
       "status": "active",
