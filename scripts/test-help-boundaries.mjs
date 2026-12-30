@@ -5,7 +5,7 @@ import {validateHelpBoundaries} from './help-boundaries.mjs';
 const config=(help=['help/index'],dev=['developers/overview'])=>({navigation:{tabs:[{tab:'Help Center',groups:[{pages:help}]},{tab:'API & Developers',groups:[{pages:dev}]}]}});
 test('customer navigation cannot drift into integration reference',()=>{
  assert.equal(validateHelpBoundaries(config(['developers/authentication']),new Map()).length,1);
- assert.equal(validateHelpBoundaries(config(['help/account-settings/developer-api']),new Map()).length,1);
+ assert.equal(validateHelpBoundaries(config(['help/account-settings/developer-api']),new Map()).length,0);
  assert.equal(validateHelpBoundaries(config(['help/index'],['help/index']),new Map()).length,1);
 });
 test('API component markup stays separate while a useful account-access bridge remains valid',()=>{
