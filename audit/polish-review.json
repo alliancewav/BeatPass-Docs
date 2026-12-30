@@ -5589,20 +5589,6 @@
       "review_method": "retained exact bytes from previous full editorial review; current source delta scans"
     },
     {
-      "path": "snippets/callouts/platform-fee-note.mdx",
-      "reviewed": true,
-      "reviewed_sha256": "1b581d34a65a22b5132d2b78c60056b01b237e5d255e804c225ff94b3d05ddab",
-      "generated": false,
-      "source_paths": [
-        "Documentation/audit/policy-sources.json",
-        "Documentation/audit/claims.yml"
-      ],
-      "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
-      ],
-      "review_method": "retained exact bytes from previous full editorial review; current source delta scans"
-    },
-    {
       "path": "snippets/callouts/platform-fee.mdx",
       "reviewed": true,
       "reviewed_sha256": "9f66f3102f7693f8191d10d0953d99f227e05ffd472c660a3fd4862691499c04",
@@ -5620,20 +5606,6 @@
       "path": "snippets/callouts/stripe-connect-required.mdx",
       "reviewed": true,
       "reviewed_sha256": "1c0e741cbcae80feb3c215135b0c78e7741bf7350e783c604a17f0267c711edf",
-      "generated": false,
-      "source_paths": [
-        "Documentation/audit/policy-sources.json",
-        "Documentation/audit/claims.yml"
-      ],
-      "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
-      ],
-      "review_method": "retained exact bytes from previous full editorial review; current source delta scans"
-    },
-    {
-      "path": "snippets/callouts/subscription-required.mdx",
-      "reviewed": true,
-      "reviewed_sha256": "20a784e02dad18c87d9099c27d01e8422006ac3a5bbbebfb088be9259934cb26",
       "generated": false,
       "source_paths": [
         "Documentation/audit/policy-sources.json",
@@ -5685,22 +5657,6 @@
       "path": "snippets/developer/http-status-codes.mdx",
       "reviewed": true,
       "reviewed_sha256": "cb3a92c47f808dca9708362da8899f5eb4350a81863475194bd75654f6868905",
-      "generated": false,
-      "source_paths": [
-        "routes/api.php",
-        "common/routes/api.php",
-        "config/sanctum.php",
-        "app/Http/Kernel.php"
-      ],
-      "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
-      ],
-      "review_method": "complete full-text public copy/exposure review; current-source consequential contracts checked"
-    },
-    {
-      "path": "snippets/developer/rate-limit-headers.mdx",
-      "reviewed": true,
-      "reviewed_sha256": "69b194e989066a326fba670ac2f457d6636368ddb4bc9867c948556aae206935",
       "generated": false,
       "source_paths": [
         "routes/api.php",
@@ -6095,20 +6051,6 @@
       "review_method": "retained exact bytes from previous full editorial review; current source delta scans"
     },
     {
-      "path": "snippets/sections/security-trust.mdx",
-      "reviewed": true,
-      "reviewed_sha256": "eedcab367aeb25b7054cf136b1100fa054f5fad2717bb314ed72420125979c9f",
-      "generated": false,
-      "source_paths": [
-        "Documentation/audit/policy-sources.json",
-        "Documentation/audit/claims.yml"
-      ],
-      "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
-      ],
-      "review_method": "retained exact bytes from previous full editorial review; current source delta scans"
-    },
-    {
       "path": "snippets/sections/still-need-help.mdx",
       "reviewed": true,
       "reviewed_sha256": "c0d2ba603a774001c57a37647196a2cc279e96369b38460bfff249a6aeee6702",
@@ -6173,20 +6115,6 @@
       "path": "snippets/warnings/producer-only.mdx",
       "reviewed": true,
       "reviewed_sha256": "2e2ad15abd14a6fcfa9cf109cd44c0f8b56d199bd0e837c663f5b4bbbb3f81f0",
-      "generated": false,
-      "source_paths": [
-        "Documentation/audit/policy-sources.json",
-        "Documentation/audit/claims.yml"
-      ],
-      "remaining_gaps": [
-        "Deployed configuration and authenticated transactions are outside static documentation verification."
-      ],
-      "review_method": "retained exact bytes from previous full editorial review; current source delta scans"
-    },
-    {
-      "path": "assets/snippets/snippet-intro.mdx",
-      "reviewed": true,
-      "reviewed_sha256": "2d5a664b4ccdd9168f5e4211c4bef725562655257cee840099aba530d4429e00",
       "generated": false,
       "source_paths": [
         "Documentation/audit/policy-sources.json",
