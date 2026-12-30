@@ -150,7 +150,7 @@ for (const file of pageFiles) {
   }
 
   for (const match of body.matchAll(/<img\b([^>]*)>/g)) {
-    if (!/\balt=(['"])[^'"]+\1/.test(match[1])) errors.push(`${fileName}: image missing descriptive alt text`);
+    if (!/\balt=(?:"[^"]+"|'[^']+')/.test(match[1])) errors.push(`${fileName}: image missing descriptive alt text`);
   }
 
   const linkValues = [
