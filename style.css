@@ -1337,6 +1337,17 @@ html.dark {
 .bp-ach-hero figure {
   align-items: center;
 }
+/* The same figure wrapper left-aligns every bare MDX brand graphic in a
+   full-width slot (its media box is w-fit at the cross-start), which
+   breaks the placement rule that brand graphics sit centred at their
+   natural size. Measured Dec 29, 2026: the Progress & Achievements
+   section graphic sat 185px left of its column centre; the 200px spot
+   graphics sat 260px left. Centre the media box for all bare brand
+   graphics. Framed media and screenshot figures use different platform
+   components and are not affected. */
+figure[data-component-item="image"]:has(img[data-path^="assets/brand/"]) {
+  align-items: center;
+}
 .bp-ach-art {
   display: block;
   margin-inline: auto;
@@ -1501,12 +1512,20 @@ html.dark {
   margin: 22px 0 28px;
   padding-left: 32px;
 }
+/* Rail geometry (measured on the live ladder, Dec 29, 2026): the rung
+   markers centre at 12px from the ladder's left edge and at 24.9px from
+   the top / 24.4px from the bottom, so the rail's centreline sits at
+   12px (left 10px + half its 4px width) and the rail spans exactly
+   first-rung centre to last-rung centre. The previous values (left 8px,
+   top/bottom 12px) put the centreline 2px left of every rung and let
+   the gradient overshoot the end rungs by ~13px at both ends. If row
+   padding or font metrics change, re-measure and re-set the rail. */
 .bp-ladder::before {
   content: "";
   position: absolute;
-  left: 8px;
-  top: 12px;
-  bottom: 12px;
+  left: 10px;
+  top: 25px;
+  bottom: 24px;
   width: 4px;
   border-radius: 4px;
   background: linear-gradient(180deg, #7389fc, #2982ef 32%, #75f7dd 54%, #ffc17d 78%, #fa4364);
