@@ -1213,7 +1213,8 @@ button.bp-back-to-top[hidden] {
    carry text. The system is recorded in BRAND-ASSETS.md, "Rarity colour
    system". Markup comes from scripts/achievements-catalog.mjs; the
    classes below are used by the Achievement Catalog, the Achievements
-   guide and the Rarity Tiers page only.
+   guide, the Rarity Tiers page and the Progress & Achievements landing
+   (tier chips), and Earning XP (the neutral XP chip for source awards).
    ========================================================================== */
 :root {
   --bp-tier-1-bg: #f1f5f9f0;
@@ -1412,3 +1413,253 @@ html.dark {
 .bp-chapter + h2 {
   margin-top: 12px;
 }
+
+/* ==========================================================================
+   Progress & Achievements: shared page components (Dec 29, 2026).
+
+   The sibling pages of the achievements tab get the catalog's design
+   language without borrowing its artwork (the two-homes rule stands):
+   designed data tables, a level ladder, rarity legend panels, a tier
+   scale and ranking-measure rows. Colours come only from systems that
+   already exist: the rarity tokens above, the registered studio-art
+   gradient stops (indigo #7389fc -> #412dab, mint-blue #75f7dd -> #2982ef,
+   warm #ffc17d -> #fa4364) and neutral page-tone tokens. Levels have no
+   app palette, so the ladder's rail runs through the brand gradient
+   families in sequence; it is a journey marker, not a colour code, and
+   the text (range + title) always carries the information.
+   ========================================================================== */
+:root {
+  --bp-game-ink: #171717;
+  --bp-game-muted: rgb(23 23 23 / 0.62);
+  --bp-game-border: rgb(23 23 23 / 0.1);
+  --bp-game-header: rgb(23 23 23 / 0.045);
+  --bp-game-zebra: rgb(23 23 23 / 0.025);
+  --bp-game-hover: rgb(23 23 23 / 0.04);
+  --bp-game-dot: rgb(23 23 23 / 0.35);
+}
+html.dark {
+  --bp-game-ink: #f5f5f5;
+  --bp-game-muted: rgb(245 245 245 / 0.62);
+  --bp-game-border: rgb(255 255 255 / 0.12);
+  --bp-game-header: rgb(255 255 255 / 0.055);
+  --bp-game-zebra: rgb(255 255 255 / 0.028);
+  --bp-game-hover: rgb(255 255 255 / 0.045);
+  --bp-game-dot: rgb(245 245 245 / 0.4);
+}
+
+/* Designed data tables (Earning XP): a panelled table with a tinted
+   small-cap header, zebra rows and hairline rules, in the panel radius. */
+.bp-data-table {
+  margin: 20px 0 28px;
+  border: 1px solid var(--bp-game-border);
+  border-radius: var(--bp-radius-panel);
+  background: var(--bp-ach-surface);
+  overflow: hidden;
+}
+@supports (corner-shape: superellipse(1.4)) {
+  .bp-data-table { corner-shape: superellipse(1.4); }
+}
+.bp-data-table table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+.bp-data-table th {
+  padding: 11px 16px;
+  border-bottom: 1px solid var(--bp-game-border);
+  background: var(--bp-game-header);
+  color: var(--bp-game-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-align: left;
+  text-transform: uppercase;
+}
+.bp-data-table td {
+  padding: 13px 16px;
+  border-bottom: 1px solid var(--bp-game-border);
+  vertical-align: top;
+}
+.bp-data-table tbody tr:nth-child(even) { background: var(--bp-game-zebra); }
+.bp-data-table tbody tr:last-child td { border-bottom: none; }
+.bp-data-table td:first-child { font-weight: 600; }
+.bp-data-table .bp-num { text-align: right; }
+.bp-data-table .bp-num .bp-ach-xp { white-space: nowrap; }
+@media (prefers-reduced-motion: no-preference) {
+  .bp-data-table tbody tr { transition: background-color var(--bp-duration-quick) ease; }
+}
+.bp-data-table tbody tr:hover { background: var(--bp-game-hover); }
+
+/* The level ladder (Producer Levels): the ten producer titles as one
+   climb. The rail is a single vertical run through the registered
+   gradient families (indigo -> mint-blue -> warm); each row's range and
+   title are plain text facts from the app's level table. */
+.bp-ladder {
+  position: relative;
+  margin: 22px 0 28px;
+  padding-left: 32px;
+}
+.bp-ladder::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 12px;
+  bottom: 12px;
+  width: 4px;
+  border-radius: 4px;
+  background: linear-gradient(180deg, #7389fc, #2982ef 32%, #75f7dd 54%, #ffc17d 78%, #fa4364);
+}
+.bp-ladder-row {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--bp-game-border);
+  border-radius: 0 var(--bp-radius-control) var(--bp-radius-control) 0;
+}
+.bp-ladder-row:last-child { border-bottom: none; }
+.bp-ladder-row::before {
+  content: "";
+  position: absolute;
+  left: -26px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  margin-top: -6px;
+  border: 2px solid var(--bp-game-dot);
+  border-radius: 9999px;
+  background: var(--bp-ach-surface);
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bp-ladder-row { transition: background-color var(--bp-duration-quick) ease; }
+}
+.bp-ladder-row:hover { background: var(--bp-game-hover); }
+.bp-ladder-range {
+  flex: none;
+  min-width: 104px;
+  color: var(--bp-game-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.bp-ladder-title { font-size: 15.5px; font-weight: 600; }
+@media (max-width: 640px) {
+  .bp-ladder-range { min-width: 88px; font-size: 10.5px; }
+  .bp-ladder-title { font-size: 14.5px; }
+}
+
+/* Rarity legend panel (Achievements guide, Progress & Achievements
+   landing): the four tier chips presented as a designed element — a
+   surface panel in the group radius with the chapter gradient rule on
+   top — instead of a bare row of pills inside a paragraph. */
+.bp-legend {
+  position: relative;
+  margin: 20px 0 28px;
+  padding: 20px 22px 18px;
+  border: 1px solid var(--bp-game-border);
+  border-radius: var(--bp-radius-group);
+  background: var(--bp-ach-surface);
+  overflow: hidden;
+}
+@supports (corner-shape: superellipse(1.4)) {
+  .bp-legend { corner-shape: superellipse(1.4); }
+}
+.bp-legend::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #7389fc, #2982ef 45%, rgb(41 130 239 / 0));
+}
+.bp-legend-label {
+  display: block;
+  color: var(--bp-game-muted);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.bp-legend-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+.bp-legend p { margin: 12px 0 0; }
+
+/* The tier scale (Rarity Tiers): the four tiers as ascending steps, each
+   tinted with its own tier accent (decoration only; the chip and the
+   count text carry the information). Counts are the collection's real
+   per-tier achievement counts from the canonical file. */
+.bp-tier-scale {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 22px 0 28px;
+}
+.bp-tier-step {
+  display: flex;
+  flex: 1 1 128px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+}
+.bp-tier-step-bar {
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: 74px;
+}
+.bp-tier-step-bar > span {
+  display: block;
+  width: 100%;
+  border-top: 3px solid var(--tier-accent);
+  border-radius: 6px 6px 3px 3px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--tier-accent) 30%, transparent), color-mix(in srgb, var(--tier-accent) 7%, transparent));
+}
+.bp-tier-step--1 .bp-tier-step-bar > span { height: 26px; }
+.bp-tier-step--2 .bp-tier-step-bar > span { height: 42px; }
+.bp-tier-step--3 .bp-tier-step-bar > span { height: 58px; }
+.bp-tier-step--4 .bp-tier-step-bar > span { height: 74px; }
+.bp-tier-step-count { color: var(--bp-game-muted); font-size: 12.5px; }
+
+/* Ranking measure rows (Producer Leaderboards): the compared measures as
+   designed rows with one registered gradient stop each as a marker dot.
+   The dots are decoration; name and description carry the meaning. */
+.bp-measures {
+  margin: 18px 0 26px;
+  border-top: 1px solid var(--bp-game-border);
+}
+.bp-measure {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--bp-game-border);
+  border-radius: 0 var(--bp-radius-control) var(--bp-radius-control) 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bp-measure { transition: background-color var(--bp-duration-quick) ease; }
+}
+.bp-measure:hover { background: var(--bp-game-hover); }
+.bp-measure-dot {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: var(--dot);
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--dot) 18%, transparent);
+  transform: translateY(-1px);
+}
+.bp-measure--1 { --dot: #7389fc; }
+.bp-measure--2 { --dot: #2982ef; }
+.bp-measure--3 { --dot: #fa4364; }
+.bp-measure--4 { --dot: #412dab; }
+.bp-measure-name { flex: none; font-weight: 600; }
+.bp-measure-desc { color: var(--bp-game-muted); }
