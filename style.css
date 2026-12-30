@@ -1790,3 +1790,23 @@ html.dark {
     display: none !important;
   }
 }
+
+/* ==========================================================================
+   Text selection: the brand's blue, not the platform tint (Dec 30, 2026)
+   --------------------------------------------------------------------------
+   Mintlify's stock selection is a generic teal-grey in both themes
+   (measured live: rgb(34 56 67 / 0.99) on dark, a pale blue-grey on
+   light) — the one text surface on the site that carried no BeatPass
+   colour at all. The selection now comes from the docs' own primaries
+   (docs.json colors: primary #187AB4, dark primary #1F8AC8), applied
+   as a tint so the text keeps its own colour and stays readable on
+   any surface: 22% of the light primary over the near-white page,
+   38% of the dark primary over the near-black page (composited text
+   contrast stays above 8:1 in both themes).
+   ========================================================================== */
+::selection {
+  background: rgb(24 122 180 / 0.22);
+}
+html.dark ::selection {
+  background: rgb(31 138 200 / 0.38);
+}
