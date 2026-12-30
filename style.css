@@ -1712,6 +1712,11 @@ html.dark {
   --docs-table-radius: var(--bp-radius-panel);
   --docs-table-frame: 1px;
   --docs-table-cell-py: 0.875rem;
+  /* The unframed platform layout insets nothing at the panel edges (its
+     --docs-table-edge defaults to 0); framed, the outer cells need the
+     same 16px inset .bp-data-table uses, or the first column's text sits
+     on the panel border (measured on the first live captures). */
+  --docs-table-edge: 1rem;
 }
 [data-layout-item="content"] [data-component-item="docs-table"]:not(:has(.bp-ach-thumb)):not([data-component-item="alert"] *):not([data-component-item="frame-content"] *) [data-component-item="docs-table-header-cell"] {
   color: var(--bp-game-muted);
