@@ -1768,3 +1768,25 @@ html.dark {
     transform: translateY(-2px);
   }
 }
+
+/* ==========================================================================
+   Print: repo-owned floating UI never prints (Dec 30, 2026)
+   --------------------------------------------------------------------------
+   The platform's own print layout already hides the sidebar, the TOC
+   and most chrome, but the elements this repo owns are position:fixed,
+   and fixed elements repeat on EVERY printed page: a rendered print
+   check (Earning XP, Letter, 3 pages) showed the floating cluster's
+   glass pill stamped blank at the bottom-right of page 1 and page 3.
+   The consent notice and its reopen control are interactive-only by
+   definition, so all three are removed from print outright. The
+   platform's own print remnants (the tab bar, the contextual "Open
+   in..." button, the skip link) are platform-rendered and stay the
+   platform's business.
+   ========================================================================== */
+@media print {
+  .bp-floating-cluster,
+  .bp-consent-notice,
+  button.bp-consent-reopen {
+    display: none !important;
+  }
+}
