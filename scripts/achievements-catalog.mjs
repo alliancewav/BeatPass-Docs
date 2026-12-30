@@ -65,7 +65,7 @@ function expectedTable() {
   ];
   for (const a of achievements) {
     lines.push(
-      `| <img className="bp-ach-thumb bp-ach-thumb--${a.rarity}" src="${a.artwork}" alt="" width="56" /> | [${a.name}](#${a.anchor}) | ${a.unlockSummary} | ${a.group} | ${tierChip(a)} · ${fmtXp(a.xp)} |`
+      `| <img className="bp-ach-thumb bp-ach-thumb--${a.rarity}" src="${a.artwork}" alt="${a.name} achievement artwork" width="56" /> | [${a.name}](#${a.anchor}) | ${a.unlockSummary} | ${a.group} | ${tierChip(a)} · ${fmtXp(a.xp)} |`
     );
   }
   return lines.join("\n");
