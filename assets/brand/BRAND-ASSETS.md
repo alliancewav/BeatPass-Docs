@@ -230,6 +230,15 @@ The catalog redesign's design language extends to the rest of the Progress & Ach
 
 Hover/press life on the interactive rows uses the site's motion tokens (`--bp-duration-quick`), and every component is theme-paired through the `--bp-game-*` tokens. New pages under this tab use these components rather than minting page-local styles.
 
+### Site-wide designed components (Dec 29, 2026)
+
+The gamification design language is now the whole site's component language, extended through the platform's own CSS variables in `style.css` ("Site-wide designed components") — no per-page markup, no new imagery, no copy changes:
+
+- **Designed prose tables.** Every markdown table renders as the `.bp-data-table` design — panel frame in the panel radius (12px), surface body, tinted small-cap header, zebra rows, hover tint on the motion tokens — driven by the platform's `--docs-table-*` variables on `[data-component-item="docs-table"]`. The outer cells are inset 16px (`--docs-table-edge: 1rem`): the unframed platform default is 0, which left the first column's text sitting on the panel border in the first live captures. Exclusions: the achievements catalog table (generated and owned by the achievements system; verified by measurement to keep frame 0 / no zebra), tables inside callouts and inside Frames (already framed or line-adapted by the platform). The API reference contains no prose tables (its own field components) and is untouched. `.bp-data-table` remains the form for hand-built raw-HTML tables; the two are visually identical by shared tokens (`--bp-game-*`, `--bp-ach-surface`). Legal pages receive the same treatment: a designed table is typography and structure, not decoration, so §2.8's plain register is intact.
+- **Step markers.** The numbered symbol is a filled indigo disc (registered stops `#7389fc` / `#412dab`): light tint 16% with `#412dab` ink (≈ 7.4:1), dark tint 25% with `#c3cdfc` ink (≈ 8.9:1), set through `--steps-symbol-*` on the steps component.
+- **Linked cards lift on hover** (−2px on `--bp-duration-quick`), gated to hover-capable devices with no reduced-motion preference — the same gate the platform puts on its own card hover tint. Headless capture browsers report `hover: none`, so the lift is verified by selector match plus an ungated-twin measurement (transform `matrix(1, 0, 0, 1, 0, -2)`, box delta exactly −2px), recorded in the sitewide pass QA note (`hidden_files/sitewide-visual-pass/`).
+- Audited and deliberately left in the same pass: accordions, callouts, tabs and code blocks already carry the design language; section landings are figure- or graphic-led and complete at the opening (imagery audit F4), so no imagery was added anywhere in this pass.
+
 ## The imagery system (binding, Dec 28, 2026)
 
 How imagery is chosen, placed and audited across the whole site. This section is the standing ruleset the docs loop applies every cycle. It extends the grammar, photography and placement rules above; where it tightens them, this section governs.

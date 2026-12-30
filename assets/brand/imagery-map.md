@@ -63,6 +63,8 @@ The founder directed a richer visual presence: "every page and guide must feel a
 | Class | Decision | Rule |
 |---|---|---|
 | `developers/api-reference/*` (10 pages) | Zero visuals, locked. Length (up to 818 lines) does not create a rest-point case. | §2.4 |
+| All prose tables, site-wide | Designed panel treatment via the platform's `--docs-table-*` variables (frame, tinted small-cap header, zebra, hover, 16px edge inset). Structure/typography, not imagery; the achievements catalog table is excluded by its generated markup and verified unchanged by measurement. | BRAND-ASSETS §Site-wide designed components, 2026-12-29 |
+| Section landings, all tabs | No imagery added in the sitewide visual pass: graphic-led landings keep their section graphic, figure-led landings (F4 list) are complete at the opening. The pass's life came from components (tables, step markers, card hover), not visuals. | F4, R5/R6, 2026-12-29 |
 | `help/legal/index`, `help/legal/copyright-and-dmca` | Zero visuals, deliberate. Bareness is the trust signal. | §2.8 |
 | `help/getting-started/quick-start-guides/index` | Pure index, stays bare. | §2.9 |
 | Short sub-indexes (~35 lines or less, link lists) | Stay bare. | §2.2, §2.9 |
