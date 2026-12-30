@@ -239,6 +239,15 @@ The gamification design language is now the whole site's component language, ext
 - **Linked cards lift on hover** (−2px on `--bp-duration-quick`), gated to hover-capable devices with no reduced-motion preference — the same gate the platform puts on its own card hover tint. Headless capture browsers report `hover: none`, so the lift is verified by selector match plus an ungated-twin measurement (transform `matrix(1, 0, 0, 1, 0, -2)`, box delta exactly −2px), recorded in the sitewide pass QA note (`hidden_files/sitewide-visual-pass/`).
 - Audited and deliberately left in the same pass: accordions, callouts, tabs and code blocks already carry the design language; section landings are figure- or graphic-led and complete at the opening (imagery audit F4), so no imagery was added anywhere in this pass.
 
+### Finishing layer: print + selection (Dec 30, 2026, opportunity pass)
+
+Two small standing rules from the Dec 30, 2026 opportunity pass, both in `style.css`:
+
+- **Print.** The repo-owned floating UI (`.bp-floating-cluster`, `.bp-consent-notice`, the reopen chip) is `display: none` under `@media print`: fixed elements repeat on every printed page, and a rendered print check showed the cluster's glass pill stamped blank on each page. The platform's own print remnants are platform-rendered and out of scope.
+- **Selection.** `::selection` wears the docs primaries as readable tints (`#187AB4` at 22% on light, `#1F8AC8` at 38% on dark) instead of the platform's generic teal-grey, so selected text keeps its own colour and stays above 8:1 against the tint in both themes.
+
+Open improvement opportunities that the loop has not yet applied live in `~/workspace/path4-stage1/OPPORTUNITY-BACKLOG.md` (outside the repo; the loop works it down between cycles and strikes items as they land).
+
 ## The imagery system (binding, Dec 28, 2026)
 
 How imagery is chosen, placed and audited across the whole site. This section is the standing ruleset the docs loop applies every cycle. It extends the grammar, photography and placement rules above; where it tightens them, this section governs.
