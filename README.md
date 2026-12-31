@@ -39,7 +39,7 @@
 
 This repository brings together the official BeatPass Help Center, release notes and developer reference at [docs.beatpass.ca](https://docs.beatpass.ca).
 
-Need a hand? Email [support@beatpass.ca](mailto:support@beatpass.ca). Report security concerns privately to [contact@beatpass.ca](mailto:contact@beatpass.ca), rather than opening a public issue.
+Need a hand? Email [support@beatpass.ca](mailto:support@beatpass.ca). Report security concerns privately to [security@beatpass.ca](mailto:security@beatpass.ca), rather than opening a public issue.
 
 ## Repository guide
 
